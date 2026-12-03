@@ -14,6 +14,7 @@ ROWS = [
  ('PNG transparents', f'logos/png/ ({n_png} fichiers)', 'Logos en 800 et 4000 px de large, symboles en 512 et 2048 px, avatars en 1024 px.'),
  ('PDF pour l’impression', f'logos/pdf/ ({n_pdf_cmjn} CMJN, {n_pdf_rvb} RVB)', 'PDF CMJN aux valeurs de la charte pour les versions 01, 04, 05 et 06 ; PDF RVB vectoriels pour toutes les versions.'),
  ('Modèle PowerPoint', 'modeles/Risklogics_modele_presentation.pptx', 'Couverture, sommaire, intercalaire, contenu, chiffres clés et conclusion, au format 16:9.'),
+ ('Modèle Word', 'modeles/Risklogics_modele_document.dotx et .docx', 'Page de garde et page intérieure vierge ; styles de titres, listes, encadré et tableau ; polices intégrées au fichier.'),
  ('Signature électronique', 'modeles/signature_email.html', 'Modèle HTML à copier dans la messagerie, avec champs à compléter.'),
  ('Polices', 'sources/fonts/', 'EB Garamond et Poppins (WOFF2) avec leurs licences SIL Open Font License 1.1.'),
  ('Sources de la charte', 'sources/', 'Code de mise en page de ce PDF, tracés du logo (logo_paths.json), scripts de génération des déclinaisons.'),
