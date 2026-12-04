@@ -9,15 +9,14 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
   s.addShape(pres.shapes.RECTANGLE, { x: 11.05, y: 7.12, w: 2.2, h: 0.28, fill: { color: '1F2937', transparency: 35 }, line: { type: 'none' } });
   T(s, 'Photo : daslabor.com', { x: 11.05, y: 7.12, w: 2.2, h: 0.28, fontSize: 8.5, color: C.background1, align: 'center', valign: 'middle' });
   s.addImage({ path: LOGO, x: 0.7, y: 0.62, w: 3.1, h: 3.1 / LOGO_R, altText: 'Logo Das Labor.' });
-  T(s, 'KCS ADVISORY · PROPOSITION DE MISSION DE CONSEIL', { x: 0.7, y: 1.85, w: 6.8, h: 0.3, fontSize: 11, bold: true, color: C.accent1, charSpacing: 1.5 });
   s.addText('Projet de conquête commerciale territoriale', { placeholder: 'title' });
   T(s, 'Das Labor. · Laboratoire Biodiagnostic Ivoiro-Allemand (LBIA)', { x: 0.7, y: 3.92, w: 6.8, h: 0.4, fontSize: 17, bold: true, fontFace: H });
   T(s, "Stratégie de marketing de proximité, d'acquisition et de fidélisation", { x: 0.7, y: 4.36, w: 6.8, h: 0.35, fontSize: 14, color: C.accent6 });
   card(s, 0.7, 5.0, 6.6, 0.82, { fill: C.background2 });
   T(s, `«${nbsp}Votre laboratoire, c'est aussi votre voisin${nbsp}!${nbsp}»`, { x: 0.95, y: 5.0, w: 6.2, h: 0.82, fontSize: 21, italic: true, bold: true, fontFace: H, color: C.accent1, valign: 'middle' });
   T(s, "Cocody Vallon · Abidjan · Côte d'Ivoire", { x: 0.7, y: 6.35, w: 6.8, h: 0.28, fontSize: 11, bold: true, color: C.text1 });
-  T(s, 'Novembre 2026 · Document de travail destiné à la direction de KCS', { x: 0.7, y: 6.65, w: 6.8, h: 0.28, fontSize: 11, color: C.accent6 });
-  s.addNotes("Ouverture. Cette présentation propose à la direction de KCS une mission complète de développement commercial territorial pour Das Labor., à travers son laboratoire ivoirien, le LBIA, situé Rue J107 aux II Plateaux Vallon. Il ne s'agit pas d'une campagne publicitaire : c'est un dispositif de conseil qui couvre le diagnostic, la cartographie, la stratégie, l'exécution terrain, le CRM, le modèle financier et le pilotage. Toutes les informations sur Das Labor. proviennent du site officiel, consulté le 30 novembre 2026. Les montants financiers sont des valeurs de démonstration, à remplacer.");
+  T(s, 'Novembre 2026 · Document de travail destiné à la direction de DAS LABOR', { x: 0.7, y: 6.65, w: 6.8, h: 0.28, fontSize: 11, color: C.accent6 });
+  s.addNotes("Ouverture. Cette présentation propose à la direction de Das Labor. une mission complète de développement commercial territorial pour Das Labor., à travers son laboratoire ivoirien, le LBIA, situé Rue J107 aux II Plateaux Vallon. Il ne s'agit pas d'une campagne publicitaire : c'est un dispositif de conseil qui couvre le diagnostic, la cartographie, la stratégie, l'exécution terrain, le CRM, le modèle financier et le pilotage. Toutes les informations sur Das Labor. proviennent du site officiel, consulté le 30 novembre 2026. Les montants financiers sont ceux arrêtés dans le modèle budgétaire V1 ; seules les hypothèses de performance commerciale restent des valeurs de démonstration.");
 }
 
 // ===================== SLIDE 2 · EXECUTIVE SUMMARY =====================
@@ -27,8 +26,8 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
     ['globe', 'Contexte', "Le LBIA, centre diagnostique du groupe allemand Das Labor. en Côte d'Ivoire, sert déjà particuliers, entreprises, médecins, cliniques et assurances depuis la Rue J107."],
     ['bullseye', 'Enjeu commercial', 'Transformer la proximité géographique en relation durable. Aucune donnée de fréquentation n’a été communiquée : le diagnostic établira la ligne de base.'],
     ['rocket', 'Solution proposée', `Un dispositif territorial «${nbsp}Votre laboratoire, c'est aussi votre voisin${nbsp}!${nbsp}» : présence terrain, offre entreprises, communauté WhatsApp, animations locales.`],
-    ['route', 'Dispositif', 'Équipe de 4 ou 6 personnes, un mois ferme et un mois optionnel, cinq zones cibles dans un rayon de 1,5 km, CRM léger et revue à J+15.'],
-    ['coins', 'Ressources', 'Quatre scénarios budgétaires en FCFA, construits dans un modèle Excel paramétrable. Les montants affichés sont des valeurs de démonstration.'],
+    ['route', 'Dispositif', 'Équipe de 4 ou 6 agents terrain, un mois ferme et un mois optionnel, cinq zones cibles dans un rayon de 1,5 km, CRM léger et revue à J+15.'],
+    ['coins', 'Ressources', `Quatre scénarios budgétaires arrêtés, de ${mfc(M.scen.A.TOTAL)} FCFA (4 agents, 1 mois) à ${mfc(M.scen.D.TOTAL)} FCFA (6 agents, 2 mois), détaillés dans le modèle Excel.`],
     ['chart', 'Résultats mesurés', 'Douze indicateurs suivis chaque semaine : contacts qualifiés, consentements, nouveaux clients B2C et B2B, CA attribuable, coût d’acquisition, ROI.'] ];
   blocks.forEach(([ic, h, t], i) => {
     const x = 0.55 + (i % 3) * 4.16, y = 1.92 + Math.floor(i / 3) * 2.07, w = 3.91, hh = 1.92;
@@ -143,7 +142,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
     T(s, r[1], { x: 8.62, y, w: 1.95, h: 0.76, fontSize: 11, valign: 'middle' });
     T(s, r[2], { x: 10.65, y, w: 2.05, h: 0.76, fontSize: 11, color: C.accent3, valign: 'middle' });
   });
-  sources(s, 'Modèle KCS Advisory. Les indicateurs sont détaillés dans le tableau de bord (slide 22).');
+  sources(s, 'Modèle proposé par le cabinet conseil. Les indicateurs sont détaillés dans le tableau de bord (slide 22).');
   s.addNotes("Le modèle relie cinq piliers dans un cycle. La notoriété crée les occasions de contact, l'acquisition les transforme en premières visites, la relation installe un lien consenti, la fidélisation fait revenir et recommander, et la performance mesure la contribution économique, ce qui permet de réinvestir dans la notoriété. Chaque pilier a un objectif et un indicateur clé : c'est ce qui distingue un dispositif de conseil d'une campagne ponctuelle.");
 }
 module.exports = K;

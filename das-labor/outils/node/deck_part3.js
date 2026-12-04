@@ -22,7 +22,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
   s.addImage({ path: `${IMG}/map_inset.png`, x: 7.65, y: 5.4, w: 1.68, h: 1.27, altText: "Situation dans l'agglomération d'Abidjan" });
   T(s, [{ text: 'Situation dans Abidjan', options: { bold: true, breakLine: true } }, { text: 'Le cadre indique l’emprise de la carte principale. Axes de desserte : Rue des Jardins, Boulevard André Latrille. Anneaux de 500 m et 1 km autour du laboratoire.' }],
     { x: 9.5, y: 5.42, w: 3.28, h: 1.25, fontSize: 10 });
-  sources(s, 'Fond de carte © contributeurs OpenStreetMap (ODbL), traitement KCS ; repère : carte Google intégrée à daslabor.com/laboratoires/ivoire-allemand/contact ; points d’intérêt : Nominatim, 30/11/2026.');
+  sources(s, 'Fond de carte © contributeurs OpenStreetMap (ODbL), aux couleurs Das Labor. ; repère : carte intégrée à la page Contact de daslabor.com ; points d’intérêt : Nominatim, 30/11/2026.');
   s.addNotes("La localisation repose sur deux sources indépendantes. D'abord le repère de la carte intégrée à la page Contact du site officiel : 5 degrés 22 minutes 16,7 secondes nord, 3 degrés 59 minutes 22,1 secondes ouest. Ensuite OpenStreetMap, qui place à ce point la Rue J107 et le bureau Canada Visa Immigration, ce qui est cohérent avec l'adresse « près OIM Canada ». Les repères numérotés sont des lieux réellement recensés dans OpenStreetMap, avec leur distance à vol d'oiseau. Nous n'avons inventé aucun point d'intérêt. La reconnaissance terrain complètera ce recensement, qui n'est pas exhaustif.");
 }
 
@@ -55,7 +55,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
   });
   T(s, [{ text: 'Lecture : ', options: { bold: true } }, { text: 'nombre de lieux recensés dans OpenStreetMap par zone et par anneau (minimum, la base n’est pas exhaustive). Cartographie indicative, à valider après reconnaissance terrain.' }],
     { x: x0, y: 5.98, w: 4.93, h: 0.68, fontSize: 9.5, color: C.accent6 });
-  sources(s, '© contributeurs OpenStreetMap (ODbL) ; requêtes Nominatim par catégorie le 30/11/2026, plafonnées à 50 résultats (les restaurants atteignent ce plafond) ; classement des catégories en zones : KCS.');
+  sources(s, '© contributeurs OpenStreetMap (ODbL) ; requêtes Nominatim par catégorie le 30/11/2026, plafonnées à 50 résultats (les restaurants atteignent ce plafond) ; classement des catégories en zones : cabinet conseil.');
   s.addNotes("La carte de segmentation reprend les cinq zones du cahier des charges. Les zones B à E sont matérialisées par les lieux réellement recensés dans OpenStreetMap, chacun avec une forme distincte. La zone A, l'habitat, est indiquée par les noms de quartiers fournis par OpenStreetMap ; le nombre de ménages n'est pas connu et sera estimé sur le terrain. Les anneaux de 500 mètres, 1 kilomètre et 1,5 kilomètre servent à séquencer la couverture : on commence au plus près. Les comptages sont des minimums, et la requête sur les restaurants a atteint son plafond de 50 résultats.");
 }
 
@@ -86,8 +86,8 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
   s.addTable([[hd('#'), hd('Segment'), hd('Type'), hd('Offre LBIA documentée mobilisable'), hd('Priorité')],
     ...rows.map((r, i) => r.map((v, j) => ({ text: String(v), options: { fill: { color: i % 2 ? C.background1 : C.background2 }, bold: j === 1 || j === 4, color: j === 4 ? pc[v] : C.text1, align: j === 0 || j === 2 || j === 4 ? 'center' : 'left' } })))],
     { x: 5.85, y: 1.9, w: 6.93, colW: [0.35, 2.15, 0.55, 3.13, 0.75], rowH: 0.42, fontSize: 10.5, valign: 'middle', margin: [2, 5, 2, 5], border: { type: 'solid', pt: 0.5, color: 'D5DEEA' } });
-  T(s, 'Positionnement indicatif établi par KCS à partir des services documentés ; à valider au diagnostic (entretiens, enquête flash).', { x: 5.85, y: 6.18, w: 6.93, h: 0.45, fontSize: 9.5, italic: true, color: C.accent6 });
-  sources(s, 'Offre : daslabor.com, pages Service Labo et Conseil santé (30/11/2026). Matrice et priorités : hypothèses KCS Advisory.');
+  T(s, 'Positionnement indicatif établi à partir des services documentés ; à valider au diagnostic (entretiens, enquête flash).', { x: 5.85, y: 6.18, w: 6.93, h: 0.45, fontSize: 9.5, italic: true, color: C.accent6 });
+  sources(s, 'Offre : daslabor.com, pages Service Labo et Conseil santé (30/11/2026). Matrice et priorités : hypothèses du cabinet conseil.');
   s.addNotes("La matrice croise deux critères : la valeur potentielle du segment pour le laboratoire et la facilité à l'atteindre sur le terrain. Les positions sont des hypothèses de travail, pas des mesures. Quatre segments ressortent en priorité 1 : les familles riveraines, les actifs qui travaillent dans le quartier, les PME et commerces pour la médecine du travail, et les professionnels de santé. Pour ces derniers, la relation doit rester purement informative : le code de déontologie interdit les avantages et la sollicitation contraire à la dignité de la profession. Chaque segment est rattaché à une offre déjà documentée sur le site du laboratoire.");
 }
 
@@ -108,7 +108,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
     s.addImage({ path: `${IMG}/${f}.png`, x: x + 0.08, y: y + 0.06, w: w - 0.16, h: h - 0.1, sizing: { type: 'contain', w: w - 0.16, h: h - 0.1 }, altText: `Maquette : ${lab}` });
     T(s, lab, { x, y: y + 2.0, w, h: 0.26, fontSize: 10, bold: true, color: C.accent1, align: 'center' });
   });
-  sources(s, 'Maquettes KCS (logo officiel du manuel de marque Das Labor., non modifié ; couleurs #465F95 et #9EC9E3). QR code vers daslabor.com/laboratoires/ivoire-allemand/contact. Contenus issus de daslabor.com.');
+  sources(s, 'Maquettes réalisées pour le projet (logo officiel Das Labor. non modifié ; couleurs #465F95 et #9EC9E3). QR code vers la page Contact de daslabor.com, contenus issus du site.');
   s.addNotes("Le concept tient en une phrase : votre laboratoire, c'est aussi votre voisin. Il repose sur trois messages : proche, fiable, utile. Les maquettes reprennent le logo officiel téléchargé depuis le manuel de marque, sans modification, et les deux couleurs officielles. Le QR code renvoie vers la page Contact officielle du laboratoire. Chaque information inscrite sur les supports provient du site de Das Labor. Point de vigilance : le code de déontologie limite ce qui peut figurer sur les documents émanant d'un laboratoire et exige une information sincère, loyale et formulée avec tact et mesure. Les supports devront donc être validés par le biologiste responsable avant toute impression, et ne contiendront aucune promotion tarifaire.");
 }
 
@@ -139,7 +139,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
   glyph(s, 'ban', 0.72, 6.27, 0.3, 'd');
   T(s, 'Le parcours ne recueille aucune information médicale : le besoin est déclaré librement et le conseil relève exclusivement du biologiste. Aucun message sans consentement préalable (loi n° 2013-450, art. 22).',
     { x: 1.15, y: 6.18, w: 11.5, h: 0.48, fontSize: 10.5, color: C.accent3, valign: 'middle' });
-  sources(s, 'Parcours et indicateurs : KCS Advisory. Base légale : loi n° 2013-450 du 19 juin 2013, art. 14 (consentement préalable exprès) et 22 (prospection directe).');
+  sources(s, 'Parcours et indicateurs : proposition du cabinet conseil. Base légale : loi n° 2013-450 du 19 juin 2013, art. 14 (consentement préalable exprès) et 22 (prospection directe).');
   s.addNotes("Le parcours de conversion compte huit étapes, de l'identification des rues à la fidélisation. Chaque transition a son indicateur, ce qui permet de savoir précisément où le dispositif perd des contacts. Deux étapes sont critiques sur le plan juridique. La qualification : l'agent ne note que le besoin déclaré par la personne, jamais d'information de santé. Le consentement : l'article 22 de la loi 2013-450 punit la prospection directe sans consentement préalable, donc aucun message ne part sans accord exprès et tracé. La première visite est attribuée grâce à un code campagne présenté à l'accueil, compté de manière agrégée.");
 }
 
@@ -168,7 +168,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
     T(s, h, { x: x + 0.82, y: y + 0.2, w: 2.95, h: 0.46, fontSize: 13, bold: true, color: C.accent1, fontFace: H, valign: 'middle' });
     T(s, t, { x: x + 0.18, y: y + 0.74, w: 3.58, h: 0.7, fontSize: 10.5 });
   });
-  sources(s, 'Offre entreprises : daslabor.com, page Service Labo (30/11/2026, à confirmer avec le LBIA). Comptages : OpenStreetMap via Nominatim (30/11/2026). Pipeline : KCS Advisory.');
+  sources(s, 'Offre entreprises : daslabor.com, page Service Labo (30/11/2026, à confirmer avec le LBIA). Comptages : OpenStreetMap via Nominatim (30/11/2026). Pipeline : proposition du cabinet conseil.');
   s.addNotes("Le développement B2B suit un pipeline en sept étapes, chacune avec un critère de passage objectif : on ne passe à la proposition que si le besoin est qualifié, et à la convention que si les conditions sont arrêtées. L'opportunité principale est déjà documentée par le laboratoire : la médecine du travail, avec examens d'embauche, visites annuelles et examens toxicologiques, conclue par un rapport individuel confidentiel et un rapport cumulatif pour l'entreprise. Le tissu local s'y prête : cinq agences bancaires à moins de 350 mètres selon OpenStreetMap. Les partenariats avec les professionnels de santé restent des relations d'information, sans contrepartie.");
 }
 
@@ -190,7 +190,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
     icon(s, ic, x + 0.12, y + 0.15, 0.48);
     T(s, [{ text: h, options: { bold: true, color: C.accent1, breakLine: true } }, { text: t, options: { color: C.accent6 } }], { x: x + 0.7, y: y + 0.06, w: w - 0.78, h: hh - 0.12, fontSize: 10.5, valign: 'middle' });
   });
-  sources(s, 'Page Facebook : citée sur daslabor.com (Conseil santé). Fiche Google Maps et compte WhatsApp Business : à auditer, existence non vérifiée. Dispositif : KCS Advisory.');
+  sources(s, 'Page Facebook : citée sur daslabor.com (Conseil santé). Fiche Google Maps et compte WhatsApp Business : à auditer, existence non vérifiée. Dispositif : proposition du cabinet conseil.');
   s.addNotes("La communication 360 degrés coordonne huit canaux autour d'un message unique. Le fil rouge est le QR code : chaque support porte un code propre à une zone ou à un agent, ce qui permet de savoir quel canal et quel secteur génèrent les contacts, sans collecter de donnée personnelle. La page Facebook existe d'après le site officiel ; en revanche, nous n'avons pas vérifié l'existence d'une fiche Google Maps optimisée ni d'un compte WhatsApp Business : ce sera un point du diagnostic.");
 }
 
@@ -218,7 +218,7 @@ const { pres, C, HX, H, IMG, WEB, M, MC, LM, LOGO, LOGO_R, nbsp, fr, mfc, pct, T
   T(s, [{ text: 'Natation : piscine mentionnée par le commanditaire, non vérifiée. ', options: { bold: true, color: 'C0504D' } },
         { text: 'Prérequis : infrastructure confirmée et conforme, maître-nageur diplômé, assurance responsabilité civile, autorisations parentales écrites.' }],
     { x: 7.38, y: 5.68, w: 5.3, h: 0.94, fontSize: 10, valign: 'middle' });
-  sources(s, 'Positionnement impact et coût : estimation qualitative KCS, à confirmer avec Das Labor. Dépliants de prévention : daslabor.com, page Conseil santé.');
+  sources(s, 'Positionnement impact et coût : estimation qualitative du cabinet conseil, à confirmer avec Das Labor. Dépliants de prévention : daslabor.com, page Conseil santé.');
   s.addNotes("Le programme d'animation propose neuf formats, positionnés sur une matrice impact et coût. Il s'agit d'une estimation qualitative, à confirmer. Les gains rapides sont les visites guidées, les rencontres avec les biologistes et les ateliers de sensibilisation, qui s'appuient sur les dépliants de prévention déjà produits par le laboratoire. La journée portes ouvertes est plus coûteuse mais très visible. L'initiation à la natation a été suggérée par le commanditaire, qui a mentionné une piscine sur le site : nous ne l'avons pas vérifiée, et elle ne pourra être envisagée qu'avec quatre prérequis : infrastructure conforme, encadrement diplômé, assurance et autorisations parentales.");
 }
 module.exports = K;

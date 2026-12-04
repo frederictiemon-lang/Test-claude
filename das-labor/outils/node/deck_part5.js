@@ -6,7 +6,7 @@ const R = M.roi.real;
 {
   const s = content(5, 'Un tableau de bord hebdomadaire de douze indicateurs pour piloter, ajuster et décider');
   demoTag(s, 9.03, 1.5 - 0.02, 3.75, 'ILLUSTRATIF · DONNÉES FICTIVES');
-  const kpi = [['Visites réalisées', '880', 'portes et lieux'], ['Personnes rencontrées', fr(R['Personnes rencontrées']), 'cumul 4 semaines'], ['Contacts qualifiés', fr(R['Contacts qualifiés']), `${pct(R['Taux de contacts qualifiés'])} des rencontres`],
+  const kpi = [['Visites réalisées', fr(Math.round(880 * R['Personnes rencontrées'] / 1540)), 'portes et lieux'], ['Personnes rencontrées', fr(R['Personnes rencontrées']), 'cumul 4 semaines'], ['Contacts qualifiés', fr(R['Contacts qualifiés']), `${pct(R['Taux de contacts qualifiés'])} des rencontres`],
     ['Consentements', fr(R['Consentements obtenus']), `${pct(R['Taux de consentement (parmi les qualifiés)'])} des qualifiés`], ['Opportunités B2B', '9', 'dans le pipeline'], ['Nouveaux clients B2C', fr(R['Nouveaux clients B2C']), 'codes campagne'],
     ['Nouveaux clients B2B', String(R['Conventions B2B signées']), 'conventions signées'], ['CA attribuable', mfc(R['CA incrémental total']), 'FCFA, projection 12 mois'], ['Panier moyen', `${fr(R['Panier moyen par visite'] / 1000)}${nbsp}k`, 'FCFA par visite'],
     ['Coût d’acquisition', `${fr(R["Coût d'acquisition par nouveau client (B2C + salariés couverts)"] / 1000)}${nbsp}k`, 'FCFA par client'], ['Taux de conversion', pct(R['Taux de conversion en première visite (parmi les consentants)']), 'consentants → visite'], ['ROI', pct(R['ROI sur 12 mois']), 'projection 12 mois']];
@@ -15,7 +15,7 @@ const R = M.roi.real;
     T(s, l, { x: x + 0.12, y: y + 0.08, w: 1.75, h: 0.24, fontSize: 9.5, bold: true, color: i === 11 ? C.background1 : C.accent6 });
     T(s, v, { x: x + 0.12, y: y + 0.3, w: 1.75, h: 0.4, fontSize: 20, bold: true, fontFace: H, color: i === 11 ? C.background1 : C.accent1 });
     T(s, sub, { x: x + 0.12, y: y + 0.7, w: 1.75, h: 0.22, fontSize: 8.5, color: i === 11 ? C.background1 : C.accent6 }); });
-  const wk = ['S1', 'S2', 'S3', 'S4'], met = [310, 380, 410, 440], q = met.map(v => Math.round(v * R['Taux de contacts qualifiés']));
+  const wk = ['S1', 'S2', 'S3', 'S4'], base = [310, 380, 410, 440], tot = Math.round(R['Personnes rencontrées']), met = base.map(v => Math.round(v * tot / 1540)); met[3] += tot - met.reduce((a, b) => a + b, 0); const q = met.map(v => Math.round(v * R['Taux de contacts qualifiés']));
   s.addChart(pres.charts.LINE, [{ name: 'Personnes rencontrées', labels: wk, values: met }, { name: 'Contacts qualifiés', labels: wk, values: q }],
     Object.assign({}, CH, { x: 0.55, y: 4.1, w: 4.3, h: 2.56, chartColors: ['465F95', '9EC9E3'], lineSize: 2.5, lineDataSymbol: 'circle', lineDataSymbolSize: 7, showLegend: true, legendPos: 'b',
       valGridLine: grid(), catGridLine: { style: 'none' }, showValue: false, showTitle: true, title: 'Activité hebdomadaire' }));
@@ -27,7 +27,7 @@ const R = M.roi.real;
   s.addChart(pres.charts.DOUGHNUT, [{ name: 'Consentement', labels: ['Consentants', 'Autres'], values: [cr, 1 - cr] }],
     Object.assign({}, CH, { x: 9.35, y: 4.1, w: 3.43, h: 2.56, holeSize: 70, chartColors: ['465F95', 'E3E9F1'], showLegend: false, showValue: false, showPercent: false, showTitle: true, title: 'Taux de consentement', dataLabelColor: 'FFFFFF' }));
   T(s, pct(cr), { x: 9.35, y: 5.08, w: 3.43, h: 0.6, fontSize: 22, bold: true, fontFace: H, color: C.accent1, align: 'center', valign: 'middle' });
-  sources(s, 'Valeurs fictives dérivées du scénario « réaliste » de démonstration (modèle Excel, onglet ROI). Le tableau de bord réel sera alimenté par la base CRM et les codes campagne comptés à l’accueil.');
+  sources(s, 'Valeurs fictives tirées du scénario « réaliste » du modèle V1 (onglet ROI). En réel : base CRM et codes campagne comptés à l’accueil.');
   s.addNotes("Le tableau de bord suit les douze indicateurs demandés, chaque semaine. Toutes les valeurs affichées sont fictives : elles illustrent la lecture du tableau à partir du scénario réaliste de démonstration. Trois lectures sont prévues : l'activité, avec les rencontres et les contacts qualifiés par semaine ; l'entonnoir de conversion, qui montre où l'on perd des contacts ; et le taux de consentement, indicateur de qualité de la relation et de conformité. En réel, le tableau sera alimenté automatiquement par la base CRM et par le comptage agrégé des codes campagne à l'accueil du laboratoire.");
 }
 
@@ -88,17 +88,17 @@ const R = M.roi.real;
   T(s, 'Logique de réactivation', { x: 11.0, y: 2.15, w: 1.78, h: 0.3, fontSize: 11, bold: true, color: C.accent1 });
   T(s, [{ text: 'Prospects consentants non convertis relancés en mois 2 puis au trimestre suivant', options: { bullet: { indent: 10 }, breakLine: true } }, { text: 'Contacts sans réponse sortis de la base à l’échéance de conservation', options: { bullet: { indent: 10 }, breakLine: true } }, { text: 'Chaque trimestre : un nouvel anneau et une mise à jour de la carte', options: { bullet: { indent: 10 } } }],
     { x: 11.0, y: 2.5, w: 1.78, h: 3.2, fontSize: 9.5, paraSpaceAfter: 6 });
-  sources(s, 'Comptages : lieux des zones B à E recensés dans OpenStreetMap (Nominatim, 30/11/2026), minimum non exhaustif. Séquencement : proposition KCS Advisory.');
+  sources(s, 'Comptages : lieux des zones B à E recensés dans OpenStreetMap (Nominatim, 30/11/2026), minimum non exhaustif. Séquencement : proposition du cabinet conseil.');
   s.addNotes(`Le programme devient récurrent sur un cycle de trois mois : conquête, conversion, fidélisation, puis une nouvelle opération terrain. À chaque trimestre, la couverture s'étend d'un anneau. Le premier trimestre traite le cœur du quartier, à moins de 500 mètres, où OpenStreetMap recense au moins ${n1} commerces, entreprises, écoles et lieux de vie ; le deuxième l'anneau de 500 mètres à 1 kilomètre, avec au moins ${n2} lieux ; le troisième l'anneau jusqu'à 1,5 kilomètre, avec au moins ${n3} lieux. Les prospects consentants non convertis sont relancés, et les contacts inactifs sont supprimés à l'échéance de conservation.`);
 }
 
 // ===================== SLIDE 25 · RECOMMANDATIONS ET DÉCISION =====================
 {
   const s = content(5, 'Dix décisions pour lancer l’expérimentation et statuer sur sa prolongation à partir de faits');
-  const D = [['Valider le concept « Votre laboratoire, c’est aussi votre voisin ! »', 'Direction Das Labor.', 'S-3'], ['Valider le périmètre géographique (anneau 1, puis 1 km)', 'Das Labor. et KCS', 'S-3'],
-    ['Lancer le diagnostic du laboratoire (offre, données, conformité)', 'KCS', 'S-3 à S-2'], ['Fixer les objectifs à partir de la ligne de base', 'Comité de pilotage', 'S-2'],
-    ['Valider le budget : scénario A, B, C ou D', 'Direction Das Labor.', 'S-2'], ['Mettre en place le CRM et déposer les formalités', 'KCS et Das Labor.', 'S-2'],
-    ['Recruter et former l’équipe', 'KCS', 'S-2 à S-1'], ['Lancer l’expérimentation terrain', 'Superviseur', 'S1'],
+  const D = [['Valider le concept « Votre laboratoire, c’est aussi votre voisin ! »', 'Direction Das Labor.', 'S-3'], ['Valider le périmètre géographique (anneau 1, puis 1 km)', 'Das Labor. et CC', 'S-3'],
+    ['Lancer le diagnostic du laboratoire (offre, données, conformité)', 'CC', 'S-3 à S-2'], ['Fixer les objectifs à partir de la ligne de base', 'Comité de pilotage', 'S-2'],
+    ['Valider le budget : scénario A, B, C ou D', 'Direction Das Labor.', 'S-2'], ['Mettre en place le CRM et déposer les formalités', 'CC et Das Labor.', 'S-2'],
+    ['Recruter et former l’équipe', 'CC', 'S-2 à S-1'], ['Lancer l’expérimentation terrain', 'CC', 'S1'],
     ['Tenir l’évaluation intermédiaire à J+15', 'Comité de pilotage', 'S2'], ['Décider de la prolongation : mois 2 et cycle trimestriel', 'Direction Das Labor.', 'S4'] ];
   D.forEach(([t, who, when], i) => { const col = Math.floor(i / 5), row = i % 5; const x = 0.55 + col * 6.2, y = 1.9 + row * 0.69;
     card(s, x, y, 6.03, 0.6, { fill: row % 2 ? C.background1 : C.background2, line: row % 2 ? 'E3E9F1' : undefined });
@@ -112,9 +112,9 @@ const R = M.roi.real;
   s.addNotes("Pour conclure, dix décisions jalonnent la mission, dans l'ordre. Les six premières se prennent avant le lancement : concept, périmètre, diagnostic, objectifs, budget, puis CRM et formalités réglementaires, qui sont sur le chemin critique. Viennent ensuite le recrutement et la formation, le lancement, l'évaluation à J+15 et la décision de prolongation au bilan du mois 1. L'ambition finale : faire de Das Labor le laboratoire de proximité de référence à Cocody Vallon, par une présence territoriale continue, une relation de confiance et une performance commerciale mesurable.");
 }
 
-// ===================== ANNEXE A · OFFRE KCS =====================
+// ===================== ANNEXE A · OFFRE RÉPLICABLE =====================
 {
-  const s = content(6, 'Annexe A · Au-delà de Das Labor. : une offre KCS standardisée et réplicable de conquête territoriale de proximité');
+  const s = content(6, 'Annexe A · Au-delà de Das Labor. : une offre standardisée et réplicable de conquête territoriale de proximité');
   const mods = [['search', 'Diagnostic express', 'Offre, données, conformité, enquête flash'], ['map', 'Cartographie et ciblage', 'OpenStreetMap, zones A à E, anneaux'], ['shirt', 'Concept et kit de campagne', 'Charte client, supports, scripts validés'],
     ['users', 'Déploiement terrain', 'Recrutement, formation, supervision'], ['shield', 'CRM et conformité', 'Formulaire, consentements, formalités'], ['chart', 'Pilotage et ROI', 'Tableau de bord, revues J+15 et J+30'], ['sync', 'Cycle trimestriel', 'Communauté, réactivation, extension']];
   const w = 1.72;
@@ -126,13 +126,13 @@ const R = M.roi.real;
   const cols = [
     ['copy', 'Actifs industrialisables', ['Script de cartographie OpenStreetMap', 'Modèle budgétaire et ROI Excel', 'Formulaire et base CRM types', 'Tableau de bord type', 'Kit conformité : mentions, registre des consentements', 'Guide de formation des agents']],
     ['bullseye', 'Secteurs cibles (hypothèses)', ['Laboratoires et établissements de santé privés, sous réserve déontologique', 'Écoles et établissements privés', 'Assurances et mutuelles', 'Banques de détail', 'Enseignes de distribution', 'Salles de sport et services de proximité']],
-    ['coins', 'Modèle économique proposé', ['Forfait de diagnostic et de conception', 'Déploiement facturé à l’homme-mois', 'Abonnement trimestriel : pilotage, CRM, communauté', 'Tarifs à définir par KCS']] ];
+    ['coins', 'Modèle économique proposé', ['Forfait de diagnostic et de conception', 'Déploiement facturé à l’homme-mois', 'Abonnement trimestriel : pilotage, CRM, communauté', 'Tarifs à définir']] ];
   cols.forEach(([ic, h, items], i) => { const x = 0.55 + i * 4.16;
     card(s, x, 4.18, 3.91, 2.48, { fill: C.background1, line: 'D5DEEA', shadow: true });
     icon(s, ic, x + 0.15, 4.3, 0.44); T(s, h, { x: x + 0.68, y: 4.3, w: 3.1, h: 0.44, fontSize: 12, bold: true, color: C.accent1, fontFace: H, valign: 'middle' });
     T(s, items.map((t, j) => ({ text: t, options: { bullet: { indent: 10 }, breakLine: j < items.length - 1 } })), { x: x + 0.18, y: 4.85, w: 3.6, h: 1.76, fontSize: 10, paraSpaceAfter: 2 }); });
-  sources(s, 'Proposition KCS Advisory. Les secteurs cibles sont des hypothèses non étudiées ; aucun tarif n’est avancé.');
-  s.addNotes("Cette mission peut devenir une offre standardisée du pôle Advisory. Elle se découpe en sept modules, du diagnostic express au cycle trimestriel, que l'on peut vendre ensemble ou séparément. Les actifs développés pour Das Labor. sont réutilisables : le script de cartographie OpenStreetMap, le modèle budgétaire et de ROI, le formulaire CRM, le tableau de bord, le kit de conformité et le guide de formation. Les secteurs cibles listés sont des hypothèses de marché à étudier. Le modèle économique combine un forfait de conception, un déploiement facturé à l'homme-mois et un abonnement trimestriel ; les tarifs restent à définir par KCS.");
+  sources(s, 'Proposition : Les secteurs cibles sont des hypothèses non étudiées ; aucun tarif n’est avancé.');
+  s.addNotes("Cette mission peut devenir une offre standardisée du cabinet conseil. Elle se découpe en sept modules, du diagnostic express au cycle trimestriel, que l'on peut vendre ensemble ou séparément. Les actifs développés pour Das Labor. sont réutilisables : le script de cartographie OpenStreetMap, le modèle budgétaire et de ROI, le formulaire CRM, le tableau de bord, le kit de conformité et le guide de formation. Les secteurs cibles listés sont des hypothèses de marché à étudier. Le modèle économique combine un forfait de conception, un déploiement facturé à l'homme-mois et un abonnement trimestriel ; les tarifs restent à définir.");
 }
 
 // ===================== ANNEXE B · SOURCES =====================
@@ -147,14 +147,14 @@ const R = M.roi.real;
     ['Déontologie : ', 'code de déontologie publié par l’Ordre national des pharmaciens de Côte d’Ivoire, ordrepharmacien.ci (page du 3 mai 2024)'],
     ['WhatsApp : ', 'blog.whatsapp.com, « Introducing WhatsApp Channels » (2023) ; whatsapp.com/channels'],
     ['SMIG : ', 'communiqué du Conseil des ministres du 21/12/2022 (gouv.ci) ; OIT, projet SAW Côte d’Ivoire'],
-    ['Visuels : ', 'photos publiées sur daslabor.com (façade du LBIA, scène au microscope), droits d’usage à confirmer ; maquettes et illustration : KCS'] ];
+    ['Visuels : ', 'photos publiées sur daslabor.com (façade du LBIA, scène au microscope), droits d’usage à confirmer ; maquettes et illustration réalisées pour le projet'], ['Budget : ', 'modèle budgétaire V1, montants arrêtés ; hypothèses de performance du ROI : valeurs de démonstration'] ];
   T(s, src.map(([a, b], i) => [{ text: a, options: { bold: true, color: C.accent3 } }, { text: b, options: { breakLine: i < src.length - 1 } }]).flat(), { x: 0.75, y: 2.42, w: 6.7, h: 4.2, fontSize: 11, paraSpaceAfter: 9 });
   card(s, 7.85, 1.9, 4.93, 4.76, { fill: C.background1, line: 'C0504D', lw: 1 });
   T(s, 'Points à valider avec le laboratoire', { x: 8.05, y: 1.98, w: 4.6, h: 0.32, fontSize: 12.5, bold: true, color: 'C0504D', fontFace: H });
   const pv = ['Actualité de l’offre (médecine du travail, service à domicile, partenaires d’assurance)', 'Statut du biologiste responsable et code de déontologie applicable', 'Données de fréquentation, panier moyen, marge', 'Existence d’une fiche Google Maps et d’un compte WhatsApp Business',
-    'Piscine sur le site : existence et conformité', 'Droits d’usage des photos du site', 'Valeurs réelles des paramètres budgétaires (grilles RH, devis)', 'Délai d’instruction de l’Autorité de protection', 'Veille : projet de loi sur la biologie médicale évoqué en 2026 (AIP)'];
+    'Piscine sur le site : existence et conformité', 'Droits d’usage des photos du site', 'Calibrage des hypothèses de performance du ROI à J+15', 'Délai d’instruction de l’Autorité de protection', 'Veille : projet de loi sur la biologie médicale évoqué en 2026 (AIP)'];
   T(s, pv.map((t, j) => ({ text: t, options: { bullet: { indent: 10 }, breakLine: j < pv.length - 1 } })), { x: 8.05, y: 2.42, w: 4.6, h: 4.2, fontSize: 11, paraSpaceAfter: 8 });
-  sources(s, 'Toute information non listée ici comme sourcée est une hypothèse ou une proposition de KCS Advisory, identifiée comme telle dans les slides.');
+  sources(s, 'Toute information non listée ici comme sourcée est une hypothèse ou une proposition du cabinet conseil, identifiée comme telle dans les slides.');
   s.addNotes("Cette annexe permet de vérifier chaque affirmation. Les informations sur Das Labor. proviennent exclusivement de son site officiel ; la carte, d'OpenStreetMap ; le cadre juridique, du texte de la loi 2013-450 et du code de déontologie publié par l'Ordre des pharmaciens. La colonne de droite liste ce qui doit être confirmé avec le laboratoire avant toute diffusion externe, notamment l'actualité de l'offre, le statut du biologiste responsable, la piscine et les droits d'usage des photos.");
 }
 
