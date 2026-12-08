@@ -24,6 +24,7 @@ Les PowerPoint utilisent Montserrat et Inter, comme le deck officiel : ces polic
 
 ### SGP PERFORMANCE
 - Manuel_des_ecrans_SGP_Performance.docx : 3 onglets, 6 écrans, paramètres (taux sans risque, période, titre de référence), indicateurs, 3 méthodes de valorisation des actions non cotées, écran Passifs / Créances autres / Hors bilan affiché sans calcul.
+- Architecture des écrans (page 2) : redessinée aux couleurs KCS d'après le schéma de navigation du manuel des écrans (barre latérale, 3 onglets, 6 écrans, écrans avec ou sans client, affichage brut).
 - Decoupage_Fonctionnel_SGP_Performance.xlsx : contrôle de cohérence du périmètre.
 - Aucune capture réelle n'est fournie : le visuel d'en-tête est une représentation schématique, sans valeurs, signalée comme telle sur la fiche.
 
@@ -38,6 +39,7 @@ Les PowerPoint utilisent Montserrat et Inter, comme le deck officiel : ces polic
 - Optimisation fiscale : pré-remplissage automatique des critères depuis les données SGP (données fiscales issues d'un classeur de test selon le manuel back) ; détail des anomalies connues (patentes microfinance, deux critères de donation non comptés).
 - SGP Performance : méthode de valorisation par le capital nominal (non disponible selon le manuel) ; précision décimale des indicateurs obligataires (arrondi signalé comme défaut).
 - ATLANTIS SGP : URL et marque de l'environnement de test visibles dans le guide.
+- ATLANTIS SGP : regroupement des neuf domaines en trois familles (le client, son patrimoine, produits et référentiels) : choix de présentation, pas une structure de menus de l'application.
 
 ## Points à compléter si souhaité
 
