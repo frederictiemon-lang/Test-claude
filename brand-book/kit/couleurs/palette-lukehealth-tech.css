@@ -1,0 +1,30 @@
+/* LukeHealth Tech · Palette de marque · Version 1.0 (décembre 2026), soumise à validation
+   Couleurs du logo : relevées sur le fichier maître (PNG 4000 x 1985 px extrait de LUKE_V_26_09_22.pptx).
+   Couleurs complémentaires : propositions de direction artistique, à valider.
+   CMJN : conversion colorimétrique relative depuis sRGB, profil construit avec ArgyllCMS
+   à partir des données FOGRA39L (couché, ISO 12647-2), GCR léger. À confirmer par l'imprimeur.
+   Aucune référence Pantone n'a été attribuée. */
+:root {
+  /* Couleurs du logo (vérifiées) */
+  --lht-turquoise:          #1A9BAA; /* RVB 26 155 170   · CMJN 77 11 28 11 · logotype */
+  --lht-turquoise-profond:  #0094A3; /* RVB 0 148 163    · CMJN 79 12 29 15 · TECH, trait gauche */
+  --lht-cyan:               #14B1C4; /* RVB 20 177 196   · CMJN 74 3 23 3   · trait droit */
+  --lht-orange:             #F37B2B; /* RVB 243 123 43   · CMJN 0 61 93 2   · bras du symbole */
+  --lht-rouge-corail:       #EA453A; /* RVB 234 69 58    · CMJN 0 87 83 2   · fin du dégradé de la jambe */
+
+  /* Couleurs complémentaires (propositions) */
+  --lht-bleu-petrole:       #183B45; /* RVB 24 59 69     · CMJN 91 40 35 72 */
+  --lht-gris-clair:         #F3F7F8; /* RVB 243 247 248  · CMJN 5 3 4 0 */
+  --lht-gris-texte:         #53656B; /* RVB 83 101 107   · CMJN 64 41 40 39 */
+  --lht-blanc:              #FFFFFF;
+
+  /* Dégradés */
+  --lht-degrade-elan: linear-gradient(135deg, #F37B2B, #EA453A); /* repris de la jambe du symbole */
+  --lht-degrade-flux: linear-gradient(135deg, #0094A3, #14B1C4); /* proposition */
+
+  /* Typographies (recommandations) */
+  --lht-font-titres: "Manrope", Arial, sans-serif;
+  --lht-font-texte:  "Inter", Arial, sans-serif;
+}
+/* Contrastes WCAG 2.1 utiles : turquoise sur blanc 3,33:1 (grand texte uniquement) ;
+   bleu pétrole sur blanc 12,00:1 ; gris texte sur blanc 6,10:1 ; blanc sur bleu pétrole 12,00:1. */

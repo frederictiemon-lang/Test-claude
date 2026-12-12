@@ -1,0 +1,30 @@
+LUKEHEALTH TECH · BRAND GUIDELINES · VERSION 1.0 (DÉCEMBRE 2026)
+Document soumis à validation.
+
+CONTENU
+1. LukeHealthTech_BrandGuidelines_V1.0_ecran.pdf
+   40 pages A4 portrait, sans fonds perdus, images allégées pour la lecture à l'écran.
+   Le sommaire est cliquable.
+2. LukeHealthTech_BrandGuidelines_V1.0_impression-fonds-perdus-3mm.pdf
+   Même contenu, format 216 x 303 mm (A4 + 3 mm de fond perdu sur chaque bord),
+   TrimBox définie au format A4, images en pleine définition, polices embarquées.
+   Fichier en RVB : la conversion CMJN se fait chez l'imprimeur, sur bon à tirer.
+3. kit/logos
+   PNG transparents, détourés à partir du seul fichier disponible : l'image du logo
+   (4000 x 1985 px) contenue dans la présentation LUKE_V_26_09_22.pptx.
+   - logo_principal_couleur.png (3437 x 624 px) : logo d'origine, recadré, non modifié.
+   - logo_fonds-fonces, logo_blanc, logo_bleu-petrole, logo_noir, symbole_* :
+     versions dérivées, à approuver avant usage.
+   Limite : à 300 ppi, le PNG couvre une impression d'environ 290 mm de large.
+   Le fichier vectoriel (SVG, PDF, EPS) reste à obtenir auprès du concepteur du logo.
+4. kit/polices
+   Manrope (6 graisses) et Inter (5 graisses + italique), instances statiques TTF
+   générées depuis les fichiers variables du dépôt google/fonts.
+   Licence SIL Open Font License 1.1 (fichiers OFL_*.txt), usage libre, y compris commercial.
+5. kit/couleurs/palette-lukehealth-tech.css
+   Variables CSS de la palette, avec valeurs RVB et CMJN en commentaire.
+
+POINTS À VALIDER
+La liste complète figure en page 39 du guide (document KCS non reçu, fichier vectoriel,
+police du logotype, graphie du nom, statut de la signature, propositions de direction
+artistique, seuils techniques, CMJN, photographies, mentions légales).
