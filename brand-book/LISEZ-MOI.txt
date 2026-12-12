@@ -23,6 +23,16 @@ CONTENU
    Licence SIL Open Font License 1.1 (fichiers OFL_*.txt), usage libre, y compris commercial.
 5. kit/couleurs/palette-lukehealth-tech.css
    Variables CSS de la palette, avec valeurs RVB et CMJN en commentaire.
+6. LukeHealthTech_BrandGuidelines_V1.0_modifiable.docx
+   Version Word des 40 pages, reconstruite à partir des mêmes sources que le PDF.
+   Chaque page = un fond graphique (visuels, formes, logos) placé derrière le texte,
+   et le texte dans des cadres positionnés, modifiable (titres, paragraphes, tableaux,
+   légendes, en-têtes et pieds de page). Polices Manrope et Inter incorporées.
+   Restent en image : les maquettes réduites ou inclinées (papier à en-tête, cartes,
+   site, gabarits PowerPoint et réseaux sociaux, page exemple p. 21) et les textes
+   inclus dans des schémas (diagramme Humain, Technologie, Santé).
+   Pour remplacer un visuel, il faut modifier l'image de fond de la page concernée.
+   Un texte rallongé peut déborder de son cadre : agrandir le cadre ou raccourcir le texte.
 
 POINTS À VALIDER
 La liste complète figure en page 39 du guide (document KCS non reçu, fichier vectoriel,
