@@ -1,0 +1,56 @@
+LUKEHEALTH TECH · CORPORATE BRAND APPLICATION BOOK · VERSION DE TRAVAIL (DÉCEMBRE 2026)
+Document soumis à validation. Toutes les applications présentées sont des propositions.
+
+CONTENU
+1. LukeHealthTech_Corporate_Brand_Application_Book.pptx
+   33 diapositives 16:9 (32 diapositives de la mission + 1 annexe de crédits), modifiables.
+   Construit sur un thème et des dispositions nommées : couleurs de la charte, Manrope pour
+   les titres, Inter pour le texte. Chaque diapositive porte en commentaire ce qui est
+   incrusté, fictif ou à valider.
+2. LukeHealthTech_Corporate_Brand_Application_Book.pdf
+   Même contenu, polices embarquées, images jusqu'à 300 ppi.
+3. visuels-HD/
+   Les scènes photographiques en haute définition (au moins 1920 px de large, la plupart
+   en 3840 px), numérotées selon la diapositive principale qui les utilise.
+4. rendus-originaux/
+   Les supports à plat (carte de visite, papier à en-tête, chemise, kakémono, signalétique,
+   écrans, publications, stand...), en PNG, tels qu'ils ont été incrustés dans les scènes.
+5. CREDITS.txt
+   Auteur, licence, lien Wikimedia Commons et diapositives concernées pour chaque photo.
+
+MÉTHODE
+· Photographies réelles, toutes issues de Wikimedia Commons, sous licence CC0 ou CC BY 2.0.
+  Aucune image n'a été générée par intelligence artificielle.
+· Le logo est inséré tel quel à partir des fichiers du kit de marque (logo_principal_couleur.png ;
+  symbole_couleur.png pour la broderie) : ni redessiné, ni recoloré, ni déformé.
+  Seuls l'éclairage et la perspective de la photo s'appliquent quand il est imprimé,
+  brodé ou peint dans une scène.
+· Les marques tierces visibles sur les photos d'origine (fabricants, organisateurs, œuvre
+  peinte) ont été retirées ou entièrement recouvertes.
+
+POINTS DE VIGILANCE
+1. Photomontages de principe. Les lieux, installations et événements montrés n'existent pas
+   sous cette forme. En particulier :
+   · diapositives 9 et 13 : couloir d'un hôpital de Lagos (établissement non identifié) ;
+     panneaux ajoutés ou remplacés ;
+   · diapositive 11 : photo prise dans des bureaux, pas dans un hôpital ;
+   · diapositives 22 à 24 : photo prise à Abidjan lors d'une autre manifestation
+     (WikiConvention francophone 2023). LukeHealth Tech n'y était pas associée ; écran et
+     kakémono remplacés, cadrage sans les personnes présentes ni les supports des organisateurs.
+2. Droit à l'image. Les licences CC0 et CC BY portent sur le droit d'auteur des photos, pas sur
+   le droit à l'image des personnes photographiées (voir la FAQ de Creative Commons :
+   https://creativecommons.org/faq/). Les autorisations des modèles n'ont pas été vérifiées.
+   Pour une diffusion publique ou publicitaire, prévoir des photos de vos équipes ou des
+   photos avec autorisation des modèles.
+3. Licence CC BY 2.0 (photos WOCinTech Chat) : l'attribution doit accompagner toute diffusion
+   et la licence interdit de laisser entendre un soutien de l'auteur. Texte de la licence :
+   https://creativecommons.org/licenses/by/2.0/legalcode
+4. Contenus fictifs : noms (Prénom NOM), téléphones, adresses électroniques, site
+   (www.lukehealth.example), QR code, interfaces et données affichées. À remplacer par les
+   informations validées.
+5. « Technology for Better Healthcare » est une proposition de signature, non adoptée.
+   Les autres accroches et libellés de signalétique sont donnés à titre d'exemple.
+6. Le stand (diapositive 21) est présenté en élévation de principe, cotes indicatives :
+   aucune photo de stand sous licence libre ne convenait.
+7. Polices : Manrope et Inter (licence SIL OFL, fournies dans le kit du Brand Book) doivent
+   être installées pour modifier le PPTX sans substitution de police.
