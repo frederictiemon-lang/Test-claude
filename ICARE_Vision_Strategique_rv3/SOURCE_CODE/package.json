@@ -1,0 +1,1 @@
+{"name":"icare-vision-strategique","version":"1.0.0","private":true,"description":"Génération du PowerPoint ICARE","scripts":{"build":"node build.js"},"dependencies":{"d3-geo":"^3.1.2","pptxgenjs":"^4.0.1","react":"^19.3.1","react-dom":"^19.3.1","react-icons":"^5.7.0","sharp":"^0.35.6","topojson-client":"^3.1.0","world-atlas":"^2.0.2"}}
