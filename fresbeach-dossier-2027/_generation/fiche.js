@@ -45,7 +45,7 @@ const figures = figTable([
   ["Fres’Beach 2 : budget", "2 500 000 FCFA", "prev", "Budget prévisionnel ; réalisé non communiqué"],
   ["Fres’Beach 3 : date", "5 avril 2026", "ok", "Lieu non communiqué"],
   ["Fres’Beach 3 : fréquentation", "5 000 participants", "decl", "Méthode de comptage à préciser"],
-  ["Fres’Beach 3 : budget global", "« 4 0000 000 FCFA »", "conf", "4 000 000 ou 40 000 000 FCFA ?"],
+  ["Fres’Beach 3 : budget global", "4 000 000 FCFA", "ok", "Montant confirmé par l’organisation en décembre 2026"],
   ["Fres’Beach 3 : résultat financier", "Équilibré", "decl", "Pièces justificatives non communiquées"],
   ["Fres’Beach 3 : audience numérique", "1 000 000 de vues avec MAA BIO", "decl", "Plateforme, période, méthode à préciser"],
   ["Partenaires institutionnels", "2 : mairie de Fresco, Conseil régional du Gboklè", "ok", "Présents aux trois éditions"],
@@ -71,7 +71,6 @@ function todo(rows) {
 }
 
 const toConfirm = todo([
-  ["Budget global de Fres’Beach 3", "Ch. 03, fiche FB3 ; ch. 04", "Communiqué « 4 0000 000 FCFA » : 4 000 000 ou 40 000 000 FCFA ?", "Haute"],
   ["Fréquentation réelle des éditions 1 et 2", "Ch. 03 ; ch. 04 (graphique)", "Existe-t-il un comptage ? Sinon, conserver la mention de prévision.", "Haute"],
   ["Méthode de comptage des 5 000 participants (2026)", "En bref ; ch. 03 ; ch. 04", "Billetterie, comptage aux accès, estimation visuelle ?", "Haute"],
   ["Million de vues associé à MAA BIO", "Ch. 03 ; ch. 04", "Plateforme, période, nature des vues, captures ; rôle exact de MAA BIO (média, partenaire, prestataire) ?", "Haute"],
