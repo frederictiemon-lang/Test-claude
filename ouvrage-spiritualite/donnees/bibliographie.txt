@@ -1,0 +1,236 @@
+# cle|type|auteurs|annee|titre|edition ou revue|doi ou lien|verification
+abimbola1976|b|Abimbola, W.|1976|Ifá: An Exposition of Ifá Literary Corpus|Ibadan, Oxford University Press Nigeria||V
+alston1991|b|Alston, W. P.|1991|Perceiving God: The Epistemology of Religious Experience|Ithaca, Cornell University Press||V
+altglas2014|b|Altglas, V.|2014|From Yoga to Kabbalah: Religious Exoticism and the Logics of Bricolage|New York, Oxford University Press||V
+aries1977|b|Ariès, P.|1977|L'Homme devant la mort|Paris, Seuil||V
+arzy2006|a|Arzy, S., Seeck, M., Ortigue, S., Spinelli, L. et Blanke, O.|2006|Induction of an illusory shadow person|Nature, 443, p. 287|10.1038/443287a|V
+asad1993|b|Asad, T.|1993|Genealogies of Religion|Baltimore, Johns Hopkins University Press||V
+assmann2001|b|Assmann, J.|2001|Tod und Jenseits im alten Ägypten|Munich, Beck (trad. fr. Mort et au-delà dans l'Égypte ancienne, Rocher, 2003)||V
+auge1982|b|Augé, M.|1982|Génie du paganisme|Paris, Gallimard||V
+barbour1997|b|Barbour, I. G.|1997|Religion and Science: Historical and Contemporary Issues|San Francisco, HarperSanFrancisco||V
+bascom1969|b|Bascom, W.|1969|Ifa Divination: Communication between Gods and Men in West Africa|Bloomington, Indiana University Press||V
+bay1998|b|Bay, E. G.|1998|Wives of the Leopard: Gender, Politics, and Culture in the Kingdom of Dahomey|Charlottesville, University of Virginia Press||V
+beauregard2006|a|Beauregard, M. et Paquette, V.|2006|Neural correlates of a mystical experience in Carmelite nuns|Neuroscience Letters, 405(3), p. 186-190|10.1016/j.neulet.2006.06.060|V
+beheim2021|a|Beheim, B. et al.|2021|Treatment of missing data determined conclusions regarding moralizing gods|Nature, 595, E29-E34|10.1038/s41586-021-03655-4|V
+bell1992|b|Bell, C.|1992|Ritual Theory, Ritual Practice|New York, Oxford University Press||V
+bem2011|a|Bem, D. J.|2011|Feeling the future: Experimental evidence for anomalous retroactive influences on cognition and affect|Journal of Personality and Social Psychology, 100(3), p. 407-425|10.1037/a0021524|V
+benson2006|a|Benson, H. et al.|2006|Study of the Therapeutic Effects of Intercessory Prayer (STEP) in cardiac bypass patients|American Heart Journal, 151(4), p. 934-942|10.1016/j.ahj.2005.05.028|V
+bergson1932|b|Bergson, H.|1932|Les deux sources de la morale et de la religion|Paris, Alcan||V
+bernardi2001|a|Bernardi, L. et al.|2001|Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms: comparative study|BMJ, 323, p. 1446-1449|10.1136/bmj.323.7327.1446|V
+besant1905|b|Besant, A. et Leadbeater, C. W.|1905|Thought-Forms|Londres, Theosophical Publishing Society||V
+birmingham|w|University of Birmingham|s. d.|The Birmingham Qur'an Manuscript||https://www.birmingham.ac.uk/|W
+blanke2002|a|Blanke, O., Ortigue, S., Landis, T. et Seeck, M.|2002|Stimulating illusory own-body perceptions|Nature, 419, p. 269-270|10.1038/419269a|V
+blavatsky_key|p|Blavatsky, H. P.|1889|The Key to Theosophy|Londres, Theosophical Publishing ; projet Gutenberg n° 55618|https://www.gutenberg.org/ebooks/55618|G
+blier1995|b|Blier, S. P.|1995|African Vodun: Art, Psychology, and Power|Chicago, University of Chicago Press||V
+bockie1993|b|Bockie, S.|1993|Death and the Invisible Powers: The World of Kongo Belief|Bloomington, Indiana University Press||V
+borde2003|a|Borde, A., Guth, A. H. et Vilenkin, A.|2003|Inflationary Spacetimes Are Incomplete in Past Directions|Physical Review Letters, 90, 151301|10.1103/PhysRevLett.90.151301|V
+borjigin2013|a|Borjigin, J. et al.|2013|Surge of neurophysiological coherence and connectivity in the dying brain|PNAS, 110(35), p. 14432-14437|10.1073/pnas.1308285110|V
+bottero1989|b|Bottéro, J. et Kramer, S. N.|1989|Lorsque les dieux faisaient l'homme|Paris, Gallimard||V
+bourguignon1973|b|Bourguignon, E. (dir.)|1973|Religion, Altered States of Consciousness, and Social Change|Columbus, Ohio State University Press||V
+boyer2001|b|Boyer, P.|2001|Et l'homme créa les dieux|Paris, Robert Laffont||V
+brown1997|b|Brown, R. E.|1997|An Introduction to the New Testament|New York, Doubleday (trad. fr. Que sait-on du Nouveau Testament ?, Bayard, 2000)||V
+bryant2009|b|Bryant, E. F.|2009|The Yoga Sūtras of Patañjali|New York, North Point Press||V
+burkert1987|b|Burkert, W.|1987|Ancient Mystery Cults|Cambridge (Mass.), Harvard University Press||V
+bynum1987|b|Bynum, C. W.|1987|Holy Feast and Holy Fast|Berkeley, University of California Press||V
+campbell1949|b|Campbell, J.|1949|The Hero with a Thousand Faces|New York, Pantheon||V
+campbellh2012|b|Campbell, H. A. (dir.)|2013|Digital Religion|Londres, Routledge||P:catalogue : 2012
+carhart2012|a|Carhart-Harris, R. L. et al.|2012|Neural correlates of the psychedelic state as determined by fMRI studies with psilocybin|PNAS, 109(6), p. 2138-2143|10.1073/pnas.1119598109|V
+castelnovo2015|a|Castelnovo, A., Cavallotti, S., Gambini, O. et D'Agostino, A.|2015|Post-bereavement hallucinatory experiences: A critical overview of population and clinical studies|Journal of Affective Disorders, 186, p. 266-274|10.1016/j.jad.2015.07.032|V
+certeau1982|b|Certeau, M. de|1982|La fable mystique|Paris, Gallimard||V
+chalmers1995|a|Chalmers, D. J.|1995|Facing Up to the Problem of Consciousness|Journal of Consciousness Studies, 2(3), p. 200-219||N
+chalmers1996|b|Chalmers, D. J.|1996|The Conscious Mind|New York, Oxford University Press||V
+cheng1997|b|Cheng, A.|1997|Histoire de la pensée chinoise|Paris, Seuil||V
+chittick1989|b|Chittick, W. C.|1989|The Sufi Path of Knowledge|Albany, SUNY Press||V
+ciase2021|w|Commission indépendante sur les abus sexuels dans l'Église (CIASE)|2021|Les violences sexuelles dans l'Église catholique, France 1950-2020, rapport final||https://www.ciase.fr/|W
+cogitate2025|a|Cogitate Consortium et al.|2025|Adversarial testing of global neuronal workspace and integrated information theories of consciousness|Nature, 642, p. 133-142|10.1038/s41586-025-08888-1|V
+copenhaver1992|b|Copenhaver, B. P.|1992|Hermetica|Cambridge, Cambridge University Press||V
+corbin1958|b|Corbin, H.|1958|L'imagination créatrice dans le soufisme d'Ibn 'Arabî|Paris, Flammarion||V
+damasio1994|b|Damasio, A. R.|1994|Descartes' Error: Emotion, Reason, and the Human Brain|New York, Putnam (trad. fr. L'erreur de Descartes, Odile Jacob, 1995)||V
+damasio1999|b|Damasio, A. R.|1999|The Feeling of What Happens|New York, Harcourt Brace (trad. fr. Le sentiment même de soi, Odile Jacob, 1999)||V
+darley1973|a|Darley, J. M. et Batson, C. D.|1973|“From Jerusalem to Jericho”: A study of situational and dispositional variables in helping behavior|Journal of Personality and Social Psychology, 27(1), p. 100-108|10.1037/h0034449|V
+dehaene2014|b|Dehaene, S.|2014|Le code de la conscience|Paris, Odile Jacob||V
+dennett1991|b|Dennett, D. C.|1991|Consciousness Explained|Boston, Little, Brown||V
+deroche2014|b|Déroche, F.|2014|Qur'ans of the Umayyads|Leyde, Brill||V
+dieterlen1951|b|Dieterlen, G.|1951|Essai sur la religion bambara|Paris, Presses universitaires de France||V
+dietrich2012|a|Dietrich, O., Heun, M., Notroff, J., Schmidt, K. et Zarnkow, M.|2012|The role of cult and feasting in the emergence of Neolithic communities. New evidence from Göbekli Tepe, south-eastern Turkey|Antiquity, 86, p. 674-695|10.1017/S0003598X00047840|V
+doblin1991|a|Doblin, R.|1991|Pahnke's “Good Friday Experiment”: A Long-Term Follow-Up and Methodological Critique|Journal of Transpersonal Psychology, 23(1), p. 1-28||N
+donner2010|b|Donner, F. M.|2010|Muhammad and the Believers|Cambridge (Mass.), Harvard University Press||V
+draper1989|a|Draper, P.|1989|Pain and Pleasure: An Evidential Problem for Theists|Noûs, 23(3), p. 331-350|10.2307/2215486|V
+dundas2002|b|Dundas, P.|2002|The Jains|Londres, Routledge, 2e éd.||V
+durkheim1912|b|Durkheim, É.|1912|Les formes élémentaires de la vie religieuse|Paris, Alcan||V
+eliade1957|b|Eliade, M.|1965|Le sacré et le profane|Paris, Gallimard (éd. originale allemande, 1957)||P:édition allemande de 1957 trouvée
+ellenberger1970|b|Ellenberger, H. F.|1970|The Discovery of the Unconscious|New York, Basic Books||V
+elzein2009|b|El-Zein, A.|2009|Islam, Arabs, and the Intelligent World of the Jinn|Syracuse, Syracuse University Press||V
+faivre1986|b|Faivre, A.|1986|Accès de l'ésotérisme occidental|Paris, Gallimard||V
+farias2020|a|Farias, M., Maraldi, E., Wallenkampf, K. C. et Lucchetti, G.|2020|Adverse events in meditation practices and meditation-based therapies: a systematic review|Acta Psychiatrica Scandinavica, 142(5), p. 374-393|10.1111/acps.13225|V
+finkelstein2001|b|Finkelstein, I. et Silberman, N. A.|2001|The Bible Unearthed|New York, Free Press (trad. fr. La Bible dévoilée, Bayard, 2002)||V
+flood1996|b|Flood, G.|1996|An Introduction to Hinduism|Cambridge, Cambridge University Press||V
+forman1990|b|Forman, R. K. C. (dir.)|1990|The Problem of Pure Consciousness|New York, Oxford University Press||V
+foucault2001|b|Foucault, M.|2001|L'herméneutique du sujet. Cours au Collège de France, 1981-1982|Paris, Gallimard/Seuil||V
+fowden1986|b|Fowden, G.|1986|The Egyptian Hermes|Cambridge, Cambridge University Press||V
+frankl1946|b|Frankl, V. E.|1946|...trotzdem Ja zum Leben sagen|Vienne (trad. fr. Découvrir un sens à sa vie)||V
+friston2010|a|Friston, K.|2010|The free-energy principle: a unified brain theory?|Nature Reviews Neuroscience, 11, p. 127-138|10.1038/nrn2787|V
+galak2012|a|Galak, J., LeBoeuf, R. A., Nelson, L. D. et Simmons, J. P.|2012|Correcting the past: Failures to replicate psi|Journal of Personality and Social Psychology, 103(6), p. 933-948|10.1037/a0029709|V
+garfield1995|b|Garfield, J. L.|1995|The Fundamental Wisdom of the Middle Way|New York, Oxford University Press||V
+gebauer2018|a|Gebauer, J. E. et al.|2018|Mind-Body Practices and the Self: Yoga and Meditation Do Not Quiet the Ego but Instead Boost Self-Enhancement|Psychological Science, 29(8), p. 1299-1308|10.1177/0956797618764621|V
+gethin1998|b|Gethin, R.|1998|The Foundations of Buddhism|Oxford, Oxford University Press||V
+ghazali_trad|p|Al-Ghazali|vers 1108|La Délivrance de l'erreur|trad. angl. de Cl. Field, The Confessions of Al Ghazzali, projet Gutenberg n° 58977|https://www.gutenberg.org/ebooks/58977|G
+glaze1981|b|Glaze, A. J.|1981|Art and Death in a Senufo Village|Bloomington, Indiana University Press||V
+goyal2014|a|Goyal, M. et al.|2014|Meditation Programs for Psychological Stress and Well-being: A Systematic Review and Meta-analysis|JAMA Internal Medicine, 174(3), p. 357-368|10.1001/jamainternmed.2013.13018|V
+granqvist2005|a|Granqvist, P. et al.|2005|Sensed presence and mystical experiences are predicted by suggestibility, not by the application of transcranial weak complex magnetic fields|Neuroscience Letters, 379(1), p. 1-6|10.1016/j.neulet.2004.10.057|V
+griaule1948|b|Griaule, M.|1948|Dieu d'eau: entretiens avec Ogotemmêli|Paris, Éditions du Chêne||N
+griaule1965|b|Griaule, M. et Dieterlen, G.|1965|Le renard pâle|Paris, Institut d'ethnologie||V
+griffiths2006|a|Griffiths, R. R., Richards, W. A., McCann, U. et Jesse, R.|2006|Psilocybin can occasion mystical-type experiences having substantial and sustained personal meaning and spiritual significance|Psychopharmacology, 187(3), p. 268-283|10.1007/s00213-006-0457-5|V
+gross2002|a|Gross, J. J.|2002|Emotion regulation: Affective, cognitive, and social consequences|Psychophysiology, 39(3), p. 281-291|10.1017/S0048577201393198|V
+grossmann2017|a|Grossmann, I.|2017|Wisdom in Context|Perspectives on Psychological Science, 12(2), p. 233-257|10.1177/1745691616672066|V
+gyekye1995|b|Gyekye, K.|1987|An Essay on African Philosophical Thought: The Akan Conceptual Scheme|Cambridge, Cambridge University Press (éd. rév., Philadelphie, Temple University Press, 1995)||V
+hacking1995|b|Hacking, I.|1995|Rewriting the Soul|Princeton, Princeton University Press||V
+hadot1963|b|Hadot, P.|1963|Plotin ou la simplicité du regard|Paris, Plon||V
+hadot1981|b|Hadot, P.|1981|Exercices spirituels et philosophie antique|Paris, Études augustiniennes||V
+hagger2016|a|Hagger, M. S. et al.|2016|A Multilab Preregistered Replication of the Ego-Depletion Effect|Perspectives on Psychological Science, 11(4), p. 546-573|10.1177/1745691616652873|V
+halbwachs1925|b|Halbwachs, M.|1925|Les cadres sociaux de la mémoire|Paris, Alcan||V
+haliburton1971|b|Haliburton, G. M.|1971|The Prophet Harris|Londres, Longman||V
+hampateba1972|b|Hampâté Bâ, A.|1972|Aspects de la civilisation africaine|Paris, Présence africaine||V
+hampateba1980|b|Hampâté Bâ, A.|1980|Vie et enseignement de Tierno Bokar, le sage de Bandiagara|Paris, Seuil||V
+hanegraaff2012|b|Hanegraaff, W. J.|2012|Esotericism and the Academy: Rejected Knowledge in Western Culture|Cambridge, Cambridge University Press||V
+harrison2015|b|Harrison, P.|2015|The Territories of Science and Religion|Chicago, University of Chicago Press||V
+hecker2015|a|Hecker, T., Braitmayer, L. et van Duijl, M.|2015|Global mental health and trauma exposure: the current evidence for the relationship between traumatic experiences and spirit possession|European Journal of Psychotraumatology, 6, 29126|10.3402/ejpt.v6.29126|V
+henricks1989|b|Henricks, R. G.|1989|Lao-tzu: Te-Tao Ching|New York, Ballantine||N
+herskovits1938|b|Herskovits, M. J.|1938|Dahomey: An Ancient West African Kingdom|New York, J. J. Augustin, 2 vol.||V
+hick1966|b|Hick, J.|1966|Evil and the God of Love|Londres, Macmillan||V
+hick1989|b|Hick, J.|1989|An Interpretation of Religion|New Haven, Yale University Press||V
+hill2000|a|Hill, P. C. et al.|2000|Conceptualizing Religion and Spirituality: Points of Commonality, Points of Departure|Journal for the Theory of Social Behaviour, 30(1), p. 51-77|10.1111/1468-5914.00119|V
+hobson2018|a|Hobson, N. M., Schroeder, J., Risen, J. L., Xygalatas, D. et Inzlicht, M.|2018|The Psychology of Rituals: An Integrative Review and Process-Based Framework|Personality and Social Psychology Review, 22(3), p. 260-284|10.1177/1088868317734944|V
+hornung1971|b|Hornung, E.|1971|Der Eine und die Vielen|Darmstadt, WBG (trad. fr. Les dieux de l'Égypte, Rocher, 1986)||V
+horton1971|a|Horton, R.|1971|African Conversion|Africa, 41(2), p. 85-108||N
+hountondji1976|b|Hountondji, P. J.|1976|Sur la « philosophie africaine »: critique de l'ethnophilosophie|Paris, Maspero||N
+hufford1982|b|Hufford, D. J.|1982|The Terror That Comes in the Night|Philadelphie, University of Pennsylvania Press||V
+huss2014|a|Huss, B.|2014|Spirituality: The Emergence of a New Cultural Category and its Challenge to the Religious and the Secular|Journal of Contemporary Religion, 29(1), p. 47-60|10.1080/13537903.2014.864803|V
+huxley1945|b|Huxley, A.|1945|The Perennial Philosophy|New York, Harper & Brothers||V
+idel1988|b|Idel, M.|1988|Kabbalah: New Perspectives|New Haven, Yale University Press||V
+idowu1962|b|Idowu, E. B.|1962|Olódùmarè: God in Yoruba Belief|Londres, Longmans||V
+james1890|b|James, W.|1890|The Principles of Psychology|New York, Henry Holt, 2 vol.||V
+james1902|b|James, W.|1902|The Varieties of Religious Experience|New York, Longmans, Green (trad. fr. L'expérience religieuse, F. Abauzit, 1906)||V
+juhe2008|a|Juhé-Beaulaton, D.|2008|Sacred Forests and the Global Challenge of Biodiversity Conservation: The Case of Benin and Togo|Journal for the Study of Religion, Nature and Culture, 2(3), p. 351-372||W
+jung1912|b|Jung, C. G.|1912|Wandlungen und Symbole der Libido|Leipzig, Deuticke||V
+jung1964|b|Jung, C. G. (dir.)|1964|L'homme et ses symboles|Paris, Pont Royal/Robert Laffont||V
+kagame1956|b|Kagame, A.|1956|La philosophie băntu-rwandaise de l'Être|Bruxelles, Académie royale des sciences coloniales||V
+kagame1976|b|Kagame, A.|1976|La philosophie bantu comparée|Paris, Présence africaine||V
+kahneman2009|a|Kahneman, D. et Klein, G.|2009|Conditions for intuitive expertise: A failure to disagree|American Psychologist, 64(6), p. 515-526|10.1037/a0016755|V
+kahneman2011|b|Kahneman, D.|2011|Thinking, Fast and Slow|New York, Farrar, Straus and Giroux||V
+katz1978|b|Katz, S. T. (dir.)|1978|Mysticism and Philosophical Analysis|New York, Oxford University Press||V
+keltner2003|a|Keltner, D. et Haidt, J.|2003|Approaching awe, a moral, spiritual, and aesthetic emotion|Cognition and Emotion, 17(2), p. 297-314|10.1080/02699930302297|V
+king2003|b|King, K. L.|2003|What Is Gnosticism?|Cambridge (Mass.), Harvard University Press||V
+konvalinka2011|a|Konvalinka, I. et al.|2011|Synchronized arousal between performers and related spectators in a fire-walking ritual|PNAS, 108(20), p. 8514-8519|10.1073/pnas.1016955108|V
+kral2022|a|Kral, T. R. A. et al.|2022|Absence of structural brain changes from mindfulness-based stress reduction: Two combined randomized controlled trials|Science Advances, 8(20), eabk3316|10.1126/sciadv.abk3316|V
+lazar2005|a|Lazar, S. W. et al.|2005|Meditation experience is associated with increased cortical thickness|NeuroReport, 16(17), p. 1893-1897|10.1097/01.wnr.0000186598.66243.19|V
+levistrauss1958|b|Lévi-Strauss, C.|1958|Anthropologie structurale|Paris, Plon||N
+lewis1971|b|Lewis, I. M.|1971|Ecstatic Religion|Harmondsworth, Penguin||V
+lewis2000|b|Lewis, F. D.|2000|Rumi: Past and Present, East and West|Oxford, Oneworld||V
+libet1983|a|Libet, B., Gleason, C. A., Wright, E. W. et Pearl, D. K.|1983|Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential)|Brain, 106(3), p. 623-642|10.1093/brain/106.3.623|V
+lifton1961|b|Lifton, R. J.|1961|Thought Reform and the Psychology of Totalism|New York, Norton||V
+lindahl2017|a|Lindahl, J. R., Fisher, N. E., Cooper, D. J., Rosen, R. K. et Britton, W. B.|2017|The varieties of contemplative experience: A mixed-methods study of meditation-related challenges in Western Buddhists|PLOS ONE, 12(5), e0176239|10.1371/journal.pone.0176239|V
+loftus1974|a|Loftus, E. F. et Palmer, J. C.|1974|Reconstruction of automobile destruction: An example of the interaction between language and memory|Journal of Verbal Learning and Verbal Behavior, 13(5), p. 585-589|10.1016/S0022-5371(74)80011-3|V
+loftus1995|a|Loftus, E. F. et Pickrell, J. E.|1995|The Formation of False Memories|Psychiatric Annals, 25(12), p. 720-725|10.3928/0048-5713-19951201-07|V
+luhrmann2012|b|Luhrmann, T. M.|2012|When God Talks Back|New York, Knopf||V
+luhrmann2015|a|Luhrmann, T. M., Padmavati, R., Tharoor, H. et Osei, A.|2015|Differences in voice-hearing experiences of people with psychosis in the USA, India and Ghana: interview-based study|British Journal of Psychiatry, 206(1), p. 41-44|10.1192/bjp.bp.113.139048|V
+luhrmann2021|a|Luhrmann, T. M. et al.|2021|Sensing the presence of gods and spirits across cultures and faiths|PNAS, 118(5), e2016649118|10.1073/pnas.2016649118|V
+mackie1982|b|Mackie, J. L.|1982|The Miracle of Theism|Oxford, Clarendon Press||V
+maclean2011|a|MacLean, K. A., Johnson, M. W. et Griffiths, R. R.|2011|Mystical experiences occasioned by the hallucinogen psilocybin lead to increases in the personality domain of openness|Journal of Psychopharmacology, 25(11), p. 1453-1461|10.1177/0269881111420188|V
+maij2019|a|Maij, D. L. R., van Elk, M. et Schjoedt, U.|2019|The role of alcohol in expectancy-driven mystical experiences: a pre-registered field study using placebo brain stimulation|Religion, Brain & Behavior, 9(2), p. 108-125|10.1080/2153599X.2017.1403952|V
+mashour2020|a|Mashour, G. A., Roelfsema, P., Changeux, J.-P. et Dehaene, S.|2020|Conscious Processing and the Global Neuronal Workspace Hypothesis|Neuron, 105(5), p. 776-798|10.1016/j.neuron.2020.01.026|V
+maslow1964|b|Maslow, A. H.|1964|Religions, Values, and Peak-Experiences|Columbus, Ohio State University Press||V
+maupoil1943|b|Maupoil, B.|1943|La géomancie à l'ancienne Côte des Esclaves|Paris, Institut d'ethnologie||V
+mbiti1969|b|Mbiti, J. S.|1969|African Religions and Philosophy|Londres, Heinemann (trad. fr. Religions et philosophie africaines, Yaoundé, CLE, 1972)||V
+mbiti1970|b|Mbiti, J. S.|1970|Concepts of God in Africa|Londres, SPCK||V
+mcginn1991|b|McGinn, B.|1991|The Foundations of Mysticism|New York, Crossroad||V
+mcnaughton1988|b|McNaughton, P. R.|1988|The Mande Blacksmiths: Knowledge, Power, and Art in West Africa|Bloomington, Indiana University Press||V
+metraux1958|b|Métraux, A.|1958|Le Vaudou haïtien|Paris, Gallimard||N
+metsenufo|w|Metropolitan Museum of Art|s. d.|Senufo Arts and Poro Initiation in Northern Côte d'Ivoire||https://www.metmuseum.org/essays/senufo-arts-and-poro-initiation-in-northern-cote-divoire|W
+meyer1999|b|Meyer, B.|1999|Translating the Devil: Religion and Modernity among the Ewe in Ghana|Édimbourg, Edinburgh University Press||V
+miviludes2025|w|Miviludes|2025|Rapport d'activité 2022-2024||https://www.vie-publique.fr/rapport/298110|W
+moody1975|b|Moody, R. A.|1975|Life after Life|Covington, Mockingbird Books||V
+nader2000|a|Nader, K., Schafe, G. E. et Le Doux, J. E.|2000|Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval|Nature, 406, p. 722-726|10.1038/35021052|V
+nagel1974|a|Nagel, T.|1974|What Is It Like to Be a Bat?|The Philosophical Review, 83(4), p. 435-450|10.2307/2183914|V
+newberg2003|a|Newberg, A., Pourdehnad, M., Alavi, A. et d'Aquili, E. G.|2003|Cerebral blood flow during meditative prayer: preliminary findings and methodological issues|Perceptual and Motor Skills, 97, p. 625-630|10.2466/pms.2003.97.2.625|V
+niane1960|b|Niane, D. T.|1960|Soundjata ou l'épopée mandingue|Paris, Présence africaine||V
+nickelsburg2012|b|Nickelsburg, G. W. E. et VanderKam, J. C.|2012|1 Enoch: The Hermeneia Translation|Minneapolis, Fortress Press||N
+nisbett1977|a|Nisbett, R. E. et Wilson, T. D.|1977|Telling more than we can know: Verbal reports on mental processes|Psychological Review, 84(3), p. 231-259|10.1037/0033-295X.84.3.231|V
+norenzayan2013|b|Norenzayan, A.|2013|Big Gods: How Religion Transformed Cooperation and Conflict|Princeton, Princeton University Press||V
+norenzayan2016|a|Norenzayan, A. et al.|2016|The cultural evolution of prosocial religions|Behavioral and Brain Sciences, 39, e1|10.1017/S0140525X14001356|V
+okot1970|b|p'Bitek, O.|1970|African Religions in Western Scholarship|Kampala, East African Literature Bureau||V
+olivelle1998|b|Olivelle, P.|1998|The Early Upanishads: Annotated Text and Translation|New York, Oxford University Press||V
+olupona2011|b|Olupona, J. K.|2011|City of 201 Gods: Ilé-Ifè in Time, Space, and the Imagination|Berkeley, University of California Press||V
+olupona2014|b|Olupona, J. K.|2014|African Religions: A Very Short Introduction|Oxford, Oxford University Press||P:catalogue : 2013
+oqlf|w|Office québécois de la langue française|s. d.|« Égrégore », Grand dictionnaire terminologique||https://vitrinelinguistique.oqlf.gouv.qc.ca/|W
+otto1917|b|Otto, R.|1917|Das Heilige|Breslau, Trewendt & Granier (trad. fr. Le sacré, Paris, Payot)||P:édition la plus ancienne trouvée : 1918 ou après
+owen2006|a|Owen, A. M. et al.|2006|Detecting Awareness in the Vegetative State|Science, 313, p. 1402|10.1126/science.1130197|V
+pagels1979|b|Pagels, E.|1979|The Gnostic Gospels|New York, Random House||V
+parfit1984|b|Parfit, D.|1984|Reasons and Persons|Oxford, Clarendon Press||V
+parnia2014|a|Parnia, S. et al.|2014|AWARE: AWAreness during REsuscitation: A prospective study|Resuscitation, 85(12), p. 1799-1805|10.1016/j.resuscitation.2014.09.004|V
+parnia2023|a|Parnia, S. et al.|2023|AWAreness during REsuscitation II: A multi-center study of consciousness and awareness in cardiac arrest|Resuscitation, 191, 109903|10.1016/j.resuscitation.2023.109903|V
+peel2000|b|Peel, J. D. Y.|2000|Religious Encounter and the Making of the Yoruba|Bloomington, Indiana University Press||P:catalogue : 2001
+penzias1965|a|Penzias, A. A. et Wilson, R. W.|1965|A Measurement of Excess Antenna Temperature at 4080 Mc/s|The Astrophysical Journal, 142, p. 419-421|10.1086/148307|V
+perrot1982|b|Perrot, C.-H.|1982|Les Anyi-Ndenye et le pouvoir aux XVIIIe et XIXe siècles|Paris, Publications de la Sorbonne||V
+persinger1983|a|Persinger, M. A.|1983|Religious and mystical experiences as artifacts of temporal lobe function: a general hypothesis|Perceptual and Motor Skills, 57, p. 1255-1262|10.2466/pms.1983.57.3f.1255|V
+pew2010|w|Pew Research Center|2010|Islam and Christianity in Sub-Saharan Africa||https://www.pewresearch.org/religion/2010/04/15/executive-summary-islam-and-christianity-in-sub-saharan-africa/|W
+pew2025|w|Pew Research Center|2025|How the Global Religious Landscape Changed From 2010 to 2020||https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/|W
+planck2020|a|Planck Collaboration|2020|Planck 2018 results. VI. Cosmological parameters|Astronomy & Astrophysics, 641, A6|10.1051/0004-6361/201833910|V
+plantinga1974|b|Plantinga, A.|1974|God, Freedom, and Evil|New York, Harper & Row||V
+principe1983|a|Principe, W.|1983|Toward Defining Spirituality|Studies in Religion / Sciences religieuses, 12(2), p. 127-141|10.1177/000842988301200201|V
+principelm2013|b|Principe, L. M.|2013|The Secrets of Alchemy|Chicago, University of Chicago Press||P:catalogue : 2012
+proudfoot1985|b|Proudfoot, W.|1985|Religious Experience|Berkeley, University of California Press||V
+rahula1961|b|Rahula, W.|1961|L'enseignement du Bouddha|Paris, Seuil||V
+rees1971|a|Rees, W. D.|1971|The Hallucinations of Widowhood|British Medical Journal, 4, p. 37-41|10.1136/bmj.4.5778.37|V
+riviere1981|b|Rivière, C.|1981|Anthropologie religieuse des Évé du Togo|Lomé, Nouvelles Éditions africaines||V
+robinet1991|b|Robinet, I.|1991|Histoire du taoïsme des origines au XIVe siècle|Paris, Cerf||V
+robinson1977|b|Robinson, J. M. (dir.)|1977|The Nag Hammadi Library in English|San Francisco, Harper and Row||V
+romer2014|b|Römer, T.|2014|L'invention de Dieu|Paris, Seuil||N
+rouget1980|b|Rouget, G.|1980|La musique et la transe|Paris, Gallimard||V
+rowe1979|a|Rowe, W. L.|1979|The Problem of Evil and Some Varieties of Atheism|American Philosophical Quarterly, 16(4), p. 335-341||N
+ryle1949|b|Ryle, G.|1949|The Concept of Mind|Londres, Hutchinson||V
+sanders2021|a|Sanders, J. W. et Zijlmans, J.|2021|Moving Past Mysticism in Psychedelic Science|ACS Pharmacology & Translational Science, 4(3), p. 1253-1255|10.1021/acsptsci.1c00097|V
+schellenberg1993|b|Schellenberg, J. L.|1993|Divine Hiddenness and Human Reason|Ithaca, Cornell University Press||V
+schimmel1975|b|Schimmel, A.|1975|Mystical Dimensions of Islam|Chapel Hill, University of North Carolina Press||V
+schjoedt2009|a|Schjoedt, U., Stødkilde-Jørgensen, H., Geertz, A. W. et Roepstorff, A.|2009|Highly religious participants recruit areas of social cognition in personal prayer|Social Cognitive and Affective Neuroscience, 4(2), p. 199-207|10.1093/scan/nsn050|V
+scholem1941|b|Scholem, G.|1941|Major Trends in Jewish Mysticism|Jérusalem, Schocken (trad. fr. Les grands courants de la mystique juive, Payot, 1950)||V
+schurger2012|a|Schurger, A., Sitt, J. D. et Dehaene, S.|2012|An accumulator model for spontaneous neural activity prior to self-initiated movement|PNAS, 109(42), E2904-E2913|10.1073/pnas.1210467109|V
+seth2022|a|Seth, A. K. et Bayne, T.|2022|Theories of consciousness|Nature Reviews Neuroscience, 23, p. 439-452|10.1038/s41583-022-00587-4|V
+shakahola|w|The Star (Nairobi)|2024|Shakahola death toll rises to 436 as seven more bodies are exhumed||https://www.the-star.co.ke/news/2024-06-03-shakahola-death-toll-rises-to-436-as-seven-more-bodies-are-exhumed|W
+sharf1995|a|Sharf, R. H.|1995|Buddhist Modernism and the Rhetoric of Meditative Experience|Numen, 42(3), p. 228-283|10.1163/1568527952598549|V
+simons1999|a|Simons, D. J. et Chabris, C. F.|1999|Gorillas in Our Midst: Sustained Inattentional Blindness for Dynamic Events|Perception, 28(9), p. 1059-1074|10.1068/p281059|V
+singleton2010|b|Singleton, M.|2010|Yoga Body: The Origins of Modern Posture Practice|New York, Oxford University Press||V
+smith2017|a|Smith, H. F. et al.|2017|Cooperation and the evolution of hunter-gatherer storytelling|Nature Communications, 8, 1853|10.1038/s41467-017-02036-8|V
+smithjz1982|b|Smith, J. Z.|1982|Imagining Religion: From Babylon to Jonestown|Chicago, University of Chicago Press||V
+stace1960|b|Stace, W. T.|1960|Mysticism and Philosophy|Philadelphie, Lippincott||V
+stevenson1966|b|Stevenson, I.|1966|Twenty Cases Suggestive of Reincarnation|New York, American Society for Psychical Research||V
+swinburne2004|b|Swinburne, R.|2004|The Existence of God|Oxford, Clarendon Press, 2e éd.||V
+taves2009|b|Taves, A.|2009|Religious Experience Reconsidered|Princeton, Princeton University Press||V
+taylor2007|b|Taylor, C.|2007|A Secular Age|Cambridge (Mass.), Harvard University Press||V
+tempels1945|b|Tempels, P.|1945|La philosophie bantoue|Élisabethville, Lovania (rééd. Paris, Présence africaine, 1949)||V
+tononi2016|a|Tononi, G., Boly, M., Massimini, M. et Koch, C.|2016|Integrated information theory: from consciousness to its physical substrate|Nature Reviews Neuroscience, 17(7), p. 450-461|10.1038/nrn.2016.44|V
+trungpa1973|b|Trungpa, C.|1973|Cutting Through Spiritual Materialism|Berkeley, Shambhala||V
+turner1969|b|Turner, V.|1969|The Ritual Process: Structure and Anti-Structure|Chicago, Aldine||V
+unescoifa|w|UNESCO|2008|Le système de divination Ifa, Liste représentative du patrimoine culturel immatériel||https://ich.unesco.org/fr/RL/le-systeme-de-divination-ifa-00146|W
+vanbeek1991|a|van Beek, W. E. A.|1991|Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule|Current Anthropology, 32(2), p. 139-167|10.1086/203932|V
+vandam2018|a|Van Dam, N. T. et al.|2018|Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation|Perspectives on Psychological Science, 13(1), p. 36-61|10.1177/1745691617709589|V
+vanelk2017|a|van Elk, M. et Aleman, A.|2017|Brain mechanisms in religion and spirituality: An integrative predictive processing framework|Neuroscience & Biobehavioral Reviews, 73, p. 359-378|10.1016/j.neubiorev.2016.12.031|V
+vangennep1909|b|Van Gennep, A.|1909|Les rites de passage|Paris, Nourry||V
+vanlommel2001|a|van Lommel, P., van Wees, R., Meyers, V. et Elfferich, I.|2001|Near-death experience in survivors of cardiac arrest: a prospective study in the Netherlands|The Lancet, 358, p. 2039-2045|10.1016/S0140-6736(01)07100-8|V
+vansina1985|b|Vansina, J.|1985|Oral Tradition as History|Madison, University of Wisconsin Press||V
+varela1991|b|Varela, F. J., Thompson, E. et Rosch, E.|1991|The Embodied Mind|Cambridge (Mass.), MIT Press (trad. fr. L'inscription corporelle de l'esprit, Seuil, 1993)||V
+veyne1983|b|Veyne, P.|1983|Les Grecs ont-ils cru à leurs mythes ?|Paris, Seuil||V
+vogel1997|b|Vogel, S. M.|1997|Baule: African Art, Western Eyes|New Haven, Yale University Press||V
+vonk2021|a|Vonk, R. et Visser, A.|2021|An exploration of spiritual superiority: The paradox of self-enhancement|European Journal of Social Psychology, 51(1), p. 152-165|10.1002/ejsp.2721|V
+vosoughi2018|a|Vosoughi, S., Roy, D. et Aral, S.|2018|The spread of true and false news online|Science, 359, p. 1146-1151|10.1126/science.aap9559|V
+wade2014|a|Wade, N. G., Hoyt, W. T., Kidwell, J. E. M. et Worthington, E. L.|2014|Efficacy of psychotherapeutic interventions to promote forgiveness: a meta-analysis|Journal of Consulting and Clinical Psychology, 82(1), p. 154-170|10.1037/a0035268|V
+weil1947|b|Weil, S.|1947|La Pesanteur et la grâce|Paris, Plon||N
+whitehouse2022|a|Whitehouse, H. et al.|2022|Testing the Big Gods hypothesis with global historical data: a review and “retake”|Religion, Brain & Behavior, 13(2), p. 124-166|10.1080/2153599X.2022.2074085|V
+whitelynn1967|a|White, L.|1967|The Historical Roots of Our Ecologic Crisis|Science, 155, p. 1203-1207|10.1126/science.155.3767.1203|V
+williams1996|b|Williams, M. A.|1996|Rethinking “Gnosticism”|Princeton, Princeton University Press||V
+wiredu1996|b|Wiredu, K.|1996|Cultural Universals and Particulars: An African Perspective|Bloomington, Indiana University Press||V
+xu2023|a|Xu, G., Mihaylova, T., Li, D. et al.|2023|Surge of neurophysiological coupling and connectivity of gamma oscillations in the dying human brain|PNAS, 120(19), e2216268120|10.1073/pnas.2216268120|V
+xygalatas2013|a|Xygalatas, D. et al.|2013|Extreme Rituals Promote Prosociality|Psychological Science, 24(8), p. 1602-1605|10.1177/0956797612472910|V
+yaden2017|a|Yaden, D. B., Haidt, J., Hood, R. W., Vago, D. R. et Newberg, A. B.|2017|The Varieties of Self-Transcendent Experience|Review of General Psychology, 21(2), p. 143-160|10.1037/gpr0000102|V
+yates1972|b|Yates, F. A.|1972|The Rosicrucian Enlightenment|Londres, Routledge & Kegan Paul||V
+zahan1960|b|Zahan, D.|1960|Sociétés d'initiation bambara: le N'domo, le Korè|Paris, Mouton||V

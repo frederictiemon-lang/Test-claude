@@ -1,0 +1,147 @@
+Âme|[ÂâAa]mes?\b.{0,60}(immort|corps)
+Abimbola, Wande|Abimbola
+Advaita Vedânta|Advaita
+Agnosticisme|gnostique[s]? .{0,20}athé|agnosticism|agnostique
+Al-Ghazali|Ghaz[aâ]l[iî]
+Alchimie|lchimi
+Alston, William|Alston
+Ancêtres|ancêtre
+Anges|\b[Aa]nges?\b
+Animisme|nimis[mt]
+Archétypes|rchétyp
+Aristote|Aristote
+Ascèse|scèse|ascéti
+Athéisme|théisme.{0,40}(argument|sans)|\b[Aa]théisme
+Âtman|tman
+Augustin|Augustin
+Averroès|Averroès
+Baoulé|Baoulé|baoulé
+Bergson, Henri|Bergson
+Boli|\bboli\b
+Bouddha, bouddhisme|Bouddha|ouddhis
+Bourguignon, Erika|Bourguignon
+Brahman|\bbrahman
+Buber, Martin|Buber
+Campbell, Joseph|Joseph Campbell
+Chalmers, David|Chalmers
+Chamanisme|haman
+Compassion|ompassion
+Confucius|Confucius|onfucian
+Conscience, problème difficile|roblème difficile
+Contemplation|ontemplati
+Coran|Coran
+Damasio, Antonio|Damasio
+Démons|\b[Dd]émons?\b
+Dérives sectaires|érives? sectaire|emprise
+Descartes, René|Descartes
+Désir|\bdésir
+Dieu caché|Dieu caché
+Discernement|iscernement
+Divination|ivination
+Dogon|Dogon|dogon
+Doute|\b[Dd]oute (métho|scept|n'est|exist)
+Durkheim, Émile|Durkheim
+Eckhart, Maître|Eckhart
+Écologie|cologi
+Ego|\bego\b
+Égrégore|grégore
+Eliade, Mircea|Eliade
+Épictète|Épictète
+Expérience de mort imminente|mort imminente
+Extase|xtase
+Fanâ'|[Ff]anâ
+Foi et raison|[Ff]oi et raison
+Forces vitales|orces? vitale
+Gnose, gnosticisme|\b[Gg]nos(e|tic)
+Griaule, Marcel|Griaule
+Griot, tradition orale|griot|radition orale
+Gyekye, Kwame|Gyekye
+Hallâj|Hall[aâ]j
+Hampâté Bâ, Amadou|Hampâté
+Heidegger, Martin|Heidegger
+Hénoch, Livre d'|Hénoch
+Hermétisme|erméti|Hermeticum
+Hick, John|Hick
+Hildegarde de Bingen|Hildegarde
+Hume, David|Hume\b
+Ibn Arabî|Arabî
+Ifá|Ifá
+Imagerie cérébrale|magerie
+Initiation|nitiation
+Intuition|\b[Ii]ntuition
+Islam|\b[Ii]slam
+Jaïnisme|ja[iï]n
+James, William|James\b
+Jean de la Croix|Jean de la Croix
+Judaïsme|udaïsme
+Jung, Carl Gustav|Jung\b
+Kabbale|abbal
+Kagame, Alexis|Kagame
+Kant, Emmanuel|Kant\b
+Karma|\b[Kk]arma\b
+Katz, Steven|Katz
+Laozi (Lao Tseu)|Laozi|Lao Tseu
+Leibniz, G. W.|Leibniz
+Lévi-Strauss, Claude|Lévi-Strauss
+Libre arbitre|ibre arbitre
+Luhrmann, Tanya|Luhrmann
+Mal, problème du|roblème du mal
+Mandala|mandala
+Maslow, Abraham|Maslow
+Mbiti, John S.|Mbiti
+Méditation|éditation
+Mythe|\b[Mm]ythes?\b
+Nâgârjuna|g[aâ]rjuna
+Nietzsche, Friedrich|Nietzsche
+Nirvâna|irvâ[nṇ]a
+Nombre d'or|ombre d'or
+Okot p'Bitek|p'Bitek
+Olódùmarè|Olódùmar
+Olupona, Jacob K.|Olupona
+Òrìṣà|[oò]r[iì][sṣ]à|orisha
+Panthéisme|anthéisme
+Pardon|\b[Pp]ardon
+Pascal, Blaise|Pascal\b
+Platon|Platon\b
+Plotin|Plotin\b
+Pluralisme religieux|luralisme
+Poro|\b[Pp]oro\b
+Possession|\bpossession
+Prière|\b[Pp]rière
+Psilocybine|silocybine
+Réincarnation|éincarnation
+Respiration|espiration
+Révélation|\b[Rr]évélation
+Rites de passage|ites? de passage
+Rose-Croix|Rose-Croix|osicruci
+Rûmî|Rûmî
+Sacré|\b[Ll]e sacré\b
+Sagesse|\b[Ss]agesse
+Sénoufo|[Ss]énoufo
+Shankara|Shankara
+Silence|\b[Ss]ilence
+Socrate|Socrate
+Soufisme|\b[Ss]oufi
+Spinoza, Baruch|Spinoza
+Stace, Walter|Stace
+Symbole|\b[Ss]ymboles?\b
+Tao|\bTao\b
+Taves, Ann|Taves
+Tempels, Placide|Tempels
+Théodicée|héodicée
+Théosophie|héosoph
+Thérèse d'Avila|Thérèse
+Thomas d'Aquin|Thomas d'Aquin
+Transe|\b[Tt]ranse\b
+Turner, Victor|Turner
+Ubuntu|[Uu]buntu
+Union mystique|nion mystique
+Upanishads|Upanishad
+Vacuité|acuité
+Varela, Francisco|Varela
+Vodun|\b[Vv]od(un|ou)
+Wiredu, Kwasi|Wiredu
+Wittgenstein, Ludwig|Wittgenstein
+Yoga|\b[Yy]oga\b
+Yoruba|[Yy]oruba
+Zohar|Zohar

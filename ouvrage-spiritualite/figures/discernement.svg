@@ -1,0 +1,4074 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.6pt" height="518.4pt" viewBox="0 0 453.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-29T19:32:52.543253</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 453.6 518.4 
+L 453.6 0 
+L 0 0 
+L 0 518.4 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.144 61.1712 
+L 435.456 61.1712 
+Q 439.992 61.1712 439.992 56.6352 
+L 439.992 18.5328 
+Q 439.992 13.9968 435.456 13.9968 
+L 18.144 13.9968 
+Q 13.608 13.9968 13.608 18.5328 
+L 13.608 56.6352 
+Q 13.608 61.1712 18.144 61.1712 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #dfe7ee; stroke: #2f4a63; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 226.8 62.0784 
+Q 226.8 69.7896 226.8 76.270963 
+" clip-path="url(#pb12ae43986)" style="fill: none; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 228.8 72.270963 
+L 226.8 76.270963 
+L 224.8 72.270963 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #6d7278; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 18.144 125.5824 
+L 435.456 125.5824 
+Q 439.992 125.5824 439.992 121.0464 
+L 439.992 82.944 
+Q 439.992 78.408 435.456 78.408 
+L 18.144 78.408 
+Q 13.608 78.408 13.608 82.944 
+L 13.608 121.0464 
+Q 13.608 125.5824 18.144 125.5824 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #dfe7ee; stroke: #2f4a63; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 226.8 126.4896 
+Q 226.8 134.2008 226.8 140.682163 
+" clip-path="url(#pb12ae43986)" style="fill: none; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 228.8 136.682163 
+L 226.8 140.682163 
+L 224.8 136.682163 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #6d7278; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 18.144 189.9936 
+L 435.456 189.9936 
+Q 439.992 189.9936 439.992 185.4576 
+L 439.992 147.3552 
+Q 439.992 142.8192 435.456 142.8192 
+L 18.144 142.8192 
+Q 13.608 142.8192 13.608 147.3552 
+L 13.608 185.4576 
+Q 13.608 189.9936 18.144 189.9936 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #e9dfc9; stroke: #a9762f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 226.8 190.9008 
+Q 226.8 198.612 226.8 205.093363 
+" clip-path="url(#pb12ae43986)" style="fill: none; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 228.8 201.093363 
+L 226.8 205.093363 
+L 224.8 201.093363 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #6d7278; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 18.144 254.4048 
+L 435.456 254.4048 
+Q 439.992 254.4048 439.992 249.8688 
+L 439.992 211.7664 
+Q 439.992 207.2304 435.456 207.2304 
+L 18.144 207.2304 
+Q 13.608 207.2304 13.608 211.7664 
+L 13.608 249.8688 
+Q 13.608 254.4048 18.144 254.4048 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #e9dfc9; stroke: #a9762f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 226.8 255.312 
+Q 226.8 263.0232 226.8 269.504563 
+" clip-path="url(#pb12ae43986)" style="fill: none; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 228.8 265.504563 
+L 226.8 269.504563 
+L 224.8 265.504563 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #6d7278; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 18.144 318.816 
+L 435.456 318.816 
+Q 439.992 318.816 439.992 314.28 
+L 439.992 276.1776 
+Q 439.992 271.6416 435.456 271.6416 
+L 18.144 271.6416 
+Q 13.608 271.6416 13.608 276.1776 
+L 13.608 314.28 
+Q 13.608 318.816 18.144 318.816 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #e3eadd; stroke: #5d7355; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 226.8 319.7232 
+Q 226.8 327.4344 226.8 333.915763 
+" clip-path="url(#pb12ae43986)" style="fill: none; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 228.8 329.915763 
+L 226.8 333.915763 
+L 224.8 329.915763 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #6d7278; stroke: #6d7278; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 18.144 383.2272 
+L 435.456 383.2272 
+Q 439.992 383.2272 439.992 378.6912 
+L 439.992 340.5888 
+Q 439.992 336.0528 435.456 336.0528 
+L 18.144 336.0528 
+Q 13.608 336.0528 13.608 340.5888 
+L 13.608 378.6912 
+Q 13.608 383.2272 18.144 383.2272 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #e3eadd; stroke: #5d7355; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 18.144 504.792 
+L 435.456 504.792 
+Q 439.992 504.792 439.992 500.256 
+L 439.992 423.144 
+Q 439.992 418.608 435.456 418.608 
+L 18.144 418.608 
+Q 13.608 418.608 13.608 423.144 
+L 13.608 500.256 
+Q 13.608 504.792 18.144 504.792 
+z
+" clip-path="url(#pb12ae43986)" style="fill: #f0dfd6; stroke: #8a4b34; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <!-- 1. Décrire -->
+    <g style="fill: #2f4a63" transform="translate(27.216 40.704) scale(0.1 -0.1)">
+     <defs>
+      <path id="LivreSans-Bold-536" d="M 461 0 
+L 461 678 
+L 1357 678 
+L 1357 3194 
+L 602 3194 
+L 602 3718 
+Q 915 3776 1145 3862 
+Q 1376 3949 1574 4070 
+L 2195 4070 
+L 2195 678 
+L 2982 678 
+L 2982 0 
+L 461 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-56b" d="M 922 -77 
+Q 704 -77 550 80 
+Q 397 237 397 467 
+Q 397 704 550 861 
+Q 704 1018 922 1018 
+Q 1146 1018 1293 861 
+Q 1440 704 1440 467 
+Q 1440 237 1293 80 
+Q 1146 -77 922 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-1" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-5" d="M 512 0 
+L 512 4179 
+L 1664 4179 
+Q 2298 4179 2762 3955 
+Q 3226 3731 3475 3270 
+Q 3725 2810 3725 2106 
+Q 3725 1402 3478 934 
+Q 3232 467 2777 233 
+Q 2323 0 1709 0 
+L 512 0 
+z
+M 1357 678 
+L 1606 678 
+Q 1997 678 2278 825 
+Q 2560 973 2710 1286 
+Q 2861 1600 2861 2106 
+Q 2861 2611 2710 2918 
+Q 2560 3226 2278 3363 
+Q 1997 3501 1606 3501 
+L 1357 3501 
+L 1357 678 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-173" d="M 1830 -77 
+Q 1382 -77 1020 118 
+Q 659 314 451 685 
+Q 243 1056 243 1581 
+Q 243 2093 457 2464 
+Q 672 2835 1008 3036 
+Q 1344 3238 1722 3238 
+Q 2163 3238 2457 3040 
+Q 2752 2842 2899 2502 
+Q 3046 2163 3046 1728 
+Q 3046 1613 3033 1507 
+Q 3021 1402 3002 1325 
+L 883 1325 
+L 877 1926 
+L 2310 1926 
+Q 2310 2227 2176 2406 
+Q 2042 2586 1741 2586 
+Q 1574 2586 1414 2496 
+Q 1254 2406 1152 2185 
+Q 1050 1965 1050 1581 
+Q 1056 1216 1181 995 
+Q 1306 774 1507 678 
+Q 1709 582 1933 582 
+Q 2131 582 2307 636 
+Q 2483 691 2650 794 
+L 2931 269 
+Q 2701 109 2409 16 
+Q 2118 -77 1830 -77 
+z
+M 1171 3648 
+L 1927 4787 
+L 2823 4787 
+L 2867 4704 
+L 1818 3648 
+L 1171 3648 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-1e" d="M 1805 -77 
+Q 1363 -77 1011 118 
+Q 659 314 451 685 
+Q 243 1056 243 1574 
+Q 243 2106 467 2474 
+Q 691 2842 1062 3040 
+Q 1434 3238 1862 3238 
+Q 2157 3238 2387 3139 
+Q 2618 3040 2784 2886 
+L 2387 2368 
+Q 2291 2451 2176 2502 
+Q 2061 2554 1907 2554 
+Q 1670 2554 1491 2432 
+Q 1312 2310 1209 2092 
+Q 1107 1875 1107 1574 
+Q 1107 1280 1206 1062 
+Q 1306 845 1482 723 
+Q 1658 602 1888 602 
+Q 2061 602 2214 666 
+Q 2368 730 2490 832 
+L 2822 314 
+Q 2624 134 2361 28 
+Q 2099 -77 1805 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-2d" d="M 442 0 
+L 442 3162 
+L 1126 3162 
+L 1190 2605 
+L 1210 2605 
+Q 1382 2912 1619 3075 
+Q 1856 3238 2112 3238 
+Q 2234 3238 2320 3222 
+Q 2406 3206 2477 3174 
+L 2310 2458 
+Q 2234 2477 2170 2486 
+Q 2106 2496 2003 2496 
+Q 1818 2496 1616 2358 
+Q 1414 2221 1280 1882 
+L 1280 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-24" d="M 442 0 
+L 442 3162 
+L 1280 3162 
+L 1280 0 
+L 442 0 
+z
+M 858 3667 
+Q 640 3667 506 3792 
+Q 372 3917 372 4128 
+Q 372 4333 506 4457 
+Q 640 4582 858 4582 
+Q 1076 4582 1210 4457 
+Q 1344 4333 1344 4128 
+Q 1344 3917 1210 3792 
+Q 1076 3667 858 3667 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-20" d="M 1830 -77 
+Q 1382 -77 1020 118 
+Q 659 314 451 685 
+Q 243 1056 243 1581 
+Q 243 2093 457 2464 
+Q 672 2835 1008 3036 
+Q 1344 3238 1722 3238 
+Q 2163 3238 2457 3040 
+Q 2752 2842 2899 2502 
+Q 3046 2163 3046 1728 
+Q 3046 1613 3033 1507 
+Q 3021 1402 3002 1325 
+L 883 1325 
+L 877 1926 
+L 2310 1926 
+Q 2310 2227 2176 2406 
+Q 2042 2586 1741 2586 
+Q 1574 2586 1414 2496 
+Q 1254 2406 1152 2185 
+Q 1050 1965 1050 1581 
+Q 1056 1216 1181 995 
+Q 1306 774 1507 678 
+Q 1709 582 1933 582 
+Q 2131 582 2307 636 
+Q 2483 691 2650 794 
+L 2931 269 
+Q 2701 109 2409 16 
+Q 2118 -77 1830 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Bold-536"/>
+     <use xlink:href="#LivreSans-Bold-56b" transform="translate(52 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(80.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-5" transform="translate(100.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-173" transform="translate(163.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-1e" transform="translate(215 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(261.5 0)"/>
+     <use xlink:href="#LivreSans-Bold-24" transform="translate(300.09375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(327 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(364.59375 0)"/>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- Que s'est-il passé, sans interprétation ? -->
+    <g style="fill: #23303f" transform="translate(149.688 30.8664) scale(0.09 -0.09)">
+     <defs>
+      <path id="LivreSans-Regular-12" d="M 2125 -77 
+Q 1600 -77 1193 192 
+Q 787 461 560 950 
+Q 333 1440 333 2118 
+Q 333 2790 560 3273 
+Q 787 3757 1193 4016 
+Q 1600 4275 2125 4275 
+Q 2656 4275 3059 4016 
+Q 3462 3757 3692 3273 
+Q 3923 2790 3923 2118 
+Q 3923 1440 3692 950 
+Q 3462 461 3059 192 
+Q 2656 -77 2125 -77 
+z
+M 2125 365 
+Q 2502 365 2780 579 
+Q 3059 794 3212 1187 
+Q 3366 1581 3366 2118 
+Q 3366 2637 3212 3017 
+Q 3059 3398 2780 3603 
+Q 2502 3808 2125 3808 
+Q 1754 3808 1472 3603 
+Q 1190 3398 1036 3017 
+Q 883 2637 883 2118 
+Q 883 1581 1036 1187 
+Q 1190 794 1472 579 
+Q 1754 365 2125 365 
+z
+M 3411 -1056 
+Q 2810 -1056 2406 -749 
+Q 2003 -442 1837 13 
+L 2394 58 
+Q 2477 -166 2633 -313 
+Q 2790 -461 3004 -534 
+Q 3219 -608 3469 -608 
+Q 3610 -608 3718 -592 
+Q 3827 -576 3910 -550 
+L 4013 -954 
+Q 3917 -992 3760 -1024 
+Q 3603 -1056 3411 -1056 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-30" d="M 1434 -77 
+Q 941 -77 713 233 
+Q 486 544 486 1139 
+L 486 3110 
+L 1011 3110 
+L 1011 1210 
+Q 1011 774 1148 579 
+Q 1286 384 1594 384 
+Q 1830 384 2019 509 
+Q 2208 634 2432 902 
+L 2432 3110 
+L 2957 3110 
+L 2957 0 
+L 2522 0 
+L 2477 486 
+L 2458 486 
+Q 2246 230 2000 76 
+Q 1754 -77 1434 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-20" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-1" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-2e" d="M 1338 -77 
+Q 998 -77 694 41 
+Q 390 160 179 371 
+L 422 678 
+Q 627 512 848 422 
+Q 1069 333 1357 333 
+Q 1664 333 1817 477 
+Q 1971 621 1971 819 
+Q 1971 979 1865 1084 
+Q 1760 1190 1603 1264 
+Q 1446 1338 1267 1402 
+Q 1037 1485 825 1597 
+Q 614 1709 483 1878 
+Q 352 2048 352 2304 
+Q 352 2682 637 2934 
+Q 922 3187 1427 3187 
+Q 1715 3187 1964 3088 
+Q 2214 2989 2394 2835 
+L 2150 2534 
+Q 1984 2650 1811 2714 
+Q 1638 2778 1427 2778 
+Q 1133 2778 995 2643 
+Q 858 2509 858 2330 
+Q 858 2189 941 2096 
+Q 1024 2003 1174 1932 
+Q 1325 1862 1517 1798 
+Q 1760 1709 1981 1597 
+Q 2202 1485 2339 1309 
+Q 2477 1133 2477 851 
+Q 2477 595 2345 387 
+Q 2214 179 1961 51 
+Q 1709 -77 1338 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-574" d="M 634 2758 
+L 531 3827 
+L 512 4416 
+L 1075 4416 
+L 1056 3827 
+L 954 2758 
+L 634 2758 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-2f" d="M 1504 -58 
+Q 1011 -58 812 230 
+Q 614 518 614 979 
+L 614 2682 
+L 154 2682 
+L 154 3078 
+L 640 3110 
+L 704 4109 
+L 1146 4109 
+L 1146 3110 
+L 1990 3110 
+L 1990 2682 
+L 1146 2682 
+L 1146 973 
+Q 1146 691 1251 531 
+Q 1357 371 1626 371 
+Q 1709 371 1798 387 
+Q 1888 403 1978 448 
+L 2093 77 
+Q 1971 19 1817 -19 
+Q 1664 -58 1504 -58 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-587" d="M 262 1402 
+L 262 1805 
+L 1734 1805 
+L 1734 1402 
+L 262 1402 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-24" d="M 525 0 
+L 525 3110 
+L 1050 3110 
+L 1050 0 
+L 525 0 
+z
+M 787 3750 
+Q 633 3750 534 3846 
+Q 435 3942 435 4096 
+Q 435 4250 534 4346 
+Q 633 4442 787 4442 
+Q 941 4442 1040 4346 
+Q 1139 4250 1139 4096 
+Q 1139 3942 1040 3846 
+Q 941 3750 787 3750 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-27" d="M 1082 -58 
+Q 883 -58 761 22 
+Q 640 102 582 259 
+Q 525 416 525 640 
+L 525 4557 
+L 1050 4557 
+L 1050 602 
+Q 1050 474 1094 426 
+Q 1139 378 1203 378 
+Q 1229 378 1251 381 
+Q 1274 384 1312 390 
+L 1389 -6 
+Q 1331 -26 1257 -42 
+Q 1184 -58 1082 -58 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-2b" d="M 525 -1312 
+L 525 3110 
+L 960 3110 
+L 1005 2752 
+L 1024 2752 
+Q 1235 2931 1491 3059 
+Q 1747 3187 2016 3187 
+Q 2413 3187 2688 2992 
+Q 2963 2797 3104 2441 
+Q 3245 2086 3245 1600 
+Q 3245 1075 3056 697 
+Q 2867 320 2560 121 
+Q 2253 -77 1901 -77 
+Q 1690 -77 1472 19 
+Q 1254 115 1037 282 
+L 1050 -262 
+L 1050 -1312 
+L 525 -1312 
+z
+M 1811 365 
+Q 2067 365 2268 512 
+Q 2470 659 2585 937 
+Q 2701 1216 2701 1600 
+Q 2701 1939 2617 2198 
+Q 2534 2458 2355 2602 
+Q 2176 2746 1882 2746 
+Q 1690 2746 1485 2640 
+Q 1280 2534 1050 2323 
+L 1050 691 
+Q 1267 512 1462 438 
+Q 1658 365 1811 365 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-1c" d="M 1242 -77 
+Q 986 -77 778 28 
+Q 570 134 448 329 
+Q 326 525 326 806 
+Q 326 1331 787 1600 
+Q 1248 1869 2246 1978 
+Q 2240 2170 2185 2349 
+Q 2131 2528 1990 2637 
+Q 1850 2746 1600 2746 
+Q 1331 2746 1094 2646 
+Q 858 2547 672 2426 
+L 467 2784 
+Q 608 2880 800 2973 
+Q 992 3066 1216 3126 
+Q 1440 3187 1690 3187 
+Q 2067 3187 2307 3030 
+Q 2547 2874 2659 2586 
+Q 2771 2298 2771 1907 
+L 2771 0 
+L 2336 0 
+L 2291 371 
+L 2272 371 
+Q 2048 186 1792 54 
+Q 1536 -77 1242 -77 
+z
+M 1389 358 
+Q 1619 358 1820 460 
+Q 2022 563 2246 762 
+L 2246 1600 
+Q 1722 1536 1418 1437 
+Q 1114 1338 979 1190 
+Q 845 1043 845 838 
+Q 845 582 1005 470 
+Q 1165 358 1389 358 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-173" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+M 1197 3648 
+L 2023 4704 
+L 2599 4704 
+L 2631 4646 
+L 1620 3648 
+L 1197 3648 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-56c" d="M 429 -1088 
+L 301 -781 
+Q 576 -659 729 -451 
+Q 883 -243 877 13 
+L 819 486 
+L 1082 102 
+Q 1024 45 957 19 
+Q 890 -6 813 -6 
+Q 659 -6 547 90 
+Q 435 186 435 358 
+Q 435 531 553 630 
+Q 672 730 826 730 
+Q 1037 730 1152 566 
+Q 1267 403 1267 109 
+Q 1267 -301 1043 -614 
+Q 819 -928 429 -1088 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-29" d="M 525 0 
+L 525 3110 
+L 960 3110 
+L 1005 2662 
+L 1024 2662 
+Q 1248 2886 1497 3036 
+Q 1747 3187 2067 3187 
+Q 2560 3187 2787 2876 
+Q 3014 2566 3014 1971 
+L 3014 0 
+L 2490 0 
+L 2490 1901 
+Q 2490 2342 2352 2537 
+Q 2214 2733 1901 2733 
+Q 1664 2733 1475 2611 
+Q 1286 2490 1050 2253 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-2d" d="M 525 0 
+L 525 3110 
+L 960 3110 
+L 1005 2547 
+L 1024 2547 
+Q 1178 2842 1408 3014 
+Q 1638 3187 1907 3187 
+Q 2010 3187 2086 3174 
+Q 2163 3162 2240 3123 
+L 2125 2675 
+Q 2054 2694 1993 2704 
+Q 1933 2714 1837 2714 
+Q 1638 2714 1424 2554 
+Q 1210 2394 1050 1997 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-2a" d="M 1734 -77 
+Q 1357 -77 1027 115 
+Q 698 307 496 672 
+Q 294 1037 294 1549 
+Q 294 2074 496 2438 
+Q 698 2803 1027 2995 
+Q 1357 3187 1734 3187 
+Q 2118 3187 2444 2995 
+Q 2771 2803 2972 2438 
+Q 3174 2074 3174 1549 
+Q 3174 1037 2972 672 
+Q 2771 307 2444 115 
+Q 2118 -77 1734 -77 
+z
+M 1734 358 
+Q 2003 358 2208 508 
+Q 2413 659 2521 928 
+Q 2630 1197 2630 1549 
+Q 2630 1907 2521 2179 
+Q 2413 2451 2208 2601 
+Q 2003 2752 1734 2752 
+Q 1466 2752 1264 2601 
+Q 1062 2451 950 2179 
+Q 838 1907 838 1549 
+Q 838 1197 950 928 
+Q 1062 659 1264 508 
+Q 1466 358 1734 358 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-572" d="M 1024 1267 
+Q 979 1568 1056 1801 
+Q 1133 2035 1270 2224 
+Q 1408 2413 1552 2585 
+Q 1696 2758 1798 2931 
+Q 1901 3104 1901 3309 
+Q 1901 3482 1830 3622 
+Q 1760 3763 1622 3846 
+Q 1485 3930 1280 3930 
+Q 1075 3930 886 3830 
+Q 698 3731 544 3558 
+L 243 3834 
+Q 448 4064 720 4214 
+Q 992 4365 1344 4365 
+Q 1664 4365 1907 4240 
+Q 2150 4115 2281 3888 
+Q 2413 3661 2413 3341 
+Q 2413 3091 2310 2889 
+Q 2208 2688 2057 2505 
+Q 1907 2323 1766 2140 
+Q 1626 1958 1542 1747 
+Q 1459 1536 1485 1267 
+L 1024 1267 
+z
+M 1267 -77 
+Q 1114 -77 1002 35 
+Q 890 147 890 320 
+Q 890 506 1002 618 
+Q 1114 730 1267 730 
+Q 1427 730 1539 618 
+Q 1651 506 1651 320 
+Q 1651 147 1539 35 
+Q 1427 -77 1267 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-12"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(66.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(120.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(170.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(190.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(232.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(254.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(303.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(343.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-587" transform="translate(375.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(406.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(430.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(456.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(476.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(530.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(580.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(622.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-173" transform="translate(664.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(714.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(739.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(759.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(800.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(851.328125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(906.03125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(947.9375 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(967.9375 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(992.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1047.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1079.625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1129.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(1163.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1219.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-173" transform="translate(1253.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1301.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1333.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1382.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1416.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(1440.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1495.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1549.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-572" transform="translate(1569.71875 0)"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <!-- Écrire le vécu dans l'heure, dater. -->
+    <g style="fill: #6d7278" transform="translate(149.688 49.7928) scale(0.086 -0.086)">
+     <defs>
+      <path id="LivreSans-Italic-66" d="M 224 0 
+L 1062 4198 
+L 3379 4198 
+L 3296 3782 
+L 1472 3782 
+L 1203 2419 
+L 2746 2419 
+L 2656 1997 
+L 1126 1997 
+L 800 422 
+L 2682 422 
+L 2592 0 
+L 224 0 
+z
+M 1748 4518 
+L 2727 5382 
+L 3367 5382 
+L 3399 5325 
+L 2189 4518 
+L 1748 4518 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-1e" d="M 1382 -77 
+Q 1043 -77 787 70 
+Q 531 218 384 496 
+Q 237 774 237 1171 
+Q 237 1606 381 1974 
+Q 525 2342 765 2614 
+Q 1005 2886 1318 3036 
+Q 1632 3187 1971 3187 
+Q 2259 3187 2460 3078 
+Q 2662 2970 2778 2810 
+L 2502 2534 
+Q 2394 2662 2262 2723 
+Q 2131 2784 1939 2784 
+Q 1709 2784 1494 2656 
+Q 1280 2528 1110 2310 
+Q 941 2093 841 1808 
+Q 742 1523 742 1203 
+Q 742 787 924 556 
+Q 1107 326 1472 326 
+Q 1664 326 1853 412 
+Q 2042 499 2170 595 
+L 2381 314 
+Q 2214 160 1961 41 
+Q 1709 -77 1382 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-2d" d="M 198 0 
+L 819 3110 
+L 1222 3110 
+L 1152 2515 
+L 1178 2515 
+Q 1363 2797 1606 2992 
+Q 1850 3187 2138 3187 
+Q 2221 3187 2297 3174 
+Q 2374 3162 2432 3130 
+L 2259 2701 
+Q 2214 2726 2147 2736 
+Q 2080 2746 1990 2746 
+Q 1760 2746 1517 2547 
+Q 1274 2349 1075 1965 
+L 685 0 
+L 198 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-24" d="M 198 0 
+L 819 3110 
+L 1312 3110 
+L 691 0 
+L 198 0 
+z
+M 1222 3757 
+Q 1100 3757 1004 3830 
+Q 908 3904 908 4045 
+Q 908 4198 1023 4307 
+Q 1139 4416 1280 4416 
+Q 1408 4416 1500 4339 
+Q 1593 4262 1593 4122 
+Q 1593 3962 1484 3859 
+Q 1376 3757 1222 3757 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-20" d="M 1478 -77 
+Q 915 -77 576 262 
+Q 237 602 237 1222 
+Q 237 1664 381 2022 
+Q 525 2381 765 2643 
+Q 1005 2906 1299 3046 
+Q 1594 3187 1894 3187 
+Q 2246 3187 2460 3040 
+Q 2675 2893 2771 2637 
+Q 2867 2381 2867 2061 
+Q 2867 1933 2851 1821 
+Q 2835 1709 2809 1613 
+Q 2784 1517 2758 1440 
+L 602 1440 
+L 653 1818 
+L 2413 1818 
+Q 2432 1894 2438 1958 
+Q 2445 2022 2445 2099 
+Q 2445 2278 2387 2435 
+Q 2330 2592 2198 2691 
+Q 2067 2790 1843 2790 
+Q 1658 2790 1459 2688 
+Q 1261 2586 1097 2390 
+Q 934 2195 832 1920 
+Q 730 1645 730 1299 
+Q 730 922 838 710 
+Q 947 499 1139 412 
+Q 1331 326 1574 326 
+Q 1779 326 1955 393 
+Q 2131 461 2278 570 
+L 2464 262 
+Q 2278 115 2032 19 
+Q 1786 -77 1478 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-1" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-27" d="M 717 -58 
+Q 499 -58 390 48 
+Q 282 154 282 346 
+Q 282 397 291 464 
+Q 301 531 320 608 
+L 1107 4557 
+L 1600 4557 
+L 806 589 
+Q 800 538 797 506 
+Q 794 474 794 448 
+Q 794 346 890 346 
+Q 909 346 925 349 
+Q 941 352 979 358 
+L 1018 0 
+Q 954 -26 880 -42 
+Q 806 -58 717 -58 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-31" d="M 832 0 
+L 378 3110 
+L 864 3110 
+L 1094 1312 
+Q 1120 1088 1139 848 
+Q 1158 608 1184 384 
+L 1210 384 
+Q 1325 614 1440 848 
+Q 1555 1082 1670 1312 
+L 2586 3110 
+L 3078 3110 
+L 1421 0 
+L 832 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-173" d="M 1478 -77 
+Q 915 -77 576 262 
+Q 237 602 237 1222 
+Q 237 1664 381 2022 
+Q 525 2381 765 2643 
+Q 1005 2906 1299 3046 
+Q 1594 3187 1894 3187 
+Q 2246 3187 2460 3040 
+Q 2675 2893 2771 2637 
+Q 2867 2381 2867 2061 
+Q 2867 1933 2851 1821 
+Q 2835 1709 2809 1613 
+Q 2784 1517 2758 1440 
+L 602 1440 
+L 653 1818 
+L 2413 1818 
+Q 2432 1894 2438 1958 
+Q 2445 2022 2445 2099 
+Q 2445 2278 2387 2435 
+Q 2330 2592 2198 2691 
+Q 2067 2790 1843 2790 
+Q 1658 2790 1459 2688 
+Q 1261 2586 1097 2390 
+Q 934 2195 832 1920 
+Q 730 1645 730 1299 
+Q 730 922 838 710 
+Q 947 499 1139 412 
+Q 1331 326 1574 326 
+Q 1779 326 1955 393 
+Q 2131 461 2278 570 
+L 2464 262 
+Q 2278 115 2032 19 
+Q 1786 -77 1478 -77 
+z
+M 1472 3648 
+L 2470 4704 
+L 3052 4704 
+L 3078 4646 
+L 1900 3648 
+L 1472 3648 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-30" d="M 1075 -77 
+Q 685 -77 509 134 
+Q 333 346 333 698 
+Q 333 806 345 902 
+Q 358 998 384 1126 
+L 781 3110 
+L 1274 3110 
+L 883 1190 
+Q 864 1069 848 989 
+Q 832 909 832 826 
+Q 832 595 944 470 
+Q 1056 346 1299 346 
+Q 1478 346 1705 483 
+Q 1933 621 2221 909 
+L 2656 3110 
+L 3142 3110 
+L 2528 0 
+L 2125 0 
+L 2170 474 
+L 2144 474 
+Q 1901 250 1629 86 
+Q 1357 -77 1075 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-1f" d="M 1146 -77 
+Q 736 -77 493 214 
+Q 250 506 250 1050 
+Q 250 1498 390 1888 
+Q 531 2278 771 2569 
+Q 1011 2861 1308 3024 
+Q 1606 3187 1933 3187 
+Q 2182 3187 2371 3062 
+Q 2560 2938 2669 2733 
+L 2688 2733 
+L 2790 3341 
+L 3034 4557 
+L 3526 4557 
+L 2605 0 
+L 2202 0 
+L 2253 461 
+L 2227 461 
+Q 2003 224 1721 73 
+Q 1440 -77 1146 -77 
+z
+M 1325 333 
+Q 1574 333 1820 480 
+Q 2067 627 2304 928 
+L 2586 2317 
+Q 2451 2566 2291 2672 
+Q 2131 2778 1952 2778 
+Q 1715 2778 1500 2640 
+Q 1286 2502 1120 2272 
+Q 954 2042 854 1744 
+Q 755 1446 755 1126 
+Q 755 723 912 528 
+Q 1069 333 1325 333 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-1c" d="M 1146 -77 
+Q 742 -77 496 214 
+Q 250 506 250 1050 
+Q 250 1504 390 1891 
+Q 531 2278 768 2566 
+Q 1005 2854 1305 3020 
+Q 1606 3187 1933 3187 
+Q 2182 3187 2380 3059 
+Q 2579 2931 2688 2720 
+L 2707 2720 
+L 2829 3110 
+L 3226 3110 
+L 2605 0 
+L 2202 0 
+L 2253 461 
+L 2227 461 
+Q 2003 224 1721 73 
+Q 1440 -77 1146 -77 
+z
+M 1325 333 
+Q 1574 333 1824 480 
+Q 2074 627 2304 928 
+L 2586 2317 
+Q 2458 2566 2294 2672 
+Q 2131 2778 1952 2778 
+Q 1715 2778 1500 2643 
+Q 1286 2509 1120 2275 
+Q 954 2042 854 1744 
+Q 755 1446 755 1126 
+Q 755 723 908 528 
+Q 1062 333 1325 333 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-29" d="M 198 0 
+L 819 3110 
+L 1222 3110 
+L 1178 2643 
+L 1203 2643 
+Q 1453 2874 1725 3030 
+Q 1997 3187 2285 3187 
+Q 2682 3187 2851 2979 
+Q 3021 2771 3021 2413 
+Q 3021 2304 3011 2208 
+Q 3002 2112 2970 1984 
+L 2573 0 
+L 2086 0 
+L 2470 1920 
+Q 2496 2048 2509 2125 
+Q 2522 2202 2522 2285 
+Q 2522 2522 2410 2643 
+Q 2298 2765 2061 2765 
+Q 1875 2765 1648 2630 
+Q 1421 2496 1126 2202 
+L 685 0 
+L 198 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-2e" d="M 1043 -77 
+Q 838 -77 633 -6 
+Q 429 64 259 195 
+Q 90 326 -13 506 
+L 256 730 
+Q 403 531 617 416 
+Q 832 301 1082 301 
+Q 1261 301 1411 368 
+Q 1562 435 1651 553 
+Q 1741 672 1741 819 
+Q 1741 934 1686 1020 
+Q 1632 1107 1497 1203 
+Q 1363 1299 1120 1434 
+Q 832 1600 646 1801 
+Q 461 2003 461 2272 
+Q 461 2541 601 2749 
+Q 742 2957 976 3072 
+Q 1210 3187 1491 3187 
+Q 1786 3187 2022 3075 
+Q 2259 2963 2432 2758 
+L 2170 2496 
+Q 2042 2637 1869 2720 
+Q 1696 2803 1485 2803 
+Q 1242 2803 1085 2662 
+Q 928 2522 928 2330 
+Q 928 2150 1085 2025 
+Q 1242 1901 1478 1766 
+Q 1741 1626 1901 1494 
+Q 2061 1363 2134 1216 
+Q 2208 1069 2208 883 
+Q 2208 595 2057 377 
+Q 1907 160 1641 41 
+Q 1376 -77 1043 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-574" d="M 819 2726 
+L 966 3706 
+L 1062 4294 
+L 1542 4294 
+L 1421 3706 
+L 1152 2726 
+L 819 2726 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-23" d="M 198 0 
+L 1107 4557 
+L 1600 4557 
+L 1293 3053 
+L 1190 2662 
+L 1216 2662 
+Q 1478 2893 1740 3040 
+Q 2003 3187 2285 3187 
+Q 2682 3187 2851 2979 
+Q 3021 2771 3021 2413 
+Q 3021 2304 3011 2208 
+Q 3002 2112 2970 1984 
+L 2573 0 
+L 2086 0 
+L 2470 1920 
+Q 2496 2048 2509 2125 
+Q 2522 2202 2522 2285 
+Q 2522 2522 2410 2643 
+Q 2298 2765 2061 2765 
+Q 1875 2765 1648 2630 
+Q 1421 2496 1126 2202 
+L 685 0 
+L 198 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-56c" d="M -128 -1050 
+L -198 -755 
+Q 102 -640 288 -445 
+Q 474 -250 512 -13 
+L 550 467 
+L 723 64 
+Q 678 19 614 -3 
+Q 550 -26 499 -26 
+Q 358 -26 262 57 
+Q 166 141 166 282 
+Q 166 442 278 566 
+Q 390 691 576 691 
+Q 742 691 832 576 
+Q 922 461 922 269 
+Q 922 -45 790 -310 
+Q 659 -576 422 -768 
+Q 186 -960 -128 -1050 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-2f" d="M 1171 -58 
+Q 781 -58 611 144 
+Q 442 346 442 646 
+Q 442 730 451 810 
+Q 461 890 474 979 
+L 838 2714 
+L 378 2714 
+L 461 3078 
+L 941 3110 
+L 1203 4102 
+L 1613 4102 
+L 1421 3110 
+L 2208 3110 
+L 2125 2714 
+L 1325 2714 
+L 960 954 
+Q 954 896 947 845 
+Q 941 794 941 723 
+Q 941 538 1027 442 
+Q 1114 346 1318 346 
+Q 1414 346 1497 368 
+Q 1581 390 1651 422 
+L 1766 96 
+Q 1664 38 1510 -10 
+Q 1357 -58 1171 -58 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-56b" d="M 448 -77 
+Q 307 -77 227 16 
+Q 147 109 147 243 
+Q 147 352 204 454 
+Q 262 557 358 624 
+Q 454 691 576 691 
+Q 717 691 793 598 
+Q 870 506 870 365 
+Q 870 256 816 153 
+Q 762 51 666 -13 
+Q 570 -77 448 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Italic-66"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(50.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(93.703125 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(127.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(151.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(184.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(232.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(252.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(277.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(325.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-31" transform="translate(345.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-173" transform="translate(390 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(438.09375 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(481.59375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(533.796875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(553.796875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(607.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(660.890625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(713.390625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(753.59375 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(773.59375 0)"/>
+     <use xlink:href="#LivreSans-Italic-574" transform="translate(798.390625 0)"/>
+     <use xlink:href="#LivreSans-Italic-23" transform="translate(822.59375 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(874.890625 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(922.890625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(975.09375 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(1008.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-56c" transform="translate(1056.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1080.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(1100.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(1154 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(1207.59375 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(1238.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(1286.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-56b" transform="translate(1316.015625 0)"/>
+    </g>
+   </g>
+   <g id="text_4">
+    <!-- 2. Écarter l'ordinaire -->
+    <g style="fill: #2f4a63" transform="translate(27.216 105.1152) scale(0.1 -0.1)">
+     <defs>
+      <path id="LivreSans-Bold-537" d="M 243 0 
+L 243 518 
+Q 781 1005 1187 1421 
+Q 1594 1837 1818 2185 
+Q 2042 2534 2042 2829 
+Q 2042 3136 1882 3309 
+Q 1722 3482 1421 3482 
+Q 1197 3482 1008 3354 
+Q 819 3226 659 3053 
+L 218 3488 
+Q 506 3808 810 3977 
+Q 1114 4147 1530 4147 
+Q 1926 4147 2224 3990 
+Q 2522 3834 2685 3549 
+Q 2848 3264 2848 2880 
+Q 2848 2509 2646 2147 
+Q 2445 1786 2109 1421 
+Q 1773 1056 1382 666 
+Q 1536 678 1725 694 
+Q 1914 710 2061 710 
+L 3046 710 
+L 3046 0 
+L 243 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-66" d="M 512 0 
+L 512 4179 
+L 3078 4179 
+L 3078 3469 
+L 1357 3469 
+L 1357 2515 
+L 2816 2515 
+L 2816 1805 
+L 1357 1805 
+L 1357 710 
+L 3142 710 
+L 3142 0 
+L 512 0 
+z
+M 1318 4499 
+L 2125 5446 
+L 3078 5446 
+L 3123 5357 
+L 2022 4499 
+L 1318 4499 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-1c" d="M 1222 -77 
+Q 941 -77 726 44 
+Q 512 166 397 377 
+Q 282 589 282 864 
+Q 282 1382 717 1660 
+Q 1152 1939 2106 2035 
+Q 2093 2182 2041 2300 
+Q 1990 2419 1872 2486 
+Q 1754 2554 1562 2554 
+Q 1350 2554 1136 2477 
+Q 922 2400 704 2272 
+L 403 2829 
+Q 589 2944 800 3037 
+Q 1011 3130 1244 3184 
+Q 1478 3238 1728 3238 
+Q 2125 3238 2393 3081 
+Q 2662 2925 2803 2611 
+Q 2944 2298 2944 1837 
+L 2944 0 
+L 2253 0 
+L 2195 333 
+L 2170 333 
+Q 1958 160 1728 41 
+Q 1498 -77 1222 -77 
+z
+M 1498 595 
+Q 1670 595 1814 668 
+Q 1958 742 2106 883 
+L 2106 1485 
+Q 1722 1440 1501 1360 
+Q 1280 1280 1184 1171 
+Q 1088 1062 1088 922 
+Q 1088 749 1203 672 
+Q 1318 595 1498 595 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-2f" d="M 1606 -70 
+Q 1043 -70 800 259 
+Q 557 589 557 1120 
+L 557 2496 
+L 115 2496 
+L 115 3123 
+L 602 3162 
+L 704 4134 
+L 1402 4134 
+L 1402 3162 
+L 2182 3162 
+L 2182 2496 
+L 1402 2496 
+L 1402 1126 
+Q 1402 851 1510 723 
+Q 1619 595 1824 595 
+Q 1907 595 1987 608 
+Q 2067 621 2138 653 
+L 2285 64 
+Q 2163 13 1990 -28 
+Q 1818 -70 1606 -70 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-27" d="M 1235 -70 
+Q 941 -70 768 48 
+Q 595 166 518 387 
+Q 442 608 442 902 
+L 442 4499 
+L 1280 4499 
+L 1280 864 
+Q 1280 723 1334 668 
+Q 1389 614 1446 614 
+Q 1478 614 1500 617 
+Q 1523 621 1562 627 
+L 1664 6 
+Q 1594 -26 1485 -48 
+Q 1376 -70 1235 -70 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-574" d="M 685 2387 
+L 518 3610 
+L 493 4397 
+L 1344 4397 
+L 1318 3610 
+L 1152 2387 
+L 685 2387 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-2a" d="M 1766 -77 
+Q 1370 -77 1024 118 
+Q 678 314 460 685 
+Q 243 1056 243 1581 
+Q 243 2106 460 2477 
+Q 678 2848 1024 3043 
+Q 1370 3238 1766 3238 
+Q 2163 3238 2508 3043 
+Q 2854 2848 3072 2477 
+Q 3290 2106 3290 1581 
+Q 3290 1056 3072 685 
+Q 2854 314 2508 118 
+Q 2163 -77 1766 -77 
+z
+M 1766 602 
+Q 1978 602 2128 723 
+Q 2278 845 2352 1062 
+Q 2426 1280 2426 1581 
+Q 2426 1875 2352 2096 
+Q 2278 2317 2128 2435 
+Q 1978 2554 1766 2554 
+Q 1555 2554 1408 2435 
+Q 1261 2317 1184 2096 
+Q 1107 1875 1107 1581 
+Q 1107 1280 1184 1062 
+Q 1261 845 1408 723 
+Q 1555 602 1766 602 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-1f" d="M 1555 -77 
+Q 966 -77 614 364 
+Q 262 806 262 1581 
+Q 262 2093 451 2464 
+Q 640 2835 944 3036 
+Q 1248 3238 1587 3238 
+Q 1856 3238 2038 3148 
+Q 2221 3059 2387 2899 
+L 2355 3392 
+L 2355 4499 
+L 3200 4499 
+L 3200 0 
+L 2509 0 
+L 2451 326 
+L 2426 326 
+Q 2259 160 2028 41 
+Q 1798 -77 1555 -77 
+z
+M 1773 614 
+Q 1939 614 2083 688 
+Q 2227 762 2355 934 
+L 2355 2317 
+Q 2214 2445 2067 2496 
+Q 1920 2547 1773 2547 
+Q 1600 2547 1453 2438 
+Q 1306 2330 1216 2115 
+Q 1126 1901 1126 1587 
+Q 1126 1101 1296 857 
+Q 1466 614 1773 614 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-29" d="M 442 0 
+L 442 3162 
+L 1126 3162 
+L 1190 2746 
+L 1210 2746 
+Q 1421 2950 1667 3094 
+Q 1914 3238 2240 3238 
+Q 2752 3238 2982 2902 
+Q 3213 2566 3213 1971 
+L 3213 0 
+L 2374 0 
+L 2374 1862 
+Q 2374 2227 2268 2374 
+Q 2163 2522 1933 2522 
+Q 1741 2522 1600 2432 
+Q 1459 2342 1280 2170 
+L 1280 0 
+L 442 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Bold-537"/>
+     <use xlink:href="#LivreSans-Bold-56b" transform="translate(52 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(80.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-66" transform="translate(100.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-1e" transform="translate(154.09375 0)"/>
+     <use xlink:href="#LivreSans-Bold-1c" transform="translate(199.59375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(251.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-2f" transform="translate(290.390625 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(325.890625 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(377.09375 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(415.6875 0)"/>
+     <use xlink:href="#LivreSans-Bold-27" transform="translate(435.6875 0)"/>
+     <use xlink:href="#LivreSans-Bold-574" transform="translate(463.59375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2a" transform="translate(490.484375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(545.6875 0)"/>
+     <use xlink:href="#LivreSans-Bold-1f" transform="translate(583.28125 0)"/>
+     <use xlink:href="#LivreSans-Bold-24" transform="translate(640.078125 0)"/>
+     <use xlink:href="#LivreSans-Bold-29" transform="translate(666.984375 0)"/>
+     <use xlink:href="#LivreSans-Bold-1c" transform="translate(723.578125 0)"/>
+     <use xlink:href="#LivreSans-Bold-24" transform="translate(775.78125 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(802.6875 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(840.28125 0)"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- Fatigue, jeûne, deuil, substance, maladie, suggestion ? -->
+    <g style="fill: #23303f" transform="translate(149.688 95.2776) scale(0.09 -0.09)">
+     <defs>
+      <path id="LivreSans-Regular-7" d="M 576 0 
+L 576 4198 
+L 2995 4198 
+L 2995 3750 
+L 1107 3750 
+L 1107 2330 
+L 2707 2330 
+L 2707 1882 
+L 1107 1882 
+L 1107 0 
+L 576 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-22" d="M 1574 -1434 
+Q 1197 -1434 905 -1334 
+Q 614 -1235 451 -1049 
+Q 288 -864 288 -595 
+Q 288 -397 409 -214 
+Q 531 -32 742 109 
+L 742 134 
+Q 627 211 547 336 
+Q 467 461 467 640 
+Q 467 838 579 985 
+Q 691 1133 806 1216 
+L 806 1242 
+Q 659 1370 531 1587 
+Q 403 1805 403 2080 
+Q 403 2419 566 2668 
+Q 730 2918 995 3052 
+Q 1261 3187 1574 3187 
+Q 1702 3187 1817 3164 
+Q 1933 3142 2016 3110 
+L 3098 3110 
+L 3098 2707 
+L 2451 2707 
+L 2451 2682 
+Q 2566 2579 2640 2425 
+Q 2714 2272 2714 2061 
+Q 2714 1728 2560 1488 
+Q 2406 1248 2150 1117 
+Q 1894 986 1574 986 
+Q 1459 986 1337 1014 
+Q 1216 1043 1107 1094 
+Q 1030 1024 969 941 
+Q 909 858 909 723 
+Q 909 576 1027 480 
+Q 1146 384 1459 384 
+L 2061 384 
+Q 2605 384 2877 208 
+Q 3149 32 3149 -358 
+Q 3149 -646 2957 -889 
+Q 2765 -1133 2409 -1283 
+Q 2054 -1434 1574 -1434 
+z
+M 1574 1338 
+Q 1754 1338 1904 1430 
+Q 2054 1523 2144 1689 
+Q 2234 1856 2234 2080 
+Q 2234 2426 2042 2614 
+Q 1850 2803 1574 2803 
+Q 1299 2803 1107 2614 
+Q 915 2426 915 2080 
+Q 915 1856 1004 1689 
+Q 1094 1523 1244 1430 
+Q 1395 1338 1574 1338 
+z
+M 1651 -1069 
+Q 1946 -1069 2166 -979 
+Q 2387 -890 2512 -742 
+Q 2637 -595 2637 -435 
+Q 2637 -218 2473 -134 
+Q 2310 -51 2010 -51 
+L 1472 -51 
+Q 1382 -51 1276 -38 
+Q 1171 -26 1069 0 
+Q 896 -122 822 -256 
+Q 749 -390 749 -525 
+Q 749 -774 989 -921 
+Q 1229 -1069 1651 -1069 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-25" d="M 205 -1389 
+Q 70 -1389 -51 -1363 
+Q -173 -1338 -256 -1299 
+L -147 -902 
+Q -90 -922 -10 -941 
+Q 70 -960 147 -960 
+Q 378 -960 454 -797 
+Q 531 -634 531 -346 
+L 531 3110 
+L 1056 3110 
+L 1056 -352 
+Q 1056 -666 969 -899 
+Q 883 -1133 697 -1261 
+Q 512 -1389 205 -1389 
+z
+M 787 3750 
+Q 633 3750 534 3846 
+Q 435 3942 435 4096 
+Q 435 4250 534 4346 
+Q 633 4442 787 4442 
+Q 941 4442 1040 4346 
+Q 1139 4250 1139 4096 
+Q 1139 3942 1040 3846 
+Q 941 3750 787 3750 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-209" d="M 1434 -77 
+Q 941 -77 713 233 
+Q 486 544 486 1139 
+L 486 3110 
+L 1011 3110 
+L 1011 1210 
+Q 1011 774 1148 579 
+Q 1286 384 1594 384 
+Q 1830 384 2019 509 
+Q 2208 634 2432 902 
+L 2432 3110 
+L 2957 3110 
+L 2957 0 
+L 2522 0 
+L 2477 486 
+L 2458 486 
+Q 2246 230 2000 76 
+Q 1754 -77 1434 -77 
+z
+M 633 3648 
+L 1504 4704 
+L 1964 4704 
+L 2835 3648 
+L 2406 3648 
+L 1747 4307 
+L 1721 4307 
+L 1062 3648 
+L 633 3648 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-1f" d="M 1587 -77 
+Q 998 -77 649 348 
+Q 301 774 301 1549 
+Q 301 2054 489 2422 
+Q 678 2790 985 2988 
+Q 1293 3187 1651 3187 
+Q 1926 3187 2121 3094 
+Q 2317 3002 2522 2829 
+L 2496 3360 
+L 2496 4557 
+L 3027 4557 
+L 3027 0 
+L 2592 0 
+L 2547 365 
+L 2528 365 
+Q 2349 186 2105 54 
+Q 1862 -77 1587 -77 
+z
+M 1702 365 
+Q 1920 365 2112 473 
+Q 2304 582 2496 794 
+L 2496 2419 
+Q 2304 2598 2118 2672 
+Q 1933 2746 1741 2746 
+Q 1491 2746 1289 2595 
+Q 1088 2445 966 2179 
+Q 845 1914 845 1555 
+Q 845 998 1069 681 
+Q 1293 365 1702 365 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-1d" d="M 1901 -77 
+Q 1683 -77 1452 28 
+Q 1222 134 1011 320 
+L 992 320 
+L 947 0 
+L 525 0 
+L 525 4557 
+L 1050 4557 
+L 1050 3315 
+L 1037 2752 
+Q 1248 2938 1501 3062 
+Q 1754 3187 2010 3187 
+Q 2413 3187 2688 2992 
+Q 2963 2797 3104 2441 
+Q 3245 2086 3245 1606 
+Q 3245 1075 3056 697 
+Q 2867 320 2560 121 
+Q 2253 -77 1901 -77 
+z
+M 1811 365 
+Q 2067 365 2268 512 
+Q 2470 659 2585 937 
+Q 2701 1216 2701 1600 
+Q 2701 1939 2617 2198 
+Q 2534 2458 2355 2602 
+Q 2176 2746 1882 2746 
+Q 1690 2746 1482 2640 
+Q 1274 2534 1050 2323 
+L 1050 691 
+Q 1254 512 1456 438 
+Q 1658 365 1811 365 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-1e" d="M 1760 -77 
+Q 1344 -77 1011 115 
+Q 678 307 486 672 
+Q 294 1037 294 1549 
+Q 294 2074 502 2438 
+Q 710 2803 1052 2995 
+Q 1395 3187 1792 3187 
+Q 2099 3187 2320 3084 
+Q 2541 2982 2701 2822 
+L 2438 2496 
+Q 2323 2611 2166 2678 
+Q 2010 2746 1811 2746 
+Q 1536 2746 1315 2595 
+Q 1094 2445 966 2176 
+Q 838 1907 838 1549 
+Q 838 1197 960 928 
+Q 1082 659 1299 508 
+Q 1517 358 1805 358 
+Q 2022 358 2208 441 
+Q 2394 525 2528 653 
+L 2758 333 
+Q 2560 147 2310 35 
+Q 2061 -77 1760 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-28" d="M 525 0 
+L 525 3110 
+L 960 3110 
+L 1005 2662 
+L 1024 2662 
+Q 1229 2880 1469 3033 
+Q 1709 3187 1990 3187 
+Q 2349 3187 2550 3027 
+Q 2752 2867 2848 2592 
+Q 3091 2861 3340 3024 
+Q 3590 3187 3872 3187 
+Q 4358 3187 4588 2876 
+Q 4819 2566 4819 1971 
+L 4819 0 
+L 4294 0 
+L 4294 1901 
+Q 4294 2342 4153 2537 
+Q 4013 2733 3718 2733 
+Q 3533 2733 3344 2614 
+Q 3155 2496 2938 2253 
+L 2938 0 
+L 2413 0 
+L 2413 1901 
+Q 2413 2342 2272 2537 
+Q 2131 2733 1830 2733 
+Q 1478 2733 1050 2253 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-7"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(46 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(95 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(128.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-22" transform="translate(153.390625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(203.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(258.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(307.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(332.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-25" transform="translate(352.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(377.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-209" transform="translate(427 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(481.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(536.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(585.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(610.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(630.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(686.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(735.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(790.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(814.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(840.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(865.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(885.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(927.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1d" transform="translate(981.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1036.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1076.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1108.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1158.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(1213.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1256.734375 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(1306.328125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1331.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(1351.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1434.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1484.546875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1510.046875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(1560.453125 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1615.953125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1640.546875 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(1690.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1715.046875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1735.046875 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1776.953125 0)"/>
+     <use xlink:href="#LivreSans-Regular-22" transform="translate(1831.359375 0)"/>
+     <use xlink:href="#LivreSans-Regular-22" transform="translate(1881.765625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1930.765625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1980.359375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(2020.265625 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(2054.0625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(2078.65625 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(2132.859375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2187.5625 0)"/>
+     <use xlink:href="#LivreSans-Regular-572" transform="translate(2207.5625 0)"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- Si oui ou en cas de détresse : avis médical. -->
+    <g style="fill: #6d7278" transform="translate(149.688 114.204) scale(0.086 -0.086)">
+     <defs>
+      <path id="LivreSans-Italic-14" d="M 1478 -77 
+Q 1062 -77 704 108 
+Q 346 294 96 659 
+L 416 934 
+Q 608 666 889 509 
+Q 1171 352 1536 352 
+Q 1786 352 1987 448 
+Q 2189 544 2307 717 
+Q 2426 890 2426 1126 
+Q 2426 1370 2285 1533 
+Q 2144 1696 1901 1837 
+L 1421 2125 
+Q 1152 2285 960 2521 
+Q 768 2758 768 3110 
+Q 768 3424 934 3689 
+Q 1101 3955 1395 4115 
+Q 1690 4275 2061 4275 
+Q 2438 4275 2748 4108 
+Q 3059 3942 3245 3680 
+L 2944 3392 
+Q 2784 3584 2553 3715 
+Q 2323 3846 2035 3846 
+Q 1798 3846 1628 3750 
+Q 1459 3654 1366 3497 
+Q 1274 3341 1274 3168 
+Q 1274 2925 1430 2774 
+Q 1587 2624 1818 2483 
+L 2304 2195 
+Q 2605 2016 2771 1789 
+Q 2938 1562 2938 1210 
+Q 2938 832 2749 544 
+Q 2560 256 2233 89 
+Q 1907 -77 1478 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-2a" d="M 1357 -77 
+Q 1018 -77 768 73 
+Q 518 224 384 505 
+Q 250 787 250 1171 
+Q 250 1619 390 1984 
+Q 531 2349 771 2621 
+Q 1011 2893 1312 3040 
+Q 1613 3187 1926 3187 
+Q 2266 3187 2515 3036 
+Q 2765 2886 2902 2604 
+Q 3040 2323 3040 1939 
+Q 3040 1498 2896 1130 
+Q 2752 762 2512 493 
+Q 2272 224 1971 73 
+Q 1670 -77 1357 -77 
+z
+M 1408 333 
+Q 1626 333 1827 454 
+Q 2029 576 2189 793 
+Q 2349 1011 2445 1296 
+Q 2541 1581 2541 1907 
+Q 2541 2336 2371 2560 
+Q 2202 2784 1875 2784 
+Q 1664 2784 1459 2659 
+Q 1254 2534 1094 2316 
+Q 934 2099 838 1814 
+Q 742 1530 742 1203 
+Q 742 781 915 557 
+Q 1088 333 1408 333 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-56d" d="M 915 2253 
+Q 774 2253 694 2346 
+Q 614 2439 614 2573 
+Q 614 2682 671 2784 
+Q 729 2887 825 2954 
+Q 921 3021 1043 3021 
+Q 1184 3021 1260 2928 
+Q 1337 2836 1337 2695 
+Q 1337 2586 1283 2483 
+Q 1229 2381 1133 2317 
+Q 1037 2253 915 2253 
+z
+M 448 -77 
+Q 307 -77 227 16 
+Q 147 109 147 243 
+Q 147 352 204 454 
+Q 262 557 358 624 
+Q 454 691 576 691 
+Q 717 691 793 598 
+Q 870 506 870 365 
+Q 870 256 816 153 
+Q 762 51 666 -13 
+Q 570 -77 448 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-28" d="M 198 0 
+L 819 3110 
+L 1222 3110 
+L 1178 2643 
+L 1203 2643 
+Q 1446 2874 1715 3030 
+Q 1984 3187 2221 3187 
+Q 2592 3187 2749 3011 
+Q 2906 2835 2938 2579 
+Q 3238 2867 3520 3027 
+Q 3802 3187 4038 3187 
+Q 4429 3187 4601 2979 
+Q 4774 2771 4774 2413 
+Q 4774 2304 4761 2208 
+Q 4749 2112 4723 1984 
+L 4326 0 
+L 3834 0 
+L 4224 1920 
+Q 4250 2048 4262 2125 
+Q 4275 2202 4275 2285 
+Q 4275 2522 4166 2643 
+Q 4058 2765 3821 2765 
+Q 3686 2765 3456 2630 
+Q 3226 2496 2944 2202 
+L 2502 0 
+L 2016 0 
+L 2400 1920 
+Q 2426 2048 2438 2125 
+Q 2451 2202 2451 2285 
+Q 2451 2522 2342 2643 
+Q 2234 2765 2003 2765 
+Q 1869 2765 1635 2630 
+Q 1402 2496 1126 2202 
+L 685 0 
+L 198 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Italic-14"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(50.59375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(74.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(94.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(145.703125 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(197.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(221.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(241.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(293.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(345.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(365.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(413.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(465.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(485.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(528.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(581.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(621.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(641.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(695.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(743.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(763.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-173" transform="translate(816.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(863.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(895.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(928.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(976.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(1017.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(1057.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1105.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-56d" transform="translate(1125.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1149.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(1169.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-31" transform="translate(1223.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(1267.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(1291.515625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1331.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-28" transform="translate(1351.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-173" transform="translate(1431.625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(1479.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(1533.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(1556.921875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(1599.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(1652.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-56b" transform="translate(1677.609375 0)"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <!-- 3. Confronter -->
+    <g style="fill: #a9762f" transform="translate(27.216 169.5264) scale(0.1 -0.1)">
+     <defs>
+      <path id="LivreSans-Bold-538" d="M 1542 -77 
+Q 1216 -77 953 0 
+Q 691 77 492 205 
+Q 294 333 147 499 
+L 538 1030 
+Q 723 851 953 726 
+Q 1184 602 1466 602 
+Q 1786 602 1981 749 
+Q 2176 896 2176 1152 
+Q 2176 1350 2077 1491 
+Q 1978 1632 1731 1709 
+Q 1485 1786 1030 1786 
+L 1030 2387 
+Q 1408 2387 1629 2467 
+Q 1850 2547 1942 2678 
+Q 2035 2810 2035 2989 
+Q 2035 3226 1891 3354 
+Q 1747 3482 1485 3482 
+Q 1261 3482 1072 3386 
+Q 883 3290 698 3110 
+L 269 3629 
+Q 544 3866 851 4006 
+Q 1158 4147 1523 4147 
+Q 1926 4147 2233 4016 
+Q 2541 3885 2710 3645 
+Q 2880 3405 2880 3053 
+Q 2880 2720 2697 2493 
+Q 2515 2266 2189 2131 
+L 2189 2106 
+Q 2426 2042 2611 1907 
+Q 2797 1773 2905 1571 
+Q 3014 1370 3014 1101 
+Q 3014 730 2812 464 
+Q 2611 198 2278 60 
+Q 1946 -77 1542 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-4" d="M 2234 -77 
+Q 1702 -77 1264 169 
+Q 826 416 566 896 
+Q 307 1376 307 2074 
+Q 307 2586 457 2992 
+Q 608 3398 880 3680 
+Q 1152 3962 1501 4109 
+Q 1850 4256 2246 4256 
+Q 2650 4256 2963 4099 
+Q 3277 3942 3475 3718 
+L 3034 3206 
+Q 2874 3360 2688 3443 
+Q 2502 3526 2266 3526 
+Q 1958 3526 1708 3350 
+Q 1459 3174 1315 2854 
+Q 1171 2534 1171 2093 
+Q 1171 1638 1308 1318 
+Q 1446 998 1702 825 
+Q 1958 653 2291 653 
+Q 2554 653 2755 758 
+Q 2957 864 3110 1024 
+L 3539 525 
+Q 3277 224 2953 73 
+Q 2630 -77 2234 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-21" d="M 582 0 
+L 582 3405 
+Q 582 3738 694 4003 
+Q 806 4269 1049 4422 
+Q 1293 4576 1690 4576 
+Q 1875 4576 2035 4544 
+Q 2195 4512 2298 4467 
+L 2131 3866 
+Q 1965 3917 1805 3917 
+Q 1619 3917 1523 3801 
+Q 1427 3686 1427 3424 
+L 1427 0 
+L 582 0 
+z
+M 122 2496 
+L 122 3123 
+L 640 3162 
+L 2016 3162 
+L 2016 2496 
+L 122 2496 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Bold-538"/>
+     <use xlink:href="#LivreSans-Bold-56b" transform="translate(52 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(80.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-4" transform="translate(100.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-2a" transform="translate(158.703125 0)"/>
+     <use xlink:href="#LivreSans-Bold-29" transform="translate(213.90625 0)"/>
+     <use xlink:href="#LivreSans-Bold-21" transform="translate(270.5 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(303.40625 0)"/>
+     <use xlink:href="#LivreSans-Bold-2a" transform="translate(341 0)"/>
+     <use xlink:href="#LivreSans-Bold-29" transform="translate(396.203125 0)"/>
+     <use xlink:href="#LivreSans-Bold-2f" transform="translate(452.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(488.296875 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(539.5 0)"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <!-- Qu'en dit une personne de confiance, extérieure au groupe ? -->
+    <g style="fill: #23303f" transform="translate(149.688 159.6888) scale(0.09 -0.09)">
+     <defs>
+      <path id="LivreSans-Regular-21" d="M 614 0 
+L 614 3603 
+Q 614 3917 710 4150 
+Q 806 4384 1008 4509 
+Q 1210 4634 1523 4634 
+Q 1664 4634 1801 4605 
+Q 1939 4576 2042 4531 
+L 1926 4147 
+Q 1741 4205 1574 4205 
+Q 1357 4205 1248 4054 
+Q 1139 3904 1139 3603 
+L 1139 0 
+L 614 0 
+z
+M 154 2682 
+L 154 3078 
+L 640 3110 
+L 1798 3110 
+L 1798 2682 
+L 154 2682 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-33" d="M 90 0 
+L 1107 1626 
+L 166 3110 
+L 736 3110 
+L 1152 2426 
+Q 1222 2304 1302 2173 
+Q 1382 2042 1459 1907 
+L 1485 1907 
+Q 1555 2042 1625 2173 
+Q 1696 2304 1766 2426 
+L 2144 3110 
+L 2694 3110 
+L 1754 1568 
+L 2765 0 
+L 2195 0 
+L 1741 723 
+Q 1658 864 1571 1005 
+Q 1485 1146 1402 1280 
+L 1376 1280 
+Q 1293 1146 1216 1008 
+Q 1139 870 1062 723 
+L 640 0 
+L 90 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-12"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(66.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(120.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(142.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(192.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(247.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(267.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(322.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(347.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(381 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(401 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(455.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(510.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(559.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(579.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(635.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(684.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(719.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(761 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(815.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(869.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(924.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(974.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(994.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1049.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1099.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(1119.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(1162.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1217 0)"/>
+     <use xlink:href="#LivreSans-Regular-21" transform="translate(1271.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1300.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1325.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1375.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(1430.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1474.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(1523.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1548.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1568.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-33" transform="translate(1617.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1659.6875 0)"/>
+     <use xlink:href="#LivreSans-Regular-173" transform="translate(1692.078125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1741.671875 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1776.375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1800.96875 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1850.5625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1904.96875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1938.671875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1988.265625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2008.265625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(2058.671875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2113.078125 0)"/>
+     <use xlink:href="#LivreSans-Regular-22" transform="translate(2133.078125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2183.484375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(2217.1875 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(2271.390625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(2325.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2381.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2430.890625 0)"/>
+     <use xlink:href="#LivreSans-Regular-572" transform="translate(2450.890625 0)"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- Écouter surtout l'avis qui déplaît. -->
+    <g style="fill: #6d7278" transform="translate(149.688 178.6152) scale(0.086 -0.086)">
+     <defs>
+      <path id="LivreSans-Italic-2c" d="M 1850 -1312 
+L 2061 -294 
+L 2253 467 
+L 2240 467 
+Q 2003 230 1721 76 
+Q 1440 -77 1146 -77 
+Q 736 -77 493 214 
+Q 250 506 250 1050 
+Q 250 1498 390 1888 
+Q 531 2278 771 2569 
+Q 1011 2861 1308 3024 
+Q 1606 3187 1933 3187 
+Q 2182 3187 2380 3059 
+Q 2579 2931 2682 2720 
+L 2707 2720 
+L 2829 3110 
+L 3226 3110 
+L 2342 -1312 
+L 1850 -1312 
+z
+M 1325 333 
+Q 1574 333 1820 480 
+Q 2067 627 2304 928 
+L 2586 2317 
+Q 2451 2566 2291 2672 
+Q 2131 2778 1952 2778 
+Q 1715 2778 1500 2640 
+Q 1286 2502 1120 2272 
+Q 954 2042 854 1744 
+Q 755 1446 755 1126 
+Q 755 723 912 528 
+Q 1069 333 1325 333 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-2b" d="M -64 -1312 
+L 819 3110 
+L 1222 3110 
+L 1184 2701 
+L 1210 2701 
+Q 1446 2899 1715 3043 
+Q 1984 3187 2278 3187 
+Q 2688 3187 2931 2896 
+Q 3174 2605 3174 2061 
+Q 3174 1613 3036 1222 
+Q 2899 832 2659 541 
+Q 2419 250 2118 86 
+Q 1818 -77 1498 -77 
+Q 1254 -77 1062 51 
+Q 870 179 749 371 
+L 736 371 
+L 621 -294 
+L 422 -1312 
+L -64 -1312 
+z
+M 1478 333 
+Q 1709 333 1923 470 
+Q 2138 608 2304 838 
+Q 2470 1069 2569 1366 
+Q 2669 1664 2669 1990 
+Q 2669 2387 2515 2582 
+Q 2362 2778 2099 2778 
+Q 1888 2778 1625 2643 
+Q 1363 2509 1139 2266 
+L 845 781 
+Q 979 544 1136 438 
+Q 1293 333 1478 333 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-19d" d="M 198 0 
+L 819 3110 
+L 1312 3110 
+L 691 0 
+L 198 0 
+z
+M 121 3648 
+L 1145 4742 
+L 1600 4742 
+L 2195 3648 
+L 1804 3648 
+L 1337 4339 
+L 1312 4339 
+L 550 3648 
+L 121 3648 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Italic-66"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(50.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(92.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(143.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(196.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(227.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(275.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(309.625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(329.625 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(369.828125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(422.03125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(456.234375 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(487.546875 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(538.953125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(591.15625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(623.5625 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(643.5625 0)"/>
+     <use xlink:href="#LivreSans-Italic-574" transform="translate(668.359375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(692.5625 0)"/>
+     <use xlink:href="#LivreSans-Italic-31" transform="translate(746.15625 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(790.953125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(814.65625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(854.859375 0)"/>
+     <use xlink:href="#LivreSans-Italic-2c" transform="translate(874.859375 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(928.265625 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(980.46875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1004.171875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(1024.171875 0)"/>
+     <use xlink:href="#LivreSans-Italic-173" transform="translate(1077.671875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2b" transform="translate(1125.765625 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(1179.265625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(1204.0625 0)"/>
+     <use xlink:href="#LivreSans-Italic-19d" transform="translate(1257.65625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(1281.359375 0)"/>
+     <use xlink:href="#LivreSans-Italic-56b" transform="translate(1315.0625 0)"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- 4. Situer -->
+    <g style="fill: #a9762f" transform="translate(27.216 233.9376) scale(0.1 -0.1)">
+     <defs>
+      <path id="LivreSans-Bold-539" d="M 1894 0 
+L 1894 2445 
+Q 1894 2630 1910 2886 
+Q 1926 3142 1933 3322 
+L 1907 3322 
+Q 1830 3162 1747 2998 
+Q 1664 2835 1574 2662 
+L 934 1651 
+L 3174 1651 
+L 3174 1011 
+L 122 1011 
+L 122 1587 
+L 1670 4070 
+L 2682 4070 
+L 2682 0 
+L 1894 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-14" d="M 1760 -77 
+Q 1338 -77 941 76 
+Q 544 230 237 538 
+L 685 1082 
+Q 909 877 1200 765 
+Q 1491 653 1779 653 
+Q 2106 653 2272 781 
+Q 2438 909 2438 1126 
+Q 2438 1280 2358 1373 
+Q 2278 1466 2137 1533 
+Q 1997 1600 1811 1683 
+L 1254 1914 
+Q 1043 2010 848 2157 
+Q 653 2304 531 2521 
+Q 410 2739 410 3046 
+Q 410 3386 595 3658 
+Q 781 3930 1107 4093 
+Q 1434 4256 1856 4256 
+Q 2234 4256 2576 4118 
+Q 2918 3981 3174 3738 
+L 2726 3194 
+Q 2522 3354 2304 3440 
+Q 2086 3526 1856 3526 
+Q 1587 3526 1424 3411 
+Q 1261 3296 1261 3091 
+Q 1261 2950 1347 2854 
+Q 1434 2758 1587 2691 
+Q 1741 2624 1914 2547 
+L 2464 2323 
+Q 2720 2221 2905 2070 
+Q 3091 1920 3193 1705 
+Q 3296 1491 3296 1190 
+Q 3296 851 3117 560 
+Q 2938 269 2592 96 
+Q 2246 -77 1760 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-30" d="M 1382 -77 
+Q 877 -77 643 259 
+Q 410 595 410 1190 
+L 410 3162 
+L 1248 3162 
+L 1248 1293 
+Q 1248 928 1353 784 
+Q 1459 640 1690 640 
+Q 1882 640 2022 733 
+Q 2163 826 2317 1030 
+L 2317 3162 
+L 3155 3162 
+L 3155 0 
+L 2470 0 
+L 2413 448 
+L 2387 448 
+Q 2189 211 1949 67 
+Q 1709 -77 1382 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Bold-539"/>
+     <use xlink:href="#LivreSans-Bold-56b" transform="translate(52 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(80.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-14" transform="translate(100.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-24" transform="translate(155.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-2f" transform="translate(182.703125 0)"/>
+     <use xlink:href="#LivreSans-Bold-30" transform="translate(219.90625 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(276.109375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(327.3125 0)"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- Que dit la tradition ? Que disent les autres ? -->
+    <g style="fill: #23303f" transform="translate(149.688 224.1) scale(0.09 -0.09)">
+     <use xlink:href="#LivreSans-Regular-12"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(66.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(120.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(170.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(190.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(245.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(270.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(304.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(324.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(349.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(400.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(420.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(454 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(486.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(536.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(592.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(616.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(650.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(675.1875 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(729.390625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(784.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-572" transform="translate(804.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(846.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-12" transform="translate(866.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(933 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(987.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1037 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(1057 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1112.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1137.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1179 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1228.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1283.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1317.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1337.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1362.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1412.1875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1454.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1474.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1524.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1578.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1612.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1646.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1696 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1737.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-572" transform="translate(1757.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- Chercher la source, non la confirmation. -->
+    <g style="fill: #6d7278" transform="translate(149.688 243.0264) scale(0.086 -0.086)">
+     <defs>
+      <path id="LivreSans-Italic-4" d="M 1843 -77 
+Q 1370 -77 1040 137 
+Q 710 352 537 733 
+Q 365 1114 365 1619 
+Q 365 2016 467 2403 
+Q 570 2790 755 3126 
+Q 941 3462 1206 3721 
+Q 1472 3981 1805 4128 
+Q 2138 4275 2522 4275 
+Q 2880 4275 3152 4108 
+Q 3424 3942 3552 3667 
+L 3264 3411 
+Q 3142 3629 2947 3737 
+Q 2752 3846 2490 3846 
+Q 2195 3846 1945 3718 
+Q 1696 3590 1497 3369 
+Q 1299 3149 1158 2867 
+Q 1018 2586 944 2275 
+Q 870 1965 870 1664 
+Q 870 1280 982 985 
+Q 1094 691 1328 521 
+Q 1562 352 1926 352 
+Q 2195 352 2422 451 
+Q 2650 550 2842 717 
+L 3053 416 
+Q 2810 192 2522 57 
+Q 2234 -77 1843 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-21" d="M 275 0 
+L 819 2714 
+L 384 2714 
+L 461 3078 
+L 902 3110 
+L 1005 3629 
+Q 1069 3942 1200 4166 
+Q 1331 4390 1529 4512 
+Q 1728 4634 1990 4634 
+Q 2157 4634 2297 4592 
+Q 2438 4550 2541 4480 
+L 2374 4141 
+Q 2310 4186 2220 4211 
+Q 2131 4237 2022 4237 
+Q 1818 4237 1683 4077 
+Q 1549 3917 1498 3642 
+L 1389 3110 
+L 2016 3110 
+L 1939 2714 
+L 1306 2714 
+L 762 0 
+L 275 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Italic-4"/>
+     <use xlink:href="#LivreSans-Italic-23" transform="translate(55 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(107.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(155.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(188.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-23" transform="translate(232 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(284.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(332.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(366.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(386.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(411.296875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(464.890625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(484.890625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(525.09375 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(576.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(628.703125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(661.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(704.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-56c" transform="translate(752.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(776.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(796.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(848.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(900.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(952.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(972.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(997.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1051.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(1071.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(1113.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(1164.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-21" transform="translate(1217.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(1245.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(1269.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-28" transform="translate(1303.515625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(1383.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(1437.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(1469.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(1493.125 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(1544.53125 0)"/>
+     <use xlink:href="#LivreSans-Italic-56b" transform="translate(1597.03125 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- 5. Attendre -->
+    <g style="fill: #5d7355" transform="translate(27.216 298.3488) scale(0.1 -0.1)">
+     <defs>
+      <path id="LivreSans-Bold-53a" d="M 1562 -77 
+Q 1229 -77 966 0 
+Q 704 77 502 208 
+Q 301 339 147 493 
+L 531 1024 
+Q 717 858 941 730 
+Q 1165 602 1446 602 
+Q 1664 602 1830 685 
+Q 1997 768 2089 928 
+Q 2182 1088 2182 1312 
+Q 2182 1651 1990 1830 
+Q 1798 2010 1485 2010 
+Q 1306 2010 1174 1958 
+Q 1043 1907 858 1792 
+L 474 2035 
+L 595 4070 
+L 2835 4070 
+L 2835 3360 
+L 1318 3360 
+L 1242 2490 
+Q 1370 2547 1482 2572 
+Q 1594 2598 1734 2598 
+Q 2086 2598 2380 2464 
+Q 2675 2330 2848 2048 
+Q 3021 1766 3021 1338 
+Q 3021 883 2819 569 
+Q 2618 256 2285 89 
+Q 1952 -77 1562 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-2" d="M -26 0 
+L 1312 4179 
+L 2310 4179 
+L 3648 0 
+L 2758 0 
+L 2163 2170 
+Q 2067 2496 1980 2848 
+Q 1894 3200 1805 3533 
+L 1779 3533 
+Q 1702 3194 1612 2845 
+Q 1523 2496 1427 2170 
+L 832 0 
+L -26 0 
+z
+M 806 1062 
+L 806 1722 
+L 2797 1722 
+L 2797 1062 
+L 806 1062 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Bold-53a"/>
+     <use xlink:href="#LivreSans-Bold-56b" transform="translate(52 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(80.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-2" transform="translate(100.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-2f" transform="translate(155.59375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2f" transform="translate(190.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(226.296875 0)"/>
+     <use xlink:href="#LivreSans-Bold-29" transform="translate(277.5 0)"/>
+     <use xlink:href="#LivreSans-Bold-1f" transform="translate(334.09375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(390.890625 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(428.484375 0)"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- La paix demeure-t-elle après l'émotion ? -->
+    <g style="fill: #23303f" transform="translate(149.688 288.5112) scale(0.09 -0.09)">
+     <defs>
+      <path id="LivreSans-Regular-d" d="M 576 0 
+L 576 4198 
+L 1107 4198 
+L 1107 454 
+L 2944 454 
+L 2944 0 
+L 576 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-172" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+M 1760 3648 
+L 749 4646 
+L 781 4704 
+L 1357 4704 
+L 2183 3648 
+L 1760 3648 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-d"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(48.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(99 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(119 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(173.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(223.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-33" transform="translate(248.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(292.6875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(312.6875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(368.1875 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(417.78125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(500.6875 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(550.28125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(604.6875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(638.390625 0)"/>
+     <use xlink:href="#LivreSans-Regular-587" transform="translate(688.984375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(717.484375 0)"/>
+     <use xlink:href="#LivreSans-Regular-587" transform="translate(748.6875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(779.78125 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(829.375 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(854.875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(880.375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(929.96875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(949.96875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(1000.375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1055.875 0)"/>
+     <use xlink:href="#LivreSans-Regular-172" transform="translate(1089.578125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1139.171875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1181.078125 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1201.078125 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(1226.578125 0)"/>
+     <use xlink:href="#LivreSans-Regular-173" transform="translate(1248.578125 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(1298.171875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(1381.078125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1433.578125 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1467.375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(1491.96875 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1546.171875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1600.875 0)"/>
+     <use xlink:href="#LivreSans-Regular-572" transform="translate(1620.875 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- Aucune décision irréversible à chaud. -->
+    <g style="fill: #6d7278" transform="translate(149.688 307.4376) scale(0.086 -0.086)">
+     <defs>
+      <path id="LivreSans-Italic-2" d="M -326 0 
+L 1939 4198 
+L 2515 4198 
+L 2995 0 
+L 2483 0 
+L 2266 2413 
+Q 2234 2746 2205 3085 
+Q 2176 3424 2150 3776 
+L 2125 3776 
+Q 1958 3418 1795 3088 
+Q 1632 2758 1453 2413 
+L 211 0 
+L -326 0 
+z
+M 678 1312 
+L 781 1696 
+L 2624 1696 
+L 2534 1312 
+L 678 1312 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-1d" d="M 1498 -77 
+Q 1248 -77 1056 51 
+Q 864 179 749 390 
+L 730 390 
+L 602 0 
+L 198 0 
+L 1107 4557 
+L 1600 4557 
+L 1350 3341 
+L 1210 2726 
+L 1222 2726 
+Q 1453 2918 1721 3052 
+Q 1990 3187 2278 3187 
+Q 2688 3187 2931 2899 
+Q 3174 2611 3174 2061 
+Q 3174 1613 3036 1222 
+Q 2899 832 2659 541 
+Q 2419 250 2118 86 
+Q 1818 -77 1498 -77 
+z
+M 1478 333 
+Q 1709 333 1923 470 
+Q 2138 608 2304 838 
+Q 2470 1069 2569 1366 
+Q 2669 1664 2669 1990 
+Q 2669 2387 2515 2582 
+Q 2362 2778 2099 2778 
+Q 1888 2778 1625 2643 
+Q 1363 2509 1139 2272 
+L 845 794 
+Q 979 550 1136 441 
+Q 1293 333 1478 333 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-144" d="M 1146 -77 
+Q 742 -77 496 214 
+Q 250 506 250 1050 
+Q 250 1504 390 1891 
+Q 531 2278 768 2566 
+Q 1005 2854 1305 3020 
+Q 1606 3187 1933 3187 
+Q 2182 3187 2380 3059 
+Q 2579 2931 2688 2720 
+L 2707 2720 
+L 2829 3110 
+L 3226 3110 
+L 2605 0 
+L 2202 0 
+L 2253 461 
+L 2227 461 
+Q 2003 224 1721 73 
+Q 1440 -77 1146 -77 
+z
+M 1325 333 
+Q 1574 333 1824 480 
+Q 2074 627 2304 928 
+L 2586 2317 
+Q 2458 2566 2294 2672 
+Q 2131 2778 1952 2778 
+Q 1715 2778 1500 2643 
+Q 1286 2509 1120 2275 
+Q 954 2042 854 1744 
+Q 755 1446 755 1126 
+Q 755 723 908 528 
+Q 1062 333 1325 333 
+z
+M 2196 3648 
+L 1389 4646 
+L 1421 4704 
+L 1952 4704 
+L 2586 3648 
+L 2196 3648 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Italic-2"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(50 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(102.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(145.703125 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(197.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(250.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(298.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(318.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-173" transform="translate(371.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(420 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(463.5 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(487.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(527.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(551.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(602.515625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(655.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(675.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(698.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(732.921875 0)"/>
+     <use xlink:href="#LivreSans-Italic-173" transform="translate(766.125 0)"/>
+     <use xlink:href="#LivreSans-Italic-31" transform="translate(812.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(857.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(905.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2e" transform="translate(938.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(979.015625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1d" transform="translate(1002.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-27" transform="translate(1056.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(1081.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1129.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-144" transform="translate(1149.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1202.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(1222.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-23" transform="translate(1266.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(1318.609375 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(1372.203125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(1424.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-56b" transform="translate(1477.90625 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- 6. Juger aux fruits -->
+    <g style="fill: #5d7355" transform="translate(27.216 362.76) scale(0.1 -0.1)">
+     <defs>
+      <path id="LivreSans-Bold-53b" d="M 1779 -77 
+Q 1478 -77 1209 38 
+Q 941 154 729 400 
+Q 518 646 396 1024 
+Q 275 1402 275 1926 
+Q 275 2502 406 2924 
+Q 538 3347 768 3616 
+Q 998 3885 1286 4016 
+Q 1574 4147 1894 4147 
+Q 2278 4147 2563 4006 
+Q 2848 3866 3034 3667 
+L 2586 3168 
+Q 2477 3290 2301 3376 
+Q 2125 3462 1946 3462 
+Q 1696 3462 1491 3318 
+Q 1286 3174 1164 2838 
+Q 1043 2502 1043 1926 
+Q 1043 1421 1139 1120 
+Q 1235 819 1401 688 
+Q 1568 557 1766 557 
+Q 1920 557 2048 637 
+Q 2176 717 2249 877 
+Q 2323 1037 2323 1274 
+Q 2323 1504 2249 1648 
+Q 2176 1792 2045 1862 
+Q 1914 1933 1734 1933 
+Q 1568 1933 1382 1827 
+Q 1197 1722 1043 1459 
+L 1005 2022 
+Q 1178 2266 1427 2397 
+Q 1677 2528 1894 2528 
+Q 2246 2528 2515 2393 
+Q 2784 2259 2941 1980 
+Q 3098 1702 3098 1274 
+Q 3098 858 2915 554 
+Q 2733 250 2435 86 
+Q 2138 -77 1779 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-b" d="M 1370 -77 
+Q 947 -77 643 102 
+Q 339 282 147 672 
+L 685 1037 
+Q 781 851 944 752 
+Q 1107 653 1293 653 
+Q 1587 653 1731 829 
+Q 1875 1005 1875 1453 
+L 1875 4179 
+L 2720 4179 
+L 2720 1376 
+Q 2720 979 2576 649 
+Q 2432 320 2134 121 
+Q 1837 -77 1370 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-22" d="M 1555 -1370 
+Q 1184 -1370 883 -1280 
+Q 582 -1190 409 -1014 
+Q 237 -838 237 -557 
+Q 237 -358 355 -195 
+Q 474 -32 685 96 
+L 685 122 
+Q 570 205 486 333 
+Q 403 461 403 653 
+Q 403 832 505 989 
+Q 608 1146 749 1248 
+L 749 1274 
+Q 589 1389 461 1606 
+Q 333 1824 333 2099 
+Q 333 2470 512 2723 
+Q 691 2976 982 3107 
+Q 1274 3238 1606 3238 
+Q 1741 3238 1865 3216 
+Q 1990 3194 2086 3162 
+L 3232 3162 
+L 3232 2541 
+L 2669 2541 
+L 2669 2515 
+Q 2746 2432 2787 2320 
+Q 2829 2208 2829 2061 
+Q 2829 1709 2665 1472 
+Q 2502 1235 2227 1116 
+Q 1952 998 1606 998 
+Q 1517 998 1414 1017 
+Q 1312 1037 1203 1075 
+Q 1139 1018 1104 960 
+Q 1069 902 1069 806 
+Q 1069 678 1181 611 
+Q 1293 544 1562 544 
+L 2099 544 
+Q 2675 544 2979 358 
+Q 3283 173 3283 -243 
+Q 3283 -563 3072 -819 
+Q 2861 -1075 2473 -1222 
+Q 2086 -1370 1555 -1370 
+z
+M 1606 1517 
+Q 1747 1517 1856 1584 
+Q 1965 1651 2032 1782 
+Q 2099 1914 2099 2099 
+Q 2099 2374 1958 2518 
+Q 1818 2662 1606 2662 
+Q 1402 2662 1261 2518 
+Q 1120 2374 1120 2099 
+Q 1120 1914 1187 1782 
+Q 1254 1651 1363 1584 
+Q 1472 1517 1606 1517 
+z
+M 1683 -838 
+Q 1920 -838 2096 -777 
+Q 2272 -717 2374 -614 
+Q 2477 -512 2477 -384 
+Q 2477 -218 2342 -163 
+Q 2208 -109 1958 -109 
+L 1574 -109 
+Q 1434 -109 1331 -96 
+Q 1229 -83 1139 -64 
+Q 1030 -147 982 -236 
+Q 934 -326 934 -429 
+Q 934 -627 1139 -732 
+Q 1344 -838 1683 -838 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-33" d="M 90 0 
+L 1075 1645 
+L 154 3162 
+L 1056 3162 
+L 1370 2605 
+Q 1434 2477 1504 2339 
+Q 1574 2202 1645 2067 
+L 1670 2067 
+Q 1728 2202 1789 2339 
+Q 1850 2477 1907 2605 
+L 2163 3162 
+L 3034 3162 
+L 2106 1549 
+L 3091 0 
+L 2195 0 
+L 1843 576 
+Q 1773 710 1693 851 
+Q 1613 992 1536 1126 
+L 1510 1126 
+Q 1446 992 1379 854 
+Q 1312 717 1248 576 
+L 960 0 
+L 90 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-2e" d="M 1350 -77 
+Q 1024 -77 701 44 
+Q 378 166 147 390 
+L 506 864 
+Q 723 698 937 624 
+Q 1152 550 1370 550 
+Q 1606 550 1715 640 
+Q 1824 730 1824 877 
+Q 1824 992 1734 1072 
+Q 1645 1152 1501 1213 
+Q 1357 1274 1184 1338 
+Q 954 1421 758 1542 
+Q 563 1664 441 1843 
+Q 320 2022 320 2272 
+Q 320 2701 643 2969 
+Q 966 3238 1498 3238 
+Q 1830 3238 2108 3129 
+Q 2387 3021 2579 2848 
+L 2221 2374 
+Q 2048 2496 1875 2553 
+Q 1702 2611 1523 2611 
+Q 1312 2611 1209 2524 
+Q 1107 2438 1107 2310 
+Q 1107 2208 1174 2137 
+Q 1242 2067 1379 2009 
+Q 1517 1952 1715 1882 
+Q 1958 1805 2163 1680 
+Q 2368 1555 2489 1372 
+Q 2611 1190 2611 922 
+Q 2611 646 2467 419 
+Q 2323 192 2041 57 
+Q 1760 -77 1350 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Bold-53b"/>
+     <use xlink:href="#LivreSans-Bold-56b" transform="translate(52 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(80.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-b" transform="translate(100.796875 0)"/>
+     <use xlink:href="#LivreSans-Bold-30" transform="translate(150.890625 0)"/>
+     <use xlink:href="#LivreSans-Bold-22" transform="translate(207.09375 0)"/>
+     <use xlink:href="#LivreSans-Bold-20" transform="translate(258.09375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(309.296875 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(347.890625 0)"/>
+     <use xlink:href="#LivreSans-Bold-1c" transform="translate(367.890625 0)"/>
+     <use xlink:href="#LivreSans-Bold-30" transform="translate(420.09375 0)"/>
+     <use xlink:href="#LivreSans-Bold-33" transform="translate(476.296875 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(526 0)"/>
+     <use xlink:href="#LivreSans-Bold-21" transform="translate(546 0)"/>
+     <use xlink:href="#LivreSans-Bold-2d" transform="translate(578.90625 0)"/>
+     <use xlink:href="#LivreSans-Bold-30" transform="translate(617.5 0)"/>
+     <use xlink:href="#LivreSans-Bold-24" transform="translate(673.703125 0)"/>
+     <use xlink:href="#LivreSans-Bold-2f" transform="translate(700.609375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2e" transform="translate(736.8125 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- Suis-je plus libre, plus juste, plus humble ? -->
+    <g style="fill: #23303f" transform="translate(149.688 352.9224) scale(0.09 -0.09)">
+     <defs>
+      <path id="LivreSans-Regular-14" d="M 1741 -77 
+Q 1293 -77 921 92 
+Q 550 262 269 550 
+L 570 896 
+Q 794 659 1104 524 
+Q 1414 390 1747 390 
+Q 2163 390 2393 579 
+Q 2624 768 2624 1075 
+Q 2624 1293 2531 1421 
+Q 2438 1549 2281 1638 
+Q 2125 1728 1926 1818 
+L 1325 2080 
+Q 1120 2170 925 2304 
+Q 730 2438 602 2646 
+Q 474 2854 474 3162 
+Q 474 3482 643 3734 
+Q 813 3987 1110 4131 
+Q 1408 4275 1792 4275 
+Q 2176 4275 2496 4134 
+Q 2816 3994 3034 3770 
+L 2746 3424 
+Q 2547 3597 2310 3702 
+Q 2074 3808 1792 3808 
+Q 1440 3808 1225 3641 
+Q 1011 3475 1011 3194 
+Q 1011 2995 1113 2867 
+Q 1216 2739 1379 2656 
+Q 1542 2573 1709 2496 
+L 2304 2240 
+Q 2554 2131 2749 1990 
+Q 2944 1850 3056 1638 
+Q 3168 1427 3168 1120 
+Q 3168 787 2998 515 
+Q 2829 243 2505 83 
+Q 2182 -77 1741 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-23" d="M 525 0 
+L 525 4557 
+L 1050 4557 
+L 1050 3315 
+L 1030 2675 
+Q 1254 2886 1500 3036 
+Q 1747 3187 2067 3187 
+Q 2560 3187 2787 2876 
+Q 3014 2566 3014 1971 
+L 3014 0 
+L 2490 0 
+L 2490 1901 
+Q 2490 2342 2352 2537 
+Q 2214 2733 1901 2733 
+Q 1664 2733 1475 2611 
+Q 1286 2490 1050 2253 
+L 1050 0 
+L 525 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-14"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(53.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(107.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(132.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-587" transform="translate(175.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-25" transform="translate(206.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(231.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(280.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(300.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(356.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(381.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(436.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(478.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(498.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(523.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1d" transform="translate(548.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(603.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(637.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(686.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(711.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(731.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(787.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(812.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(867.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(908.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-25" transform="translate(928.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(953.625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1008.03125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1047.9375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1080.328125 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(1129.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1154.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(1174.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1230.328125 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1255.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1310.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1352.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-23" transform="translate(1372.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1426.546875 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(1480.953125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1d" transform="translate(1563.859375 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1619.15625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1644.65625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1694.25 0)"/>
+     <use xlink:href="#LivreSans-Regular-572" transform="translate(1714.25 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- Demander à ceux qui vivent avec moi. -->
+    <g style="fill: #6d7278" transform="translate(149.688 371.8488) scale(0.086 -0.086)">
+     <defs>
+      <path id="LivreSans-Italic-5" d="M 224 0 
+L 1062 4198 
+L 1856 4198 
+Q 2426 4198 2826 4003 
+Q 3226 3808 3430 3437 
+Q 3635 3066 3635 2541 
+Q 3635 1984 3478 1517 
+Q 3322 1050 3024 710 
+Q 2726 371 2304 185 
+Q 1882 0 1363 0 
+L 224 0 
+z
+M 800 403 
+L 1363 403 
+Q 1760 403 2086 560 
+Q 2413 717 2646 1001 
+Q 2880 1286 3005 1670 
+Q 3130 2054 3130 2509 
+Q 3130 2918 2979 3206 
+Q 2829 3494 2541 3644 
+Q 2253 3795 1837 3795 
+L 1472 3795 
+L 800 403 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Italic-33" d="M -282 0 
+L 1114 1651 
+L 531 3110 
+L 1030 3110 
+L 1299 2419 
+Q 1350 2278 1392 2153 
+Q 1434 2029 1485 1894 
+L 1510 1894 
+Q 1606 2029 1708 2157 
+Q 1811 2285 1907 2419 
+L 2451 3110 
+L 2982 3110 
+L 1702 1542 
+L 2336 0 
+L 1830 0 
+L 1549 730 
+Q 1498 870 1443 1017 
+Q 1389 1165 1325 1306 
+L 1299 1306 
+Q 1203 1165 1091 1024 
+Q 979 883 858 736 
+L 256 0 
+L -282 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Italic-5"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(59.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-28" transform="translate(107.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(187.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(240.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1f" transform="translate(293.40625 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(346.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-2d" transform="translate(394.90625 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(429.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-144" transform="translate(449.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(502.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(522.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(565.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(613.109375 0)"/>
+     <use xlink:href="#LivreSans-Italic-33" transform="translate(665.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(708.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2c" transform="translate(728.21875 0)"/>
+     <use xlink:href="#LivreSans-Italic-30" transform="translate(781.625 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(833.828125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(857.53125 0)"/>
+     <use xlink:href="#LivreSans-Italic-31" transform="translate(877.53125 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(922.328125 0)"/>
+     <use xlink:href="#LivreSans-Italic-31" transform="translate(946.03125 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(990.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-29" transform="translate(1038.421875 0)"/>
+     <use xlink:href="#LivreSans-Italic-2f" transform="translate(1090.921875 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1123.328125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1c" transform="translate(1143.328125 0)"/>
+     <use xlink:href="#LivreSans-Italic-31" transform="translate(1196.921875 0)"/>
+     <use xlink:href="#LivreSans-Italic-20" transform="translate(1241.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1e" transform="translate(1289.3125 0)"/>
+     <use xlink:href="#LivreSans-Italic-1" transform="translate(1332.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-28" transform="translate(1352.8125 0)"/>
+     <use xlink:href="#LivreSans-Italic-2a" transform="translate(1432.71875 0)"/>
+     <use xlink:href="#LivreSans-Italic-24" transform="translate(1484.125 0)"/>
+     <use xlink:href="#LivreSans-Italic-56b" transform="translate(1507.828125 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- ARRÊT IMMÉDIAT, À TOUTE ÉTAPE -->
+    <g style="fill: #8a4b34" transform="translate(156.123625 438.4488) scale(0.098 -0.098)">
+     <defs>
+      <path id="LivreSans-Bold-13" d="M 512 0 
+L 512 4179 
+L 1971 4179 
+Q 2406 4179 2764 4064 
+Q 3123 3949 3334 3670 
+Q 3546 3392 3546 2906 
+Q 3546 2445 3334 2150 
+Q 3123 1856 2764 1712 
+Q 2406 1568 1971 1568 
+L 1357 1568 
+L 1357 0 
+L 512 0 
+z
+M 1357 2240 
+L 1894 2240 
+Q 2291 2240 2502 2409 
+Q 2714 2579 2714 2906 
+Q 2714 3245 2502 3376 
+Q 2291 3507 1894 3507 
+L 1357 3507 
+L 1357 2240 
+z
+M 2784 0 
+L 1811 1792 
+L 2406 2317 
+L 3725 0 
+L 2784 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-67" d="M 512 0 
+L 512 4179 
+L 3078 4179 
+L 3078 3469 
+L 1357 3469 
+L 1357 2515 
+L 2816 2515 
+L 2816 1805 
+L 1357 1805 
+L 1357 710 
+L 3142 710 
+L 3142 0 
+L 512 0 
+z
+M 576 4499 
+L 1427 5446 
+L 2285 5446 
+L 3136 4499 
+L 2477 4499 
+L 1869 4966 
+L 1843 4966 
+L 1235 4499 
+L 576 4499 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-15" d="M 1344 0 
+L 1344 3469 
+L 160 3469 
+L 160 4179 
+L 3366 4179 
+L 3366 3469 
+L 2182 3469 
+L 2182 0 
+L 1344 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-a" d="M 512 0 
+L 512 4179 
+L 1357 4179 
+L 1357 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-e" d="M 512 0 
+L 512 4179 
+L 1485 4179 
+L 2176 2227 
+Q 2240 2035 2294 1843 
+Q 2349 1651 2406 1434 
+L 2432 1434 
+Q 2490 1651 2544 1843 
+Q 2598 2035 2662 2227 
+L 3347 4179 
+L 4314 4179 
+L 4314 0 
+L 3539 0 
+L 3539 1715 
+Q 3539 1920 3558 2189 
+Q 3578 2458 3603 2720 
+Q 3629 2982 3654 3181 
+L 3629 3181 
+L 3296 2099 
+L 2662 371 
+L 2138 371 
+L 1510 2099 
+L 1184 3181 
+L 1158 3181 
+Q 1184 2982 1209 2720 
+Q 1235 2458 1254 2189 
+Q 1274 1920 1274 1715 
+L 1274 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-56c" d="M 474 -1203 
+L 301 -749 
+Q 634 -627 810 -416 
+Q 986 -205 979 45 
+L 954 634 
+L 1254 141 
+Q 1184 83 1104 54 
+Q 1024 26 928 26 
+Q 723 26 563 154 
+Q 403 282 403 518 
+Q 403 742 566 880 
+Q 730 1018 947 1018 
+Q 1242 1018 1395 800 
+Q 1549 582 1549 192 
+Q 1549 -307 1270 -672 
+Q 992 -1037 474 -1203 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-36" d="M -26 0 
+L 1312 4179 
+L 2310 4179 
+L 3648 0 
+L 2758 0 
+L 2163 2170 
+Q 2067 2496 1980 2848 
+Q 1894 3200 1805 3533 
+L 1779 3533 
+Q 1702 3194 1612 2845 
+Q 1523 2496 1427 2170 
+L 832 0 
+L -26 0 
+z
+M 806 1062 
+L 806 1722 
+L 2797 1722 
+L 2797 1062 
+L 806 1062 
+z
+M 1632 4499 
+L 531 5357 
+L 576 5446 
+L 1529 5446 
+L 2336 4499 
+L 1632 4499 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-10" d="M 2176 -77 
+Q 1619 -77 1196 185 
+Q 774 448 540 937 
+Q 307 1427 307 2106 
+Q 307 2790 540 3267 
+Q 774 3744 1196 4000 
+Q 1619 4256 2176 4256 
+Q 2733 4256 3152 4000 
+Q 3571 3744 3808 3267 
+Q 4045 2790 4045 2106 
+Q 4045 1427 3808 937 
+Q 3571 448 3152 185 
+Q 2733 -77 2176 -77 
+z
+M 2176 653 
+Q 2483 653 2707 832 
+Q 2931 1011 3052 1337 
+Q 3174 1664 3174 2106 
+Q 3174 2554 3052 2867 
+Q 2931 3181 2707 3353 
+Q 2483 3526 2176 3526 
+Q 1869 3526 1641 3353 
+Q 1414 3181 1292 2867 
+Q 1171 2554 1171 2106 
+Q 1171 1664 1292 1337 
+Q 1414 1011 1641 832 
+Q 1869 653 2176 653 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-16" d="M 2118 -77 
+Q 1734 -77 1433 32 
+Q 1133 141 921 371 
+Q 710 602 601 966 
+Q 493 1331 493 1837 
+L 493 4179 
+L 1331 4179 
+L 1331 1760 
+Q 1331 1350 1427 1107 
+Q 1523 864 1699 758 
+Q 1875 653 2118 653 
+Q 2362 653 2541 758 
+Q 2720 864 2822 1107 
+Q 2925 1350 2925 1760 
+L 2925 4179 
+L 3731 4179 
+L 3731 1837 
+Q 3731 1331 3625 966 
+Q 3520 602 3312 371 
+Q 3104 141 2803 32 
+Q 2502 -77 2118 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-6" d="M 512 0 
+L 512 4179 
+L 3078 4179 
+L 3078 3469 
+L 1357 3469 
+L 1357 2515 
+L 2816 2515 
+L 2816 1805 
+L 1357 1805 
+L 1357 710 
+L 3142 710 
+L 3142 0 
+L 512 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Bold-11" d="M 512 0 
+L 512 4179 
+L 1888 4179 
+Q 2349 4179 2720 4054 
+Q 3091 3930 3308 3645 
+Q 3526 3360 3526 2861 
+Q 3526 2387 3308 2080 
+Q 3091 1773 2726 1625 
+Q 2362 1478 1914 1478 
+L 1357 1478 
+L 1357 0 
+L 512 0 
+z
+M 1357 2150 
+L 1856 2150 
+Q 2285 2150 2493 2329 
+Q 2701 2509 2701 2861 
+Q 2701 3226 2480 3366 
+Q 2259 3507 1830 3507 
+L 1357 3507 
+L 1357 2150 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Bold-2"/>
+     <use xlink:href="#LivreSans-Bold-13" transform="translate(56.5 0)"/>
+     <use xlink:href="#LivreSans-Bold-13" transform="translate(116.703125 0)"/>
+     <use xlink:href="#LivreSans-Bold-67" transform="translate(176.90625 0)"/>
+     <use xlink:href="#LivreSans-Bold-15" transform="translate(231.203125 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(286.296875 0)"/>
+     <use xlink:href="#LivreSans-Bold-a" transform="translate(306.296875 0)"/>
+     <use xlink:href="#LivreSans-Bold-e" transform="translate(335.5 0)"/>
+     <use xlink:href="#LivreSans-Bold-e" transform="translate(410.90625 0)"/>
+     <use xlink:href="#LivreSans-Bold-66" transform="translate(486.3125 0)"/>
+     <use xlink:href="#LivreSans-Bold-5" transform="translate(540.609375 0)"/>
+     <use xlink:href="#LivreSans-Bold-a" transform="translate(603.609375 0)"/>
+     <use xlink:href="#LivreSans-Bold-2" transform="translate(632.8125 0)"/>
+     <use xlink:href="#LivreSans-Bold-15" transform="translate(682.515625 0)"/>
+     <use xlink:href="#LivreSans-Bold-56c" transform="translate(726.203125 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(755 0)"/>
+     <use xlink:href="#LivreSans-Bold-36" transform="translate(775 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(831.59375 0)"/>
+     <use xlink:href="#LivreSans-Bold-15" transform="translate(851.59375 0)"/>
+     <use xlink:href="#LivreSans-Bold-10" transform="translate(903.984375 0)"/>
+     <use xlink:href="#LivreSans-Bold-16" transform="translate(971.890625 0)"/>
+     <use xlink:href="#LivreSans-Bold-15" transform="translate(1037.890625 0)"/>
+     <use xlink:href="#LivreSans-Bold-6" transform="translate(1092.984375 0)"/>
+     <use xlink:href="#LivreSans-Bold-1" transform="translate(1147.28125 0)"/>
+     <use xlink:href="#LivreSans-Bold-66" transform="translate(1167.28125 0)"/>
+     <use xlink:href="#LivreSans-Bold-15" transform="translate(1221.578125 0)"/>
+     <use xlink:href="#LivreSans-Bold-2" transform="translate(1272.671875 0)"/>
+     <use xlink:href="#LivreSans-Bold-11" transform="translate(1329.171875 0)"/>
+     <use xlink:href="#LivreSans-Bold-6" transform="translate(1388.078125 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- On me demande une relation sexuelle, de l'argent dans l'urgence, l'arrêt d'un traitement, -->
+    <g style="fill: #23303f" transform="translate(64.424875 457.744445) scale(0.088 -0.088)">
+     <defs>
+      <path id="LivreSans-Regular-10" d="M 2125 -77 
+Q 1600 -77 1193 192 
+Q 787 461 560 953 
+Q 333 1446 333 2118 
+Q 333 2790 560 3273 
+Q 787 3757 1193 4016 
+Q 1600 4275 2125 4275 
+Q 2656 4275 3059 4016 
+Q 3462 3757 3692 3273 
+Q 3923 2790 3923 2118 
+Q 3923 1446 3692 953 
+Q 3462 461 3059 192 
+Q 2656 -77 2125 -77 
+z
+M 2125 397 
+Q 2502 397 2780 608 
+Q 3059 819 3212 1206 
+Q 3366 1594 3366 2118 
+Q 3366 2637 3212 3014 
+Q 3059 3392 2780 3600 
+Q 2502 3808 2125 3808 
+Q 1754 3808 1472 3600 
+Q 1190 3392 1036 3014 
+Q 883 2637 883 2118 
+Q 883 1594 1036 1206 
+Q 1190 819 1472 608 
+Q 1754 397 2125 397 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-174" d="M 1786 -77 
+Q 1370 -77 1027 118 
+Q 685 314 486 675 
+Q 288 1037 288 1555 
+Q 288 2061 493 2425 
+Q 698 2790 1018 2988 
+Q 1338 3187 1696 3187 
+Q 2093 3187 2371 3004 
+Q 2650 2822 2790 2496 
+Q 2931 2170 2931 1728 
+Q 2931 1645 2928 1568 
+Q 2925 1491 2906 1414 
+L 666 1414 
+L 666 1830 
+L 2458 1830 
+Q 2458 2278 2262 2518 
+Q 2067 2758 1702 2758 
+Q 1491 2758 1286 2640 
+Q 1082 2522 950 2259 
+Q 819 1997 819 1562 
+Q 819 1165 956 896 
+Q 1094 627 1331 489 
+Q 1568 352 1850 352 
+Q 2074 352 2269 416 
+Q 2464 480 2624 589 
+L 2816 243 
+Q 2611 102 2358 12 
+Q 2106 -77 1786 -77 
+z
+M 589 3648 
+L 1460 4704 
+L 1920 4704 
+L 2791 3648 
+L 2362 3648 
+L 1703 4307 
+L 1677 4307 
+L 1018 3648 
+L 589 3648 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-10"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(66.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(121.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(141.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(224.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(273.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(293.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(349.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(398.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(481.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(532.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(586.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(642.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(691.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(711.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(766.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(820.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(870.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(890.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(924.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(973.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(999.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1048.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1082.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(1106.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1160.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1215.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1235.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1277.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-33" transform="translate(1326.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1371 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1425.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1475 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1500.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1526 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(1575.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1600.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(1620.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1676 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1725.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1745.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(1771.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1796 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1846.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-22" transform="translate(1880.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1929.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1978.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(2033.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2067.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(2087.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2142.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(2193.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(2247.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2289.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(2309.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(2335.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(2360.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2414.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-22" transform="translate(2448.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2497.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(2546.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(2601.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2645.03125 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(2694.625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2719.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(2739.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(2765.03125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2789.9375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2840.34375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2875.046875 0)"/>
+     <use xlink:href="#LivreSans-Regular-174" transform="translate(2908.75 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(2957.34375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2991.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(3011.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(3066.640625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(3091.546875 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(3145.953125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(3200.65625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(3220.65625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(3254.453125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(3286.75 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(3337.15625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(3361.75 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(3394.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(3443.734375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(3526.640625 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(3576.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(3630.9375 0)"/>
+     <use xlink:href="#LivreSans-Regular-56c" transform="translate(3665.4375 0)"/>
+    </g>
+    <!-- la rupture avec mes proches ou le secret. On me menace si je pars. -->
+    <g style="fill: #23303f" transform="translate(106.031687 475.218) scale(0.088 -0.088)">
+     <defs>
+      <path id="LivreSans-Regular-31" d="M 1197 0 
+L 77 3110 
+L 621 3110 
+L 1210 1344 
+Q 1280 1120 1353 886 
+Q 1427 653 1498 429 
+L 1523 429 
+Q 1587 653 1664 886 
+Q 1741 1120 1805 1344 
+L 2394 3110 
+L 2912 3110 
+L 1811 0 
+L 1197 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-56b" d="M 800 -77 
+Q 646 -77 531 35 
+Q 416 147 416 320 
+Q 416 506 531 618 
+Q 646 730 800 730 
+Q 960 730 1069 618 
+Q 1178 506 1178 320 
+Q 1178 147 1069 35 
+Q 960 -77 800 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-27"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(25.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(75.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(95.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(130.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(185.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(238.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(272.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(327.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(360.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(410.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(430.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-31" transform="translate(480.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(527.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(576.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(622.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(642.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(725.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(774.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(816.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(836.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(892.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(925.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(980.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-23" transform="translate(1025.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1080.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1129.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1171.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(1191.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1245.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1300.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1320.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1345.625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1395.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(1415.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1457.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(1506.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1552.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1586.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(1634.609375 0)"/>
+     <use xlink:href="#LivreSans-Regular-56b" transform="translate(1669.109375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1694.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-10" transform="translate(1714.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1780.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1835.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(1855.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1938.03125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1987.625 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(2007.625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2090.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(2140.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2194.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(2245.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2288.734375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2338.328125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(2358.328125 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(2400.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2424.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-25" transform="translate(2444.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2469.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2519.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(2539.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2593.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2643.625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(2677.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-56b" transform="translate(2719.828125 0)"/>
+    </g>
+    <!-- Une voix m'ordonne de me faire du mal ou d'en faire à autrui : appeler les secours. -->
+    <g style="fill: #23303f" transform="translate(77.294187 492.91568) scale(0.088 -0.088)">
+     <defs>
+      <path id="LivreSans-Regular-16" d="M 2067 -77 
+Q 1741 -77 1469 16 
+Q 1197 109 992 317 
+Q 787 525 672 870 
+Q 557 1216 557 1709 
+L 557 4198 
+L 1088 4198 
+L 1088 1696 
+Q 1088 1203 1219 918 
+Q 1350 634 1571 515 
+Q 1792 397 2067 397 
+Q 2342 397 2569 515 
+Q 2797 634 2931 918 
+Q 3066 1203 3066 1696 
+L 3066 4198 
+L 3571 4198 
+L 3571 1709 
+Q 3571 1216 3459 870 
+Q 3347 525 3142 317 
+Q 2938 109 2662 16 
+Q 2387 -77 2067 -77 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-144" d="M 1242 -77 
+Q 986 -77 778 28 
+Q 570 134 448 329 
+Q 326 525 326 806 
+Q 326 1331 787 1600 
+Q 1248 1869 2246 1978 
+Q 2240 2170 2185 2349 
+Q 2131 2528 1990 2637 
+Q 1850 2746 1600 2746 
+Q 1331 2746 1094 2646 
+Q 858 2547 672 2426 
+L 467 2784 
+Q 608 2880 800 2973 
+Q 992 3066 1216 3126 
+Q 1440 3187 1690 3187 
+Q 2067 3187 2307 3030 
+Q 2547 2874 2659 2586 
+Q 2771 2298 2771 1907 
+L 2771 0 
+L 2336 0 
+L 2291 371 
+L 2272 371 
+Q 2048 186 1792 54 
+Q 1536 -77 1242 -77 
+z
+M 1389 358 
+Q 1619 358 1820 460 
+Q 2022 563 2246 762 
+L 2246 1600 
+Q 1722 1536 1418 1437 
+Q 1114 1338 979 1190 
+Q 845 1043 845 838 
+Q 845 582 1005 470 
+Q 1165 358 1389 358 
+z
+M 1779 3648 
+L 768 4646 
+L 800 4704 
+L 1376 4704 
+L 2202 3648 
+L 1779 3648 
+z
+" transform="scale(0.015625)"/>
+      <path id="LivreSans-Regular-56d" d="M 800 2233 
+Q 646 2233 531 2345 
+Q 416 2457 416 2630 
+Q 416 2816 531 2928 
+Q 646 3040 800 3040 
+Q 960 3040 1069 2928 
+Q 1178 2816 1178 2630 
+Q 1178 2457 1069 2345 
+Q 960 2233 800 2233 
+z
+M 800 -77 
+Q 646 -77 531 35 
+Q 416 147 416 320 
+Q 416 506 531 618 
+Q 646 730 800 730 
+Q 960 730 1069 618 
+Q 1178 506 1178 320 
+Q 1178 147 1069 35 
+Q 960 -77 800 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LivreSans-Regular-16"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(64.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(119.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(168.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-31" transform="translate(188.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(235.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(289.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-33" transform="translate(313.890625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(358.484375 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(378.484375 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(461.390625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(483.390625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(537.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(571.296875 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(626.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(681 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(735.703125 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(790.40625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(840 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(860 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(915.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(965.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(985.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1068 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1117.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-21" transform="translate(1137.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1164.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(1215.203125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(1239.796875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1273.5 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1323.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(1343.09375 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1398.59375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1453 0)"/>
+     <use xlink:href="#LivreSans-Regular-28" transform="translate(1473 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(1555.90625 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(1606.3125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1631.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(1651.8125 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(1706.015625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1760.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1f" transform="translate(1780.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-574" transform="translate(1835.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(1857.921875 0)"/>
+     <use xlink:href="#LivreSans-Regular-29" transform="translate(1907.515625 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(1962.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-21" transform="translate(1982.21875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2009.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(2059.828125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2084.421875 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2118.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2167.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-144" transform="translate(2187.71875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2238.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2258.125 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(2308.53125 0)"/>
+     <use xlink:href="#LivreSans-Regular-2f" transform="translate(2362.9375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2396.734375 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(2431.4375 0)"/>
+     <use xlink:href="#LivreSans-Regular-24" transform="translate(2485.84375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2510.4375 0)"/>
+     <use xlink:href="#LivreSans-Regular-56d" transform="translate(2530.4375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2555.34375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1c" transform="translate(2575.34375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(2625.75 0)"/>
+     <use xlink:href="#LivreSans-Regular-2b" transform="translate(2681.25 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2736.75 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(2786.34375 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2811.84375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(2861.4375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(2896.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-27" transform="translate(2916.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(2941.640625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(2991.234375 0)"/>
+     <use xlink:href="#LivreSans-Regular-1" transform="translate(3033.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(3053.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-20" transform="translate(3095.046875 0)"/>
+     <use xlink:href="#LivreSans-Regular-1e" transform="translate(3144.640625 0)"/>
+     <use xlink:href="#LivreSans-Regular-2a" transform="translate(3188.140625 0)"/>
+     <use xlink:href="#LivreSans-Regular-30" transform="translate(3242.34375 0)"/>
+     <use xlink:href="#LivreSans-Regular-2d" transform="translate(3296.75 0)"/>
+     <use xlink:href="#LivreSans-Regular-2e" transform="translate(3331.046875 0)"/>
+     <use xlink:href="#LivreSans-Regular-56b" transform="translate(3372.953125 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb12ae43986">
+   <rect x="0" y="0" width="453.6" height="518.4"/>
+  </clipPath>
+ </defs>
+</svg>

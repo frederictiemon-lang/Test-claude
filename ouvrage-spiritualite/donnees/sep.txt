@@ -1,0 +1,68 @@
+mysticism|Mysticism|Jones, Richard ; Gellman, Jerome|2026|4 sept. 2026|révision
+pantheism|Pantheism|Mander, William|2023|17 août 2023|révision
+panentheism|Panentheism|Culp, John|2023|24 avril 2023|révision
+monism|Monism|Schaffer, Jonathan|2018|10 déc. 2018|révision
+dualism|Dualism|Robinson, Howard ; Weir, Ralph|2025|17 oct. 2025|révision
+evil|The Problem of Evil|Tooley, Michael|2015|3 mars 2015|révision
+ontological-arguments|Ontological Arguments|Oppy, Graham ; Rasmussen, Joshua ; Schmid, Joseph|2024|3 juin 2024|révision
+cosmological-argument|Cosmological Argument|Reichenbach, Bruce|2026|1 juill. 2026|révision
+religious-experience|Religious Experience|Webb, Mark|2022|26 août 2022|révision
+consciousness|Consciousness|Van Gulick, Robert|2014|14 janv. 2014|révision
+qualia|Qualia|Tye, Michael|2025|19 sept. 2025|révision
+freewill|Free Will|O&rsquo ; Connor, Timothy ; Franklin, Christopher|2022|3 nov. 2022|révision
+plotinus|Plotinus|Kalligas, Paul|2024|25 sept. 2024|publication
+spinoza|Baruch Spinoza|Nadler, Steven|2023|8 nov. 2023|révision
+leibniz|Gottfried Wilhelm Leibniz|Look, Brandon C.|2013|24 juill. 2013|révision
+kant|Immanuel Kant|Rohlf, Michael|2024|31 juill. 2024|révision
+descartes|René Descartes|Hatfield, Gary|2023|23 oct. 2023|révision
+aquinas|Thomas Aquinas|Pasnau, Robert|2022|7 déc. 2022|publication
+al-ghazali|al-Ghazali|Griffel, Frank|2026|15 janv. 2026|révision
+ibn-arabi|Ibn ‘Arabī|Chittick, William|2025|5 déc. 2025|révision
+shankara|Śaṅkara|Dalal, Neil|2021|4 oct. 2021|publication
+nagarjuna|Nāgārjuna|Westerhoff, Jan Christoph|2026|31 mai 2026|révision
+laozi|Laozi|Chan, Alan|2025|22 oct. 2025|révision
+james|William James|Goodman, Russell|2021|3 nov. 2021|révision
+whitehead|Alfred North Whitehead|Desmet, Ronald ; Irvine, Andrew David|2022|10 nov. 2022|révision
+bergson|Henri Bergson|Lawlor, Leonard ; Moulard-Leonard, Valentine|2025|22 oct. 2025|révision
+heidegger|Martin Heidegger|Wrathall, Mark|2025|31 janv. 2025|publication
+nietzsche|Friedrich Nietzsche|Anderson, R. Lanier|2026|25 juin 2026|révision
+akan-person|Akan Philosophy of the Person|Wingo, Ajume|2024|15 avril 2024|révision
+african-sage|African Sage Philosophy|Masolo, Dismas|2016|22 févr. 2016|révision
+god-ultimates|God and Other Ultimates|Diller, Jeanine|2021|17 déc. 2021|publication
+divine-hiddenness|Hiddenness of God|Howard-Snyder, Daniel ; Green, Adam|2022|8 juill. 2022|révision
+religious-pluralism|Religious Diversity (Pluralism)|Basinger, David|2025|21 févr. 2025|révision
+afterlife|Afterlife|Hasker, William ; Taliaferro, Charles|2023|27 févr. 2023|révision
+ancient-soul|Ancient Theories of Soul|Lorenz, Hendrik|2024|15 mai 2024|révision
+meister-eckhart|Meister Eckhart|Griffioen, Amber L.|2023|1 mai 2023|publication
+yogacara|Yogācāra|Szanyi, Szilvia|2024|7 juill. 2024|publication
+buddha|Buddha|Siderits, Mark|2023|6 mars 2023|révision
+confucius|Confucius|Csikszentmihalyi, Mark|2024|2 mai 2024|révision
+daoism|Daoism|Hansen, Chad|2025|19 avril 2025|publication
+religion-science|Religion and Science|De Cruz, Helen|2022|3 sept. 2022|révision
+faith|Faith|Bishop, John ; McKaughan, Daniel J.|2023|9 déc. 2023|révision
+divine-revelation|Divine Revelation|Wahlberg, Mats|2024|26 juin 2024|révision
+self-knowledge|Self-Knowledge|Gertler, Brie ; Duncan, Matt|2026|14 nov. 2026|révision
+forgiveness|Forgiveness|Russell, Luke ; Warmke, Brandon|2026|16 janv. 2026|révision
+panpsychism|Panpsychism|Goff, Philip ; Seager, William ; Allen-Hermanson, Sean|2022|13 mai 2022|révision
+consciousness-neuroscience|The Neuroscience of Consciousness|Wu, Wayne ; Morales, Jorge|2024|3 avril 2024|révision
+moral-arguments-god|Moral Arguments for the Existence of God|Evans, C. Stephen ; Baggett, David|2022|4 oct. 2022|révision
+fictionalism-modal|Modal Fictionalism|Nolan, Daniel|2024|23 mars 2024|révision
+pascal-wager|Pascal’s Wager|H&aacute ; jek, Alan|2022|11 sept. 2022|révision
+atheism-agnosticism|Atheism and Agnosticism|Draper, Paul|2022|22 mars 2022|révision
+concept-religion|The Concept of Religion|Schilbrack, Kevin|2022|28 mars 2022|publication
+wittgenstein|Ludwig Wittgenstein|Biletzki, Anat ; Matar, Anat|2026|17 sept. 2026|révision
+plato|Plato|Kraut, Richard|2026|24 avril 2026|révision
+aristotle|Aristotle|Shields, Christopher|2020|25 août 2020|révision
+aristotle-psychology|Aristotle’s Psychology|Shields, Christopher|2026|9 nov. 2026|révision
+african-ethics|African Ethics|Gyekye, Kwame|2010|9 sept. 2010|publication
+africana|Africana Philosophy|Outlaw Jr., Lucius T.|2026|29 avril 2026|révision
+neoplatonism|Neoplatonism|Wildberg, Christian|2016|11 janv. 2016|publication
+natural-theology|Natural Theology and Natural Religion|Chignell, Andrew ; Pereboom, Derk|2025|18 mars 2025|révision
+maimonides|Maimonides|Seeskin, Kenneth|2024|18 nov. 2024|révision
+philosophy-religion|Philosophy of Religion|Taliaferro, Charles|2023|28 mars 2023|révision
+hume-religion|Hume on Religion|Russell, Paul ; Kraal, Anders|2024|15 nov. 2024|révision
+christiantheology-philosophy|Philosophy and Christian Theology|Wood, William|2021|15 oct. 2021|publication
+infinity|Infinity|Easwaran, Kenny ; H&aacute ; jek, Alan ; Mancosu, Paolo ; Oppy, Graham|2025|2 mai 2025|révision
+eternity|Eternity in Christian Thought|Deng, Natalja|2023|24 août 2023|révision
+self-consciousness|Self-Consciousness|Smith, Joel|2024|14 juin 2024|révision
+phenomenology-religion|Phenomenology of Religion|Wynn, Mark|2022|2 nov. 2022|révision
