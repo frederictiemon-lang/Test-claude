@@ -2,6 +2,7 @@
 const { chromium } = require("playwright");
 const path = require("path");
 const JOBS = {
+  photo: ["poster_photo.html", "", 3840, 3840, "LukeHealthTech_Voeux_2027_4K_carre_photo.png"],
   da: ["poster_da.html", "", 3072, 3840, "LukeHealthTech_Voeux_2027_4K_chiffres_illustres.png"],
   carre: ["poster_carre.html", "", 3840, 3840, "LukeHealthTech_Voeux_2027_4K_carre.png"],
   paysage: ["poster.html", "?layout=landscape", 3840, 2160, "LukeHealthTech_Voeux_2027_4K_paysage.png"],

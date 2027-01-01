@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>LukeHealthTech : vœux 2027, Abidjan de nuit</title>
+<style>
+  @font-face { font-family: "Manrope"; font-weight: 800; src: url("Manrope-ExtraBold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 700; src: url("Manrope-Bold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 500; src: url("Manrope-Medium.ttf"); }
+  @font-face { font-family: "Great Vibes"; font-weight: 400; src: url("GreatVibes-Regular.ttf"); }
+  html, body { margin: 0; padding: 0; background: #041B22; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<svg id="p" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+// Affiche carrée 4K (3840 × 3840) sur une vraie photo : « Plateau Abidjan de nuit »,
+// abdallahh, CC BY 2.0, via Wikimedia Commons (photo agrandie et étalonnée).
+window.__done = false;
+const W = 3840, H = 3840;
+const P = { teal: "#30A0A8", cyan: "#22BDC6", coral: "#F07848", gold: "#FFC46B", white: "#FFFFFF" };
+const svg = document.getElementById("p");
+svg.setAttribute("width", W); svg.setAttribute("height", H); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+let seed = 20270101;
+const rnd = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
+const el = (tag, attrs, parent = svg) => {
+  const e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  parent.appendChild(e);
+  return e;
+};
+const defs = el("defs", {});
+const PHOTO_Y = 1560; // haut de la photo (3840 × 2160) ; la ligne des tours se trouve vers y 2520
+
+document.fonts.load("800 100px Manrope").then(() => document.fonts.load("400 100px 'Great Vibes'")).then(() => document.fonts.load("500 100px Manrope")).then(build);
+
+function build() {
+  defs.innerHTML = `
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#01080C"/><stop offset="0.35" stop-color="#041820"/><stop offset="0.62" stop-color="#0B2128"/><stop offset="1" stop-color="#0D1E25"/>
+    </linearGradient>
+    <linearGradient id="fadeTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.28" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="photoMask" maskUnits="userSpaceOnUse" x="0" y="${PHOTO_Y}" width="${W}" height="2160">
+      <rect x="0" y="${PHOTO_Y}" width="${W}" height="2160" fill="url(#fadeTop)"/>
+    </mask>
+    <linearGradient id="shadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020C10" stop-opacity="0"/><stop offset="1" stop-color="#020C10" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2FB7C0" stop-opacity="0.22"/><stop offset="1" stop-color="#2FB7C0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="yearFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#FFF4DE"/><stop offset="1" stop-color="#FFC46B"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="bigGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="txt" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="22" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="yearGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="40" result="b"/>
+      <feFlood flood-color="#FFC46B" flood-opacity="0.45"/><feComposite in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>`;
+
+  // Ciel, étoiles
+  el("rect", { width: W, height: H, fill: "url(#sky)" });
+  for (let i = 0; i < 260; i++) {
+    const y = rnd() * 1900;
+    el("circle", { cx: rnd() * W, cy: y, r: 1.5 + rnd() * 3.5, fill: "#DDF6F8", opacity: (0.25 + rnd() * 0.6) * (1 - y / 2300) });
+  }
+
+  // Photo d'Abidjan
+  el("image", { href: "photo_plateau_nuit.jpg", x: 0, y: PHOTO_Y, width: W, height: 2160, mask: "url(#photoMask)", preserveAspectRatio: "xMidYMid slice" });
+  el("rect", { x: 0, y: 2800, width: W, height: H - 2800, fill: "url(#shadeBottom)" });
+
+  // Feux d'artifice, derrière le texte
+  const fw = el("g", { filter: "url(#glow)" });
+  function burst(cx, cy, r, n, c1, c2) {
+    el("circle", { cx, cy, r: r * 0.9, fill: c1, opacity: 0.12, filter: "url(#bigGlow)" });
+    const g = el("g", {}, fw);
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2 + rnd() * 0.08, L = r * (0.72 + rnd() * 0.28);
+      const x0 = cx + Math.cos(a) * r * 0.12, y0 = cy + Math.sin(a) * r * 0.12;
+      const x1 = cx + Math.cos(a) * L, y1 = cy + Math.sin(a) * L + L * 0.12;
+      const mx = cx + Math.cos(a) * L * 0.6, my = cy + Math.sin(a) * L * 0.6;
+      const col = i % 3 === 0 ? c2 : c1;
+      el("path", { d: `M ${x0} ${y0} Q ${mx} ${my} ${x1} ${y1}`, fill: "none", stroke: col, "stroke-width": 5 + rnd() * 3, "stroke-linecap": "round", opacity: 0.75 }, g);
+      el("circle", { cx: x1, cy: y1, r: 8 + rnd() * 6, fill: "#FFFFFF", opacity: 0.95 }, g);
+      for (let k = 1; k <= 3; k++) {
+        const t = 1 + k * 0.07;
+        el("circle", { cx: cx + Math.cos(a) * L * t, cy: cy + Math.sin(a) * L * t + L * 0.16 * t, r: 5 - k, fill: col, opacity: 0.8 - k * 0.2 }, g);
+      }
+    }
+    el("circle", { cx, cy, r: 16, fill: "#FFFFFF" }, g);
+  }
+  burst(420, 470, 230, 30, P.coral, P.gold);
+  burst(3420, 480, 250, 32, P.cyan, P.white);
+  burst(420, 1480, 300, 36, P.cyan, P.white);
+  burst(3420, 1420, 330, 40, P.gold, P.coral);
+  burst(1000, 2170, 220, 30, P.gold, P.white);
+  burst(2880, 2160, 230, 32, P.coral, P.gold);
+  burst(1940, 2230, 140, 24, P.cyan, P.white);
+  // Fusées montantes
+  for (const [x, y0, y1] of [[990, 2480, 2290], [2870, 2470, 2290]]) {
+    el("path", { d: `M ${x} ${y0} Q ${x + 30} ${(y0 + y1) / 2} ${x + 10} ${y1}`, fill: "none", stroke: P.gold, "stroke-width": 5, opacity: 0.6, "stroke-dasharray": "2 26", "stroke-linecap": "round" }, fw);
+    el("circle", { cx: x + 10, cy: y1, r: 12, fill: "#FFF3D6" }, fw);
+  }
+
+  // Ligne cardiaque lumineuse sur la lagune
+  const ey = 2785;
+  const ecg = `M 0 ${ey} L 1500 ${ey} L 1580 ${ey - 40} L 1640 ${ey} L 1720 ${ey} L 1780 ${ey + 70} L 1880 ${ey - 250} L 1980 ${ey + 120} L 2050 ${ey} L 2160 ${ey} L 2240 ${ey - 60} L 2320 ${ey} L ${W} ${ey}`;
+  el("path", { d: ecg, fill: "none", stroke: P.cyan, "stroke-width": 22, opacity: 0.35, filter: "url(#bigGlow)" });
+  el("path", { d: ecg, fill: "none", stroke: "#9FF0F5", "stroke-width": 7, "stroke-linejoin": "round", opacity: 0.9, filter: "url(#glow)" });
+
+  // Logo
+  const lw = 1400, lh = lw * 200 / 1076;
+  el("ellipse", { cx: W / 2, cy: 230 + lh / 2, rx: 1100, ry: 340, fill: "url(#halo)" });
+  el("image", { href: "logo_lukehealthtech_fond_sombre.png", x: (W - lw) / 2, y: 200, width: lw, height: lh });
+
+  // Titre manuscrit et année
+  const t1 = el("text", { x: W / 2, y: 900, "text-anchor": "middle", "font-family": "Great Vibes", "font-size": 330, fill: "#FFFFFF", filter: "url(#txt)" });
+  t1.textContent = "Bonne et heureuse année";
+  el("ellipse", { cx: W / 2, cy: 1480, rx: 1500, ry: 430, fill: "#01080C", opacity: 0.45, filter: "url(#bigGlow)" });
+  const y = el("text", { x: W / 2, y: 1880, "text-anchor": "middle", "font-family": "Manrope", "font-weight": 800, "font-size": 980, "letter-spacing": 10, fill: "url(#yearFill)", filter: "url(#yearGlow)" });
+  y.textContent = "2027";
+
+  // Message et crédit
+  const m = el("text", { x: W / 2, y: 3470, "text-anchor": "middle", "font-family": "Manrope", "font-weight": 700, "font-size": 112, fill: "#FFFFFF", filter: "url(#txt)" });
+  m.textContent = "Que 2027 vous apporte santé, sérénité et réussite";
+  const m2 = el("text", { x: W / 2, y: 3610, "text-anchor": "middle", "font-family": "Manrope", "font-weight": 500, "font-size": 80, fill: "#FFC9AE", filter: "url(#txt)" });
+  m2.textContent = "Merci pour votre confiance.";
+  const c = el("text", { x: W - 60, y: H - 50, "text-anchor": "end", "font-family": "Manrope", "font-weight": 500, "font-size": 34, fill: "#FFFFFF", opacity: 0.55 });
+  c.textContent = "Photo : abdallahh, « Plateau Abidjan de nuit », CC BY 2.0, Wikimedia Commons (retouchée)";
+  window.__done = true;
+}
+</script>
+</body>
+</html>
