@@ -2,6 +2,7 @@
 
 | Fichier | Format |
 |---|---|
+| `LukeHealthTech_Voeux_2027_4K_carre.png` | 3840 × 3840 px, format carré épuré (source : `SOURCE/poster_carre.html`) |
 | `LukeHealthTech_Voeux_2027_4K_paysage.png` | 3840 × 2160 px (4K UHD), pour les écrans, LinkedIn et les e-mails |
 | `LukeHealthTech_Voeux_2027_4K_portrait.png` | 2160 × 3840 px, pour les statuts WhatsApp et les stories |
 
@@ -12,7 +13,7 @@
 **Regénérer** (Playwright requis) :
 
 ```bash
-node SOURCE/render.js .
+node SOURCE/render.js . carre paysage portrait
 ```
 
 Les textes et les positions se modifient dans `SOURCE/poster.html`.

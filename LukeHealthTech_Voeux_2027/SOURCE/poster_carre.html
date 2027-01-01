@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>LukeHealthTech : vœux 2027, format carré</title>
+<style>
+  @font-face { font-family: "Manrope"; font-weight: 800; src: url("Manrope-ExtraBold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 700; src: url("Manrope-Bold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 500; src: url("Manrope-Medium.ttf"); }
+  html, body { margin: 0; padding: 0; background: #041B22; }
+  svg { display: block; }
+  text { font-family: "Manrope", sans-serif; }
+</style>
+</head>
+<body>
+<svg id="p" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+// Affiche de vœux LukeHealthTech, format carré 3840 × 3840, composition centrée.
+// Un feu d'artifice en forme de réseau en haut, le message au centre, un battement de cœur en pied.
+const P = { teal: "#30A0A8", cyan: "#22BDC6", coral: "#F07848", sun: "#FFC46B", deep: "#041B22", white: "#FFFFFF" };
+const S = 3840, CX = S / 2;
+const svg = document.getElementById("p");
+svg.setAttribute("width", S); svg.setAttribute("height", S); svg.setAttribute("viewBox", `0 0 ${S} ${S}`);
+
+let seed = 20270101;
+const rnd = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
+const el = (tag, attrs, parent = svg) => {
+  const e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  parent.appendChild(e);
+  return e;
+};
+
+// Mise en page (pixels)
+const L = {
+  logo: { w: 1060, y: 190 },
+  burst: [{ x: CX, y: 1230, r: 700, n: 46, a: 1 }, { x: 640, y: 1020, r: 300, n: 26, a: 0.85 }, { x: 3220, y: 880, r: 330, n: 26, a: 0.85 }],
+  head: { y: 2330, size: 236 },
+  year: { y: 3080, size: 900 },
+  wish: { y: 3270, size: 92 },
+  thanks: { y: 3395, size: 76 },
+  ecg: { y: 3660, amp: 0.45 },
+};
+
+// ---------- Définitions ----------
+const defs = el("defs", {});
+defs.innerHTML = `
+  <radialGradient id="bg" cx="${CX}" cy="1250" r="${S * 0.9}" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#137079"/><stop offset="0.35" stop-color="#0C4A55"/><stop offset="0.75" stop-color="#072F39"/><stop offset="1" stop-color="${P.deep}"/>
+  </radialGradient>
+  <linearGradient id="year" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#8FEAF0"/><stop offset="1" stop-color="${P.cyan}"/>
+  </linearGradient>
+  <linearGradient id="ecg" x1="0" y1="0" x2="${S}" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="${P.cyan}" stop-opacity="0"/><stop offset="0.3" stop-color="${P.cyan}"/>
+    <stop offset="0.5" stop-color="${P.coral}"/><stop offset="0.7" stop-color="${P.cyan}"/><stop offset="1" stop-color="${P.cyan}" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="core"><stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="0.22" stop-color="#BFF4F7" stop-opacity="0.7"/><stop offset="1" stop-color="${P.cyan}" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="blur60"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="txt" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#021116" flood-opacity="0.55"/></filter>
+  <pattern id="grid" width="96" height="96" patternUnits="userSpaceOnUse"><circle cx="48" cy="48" r="2.4" fill="#FFFFFF" fill-opacity="0.06"/></pattern>`;
+
+// ---------- Fond ----------
+el("rect", { width: S, height: S, fill: "url(#bg)" });
+el("rect", { width: S, height: S, fill: "url(#grid)" });
+el("circle", { cx: CX, cy: 1230, r: 1000, fill: P.cyan, opacity: 0.12, filter: "url(#blur60)" });
+el("circle", { cx: 520, cy: 3500, r: 800, fill: P.coral, opacity: 0.1, filter: "url(#blur60)" });
+el("circle", { cx: 3400, cy: 3300, r: 700, fill: P.cyan, opacity: 0.08, filter: "url(#blur60)" });
+
+// ---------- Feux d'artifice en réseau ----------
+const COLS = [P.cyan, P.white, P.coral, P.cyan, P.sun, P.white, P.cyan, P.coral];
+function burst({ x, y, r, n, a }) {
+  const g = el("g", { opacity: a });
+  el("circle", { cx: x, cy: y, r: r * 0.45, fill: "url(#core)" }, g);
+  const pts = [];
+  for (let i = 0; i < n; i++) {
+    const ang = (i / n) * Math.PI * 2 + rnd() * 0.08;
+    const len = r * (0.66 + rnd() * 0.34);
+    const col = COLS[i % COLS.length];
+    const x2 = x + Math.cos(ang) * len, y2 = y + Math.sin(ang) * len;
+    el("line", { x1: x + Math.cos(ang) * r * 0.15, y1: y + Math.sin(ang) * r * 0.15, x2, y2, stroke: col, "stroke-width": Math.max(2.5, r / 110), "stroke-linecap": "round", opacity: 0.65 + rnd() * 0.3 }, g);
+    for (const k of [0.42 + rnd() * 0.1, 0.68 + rnd() * 0.1]) {
+      el("circle", { cx: x + Math.cos(ang) * len * k, cy: y + Math.sin(ang) * len * k, r: Math.max(2.5, r / 150), fill: col, opacity: 0.75 }, g);
+    }
+    pts.push({ x: x2, y: y2, col });
+  }
+  for (let i = 0; i < pts.length; i++) {
+    const p = pts[i], q = pts[(i + 1) % pts.length], s = pts[(i + 3) % pts.length];
+    el("line", { x1: p.x, y1: p.y, x2: q.x, y2: q.y, stroke: P.cyan, "stroke-width": Math.max(1.5, r / 280), opacity: 0.32 }, g);
+    if (i % 2 === 0) el("line", { x1: p.x, y1: p.y, x2: s.x, y2: s.y, stroke: P.white, "stroke-width": Math.max(1, r / 380), opacity: 0.14 }, g);
+  }
+  for (const p of pts) {
+    const rr = Math.max(5, r / 42) * (0.75 + rnd() * 0.6);
+    el("circle", { cx: p.x, cy: p.y, r: rr * 2.8, fill: p.col, opacity: 0.2 }, g);
+    el("circle", { cx: p.x, cy: p.y, r: rr, fill: p.col, filter: "url(#soft)" }, g);
+  }
+  for (let i = 0; i < 14; i++) {
+    const ang = (i / 14) * Math.PI * 2 + 0.11;
+    el("circle", { cx: x + Math.cos(ang) * r * 0.3, cy: y + Math.sin(ang) * r * 0.3, r: Math.max(3, r / 85), fill: P.white, opacity: 0.85 }, g);
+  }
+}
+L.burst.slice().reverse().forEach(burst);
+
+// Confettis lumineux autour des feux d'artifice, hors des zones de texte
+function sparkle(x, y, s, col, op) {
+  el("path", { d: `M ${x} ${y - s} Q ${x} ${y} ${x + s} ${y} Q ${x} ${y} ${x} ${y + s} Q ${x} ${y} ${x - s} ${y} Q ${x} ${y} ${x} ${y - s} Z`, fill: col, opacity: op });
+}
+const free = (x, y) => !(y < L.logo.y + 260 && Math.abs(x - CX) < L.logo.w / 2 + 120) && !(y > 2020 && y < 3800 && x > 260 && x < S - 260) && y > 80 && x > 80 && x < S - 80 && y < S - 80;
+for (let i = 0, placed = 0; placed < 90 && i < 2000; i++) {
+  const x = rnd() * S, y = rnd() * S;
+  if (!free(x, y)) continue;
+  placed++;
+  const col = [P.white, P.coral, P.cyan, P.sun][placed % 4];
+  if (placed % 3 === 0) el("circle", { cx: x, cy: y, r: 5 + rnd() * 9, fill: col, opacity: 0.35 + rnd() * 0.5 });
+  else sparkle(x, y, 10 + rnd() * 24, col, 0.35 + rnd() * 0.55);
+}
+
+// ---------- Logo (version pour fond sombre) ----------
+const lh = L.logo.w * 200 / 1076;
+el("image", { href: "logo_lukehealthtech_fond_sombre.png", x: CX - L.logo.w / 2, y: L.logo.y, width: L.logo.w, height: lh });
+
+// ---------- Textes ----------
+const txt = (s, y, o) => { const e = el("text", { x: CX, y, "text-anchor": "middle", filter: "url(#txt)", ...o }); e.textContent = s; return e; };
+txt("Bonne et heureuse année", L.head.y, { "font-size": L.head.size, "font-weight": 800, fill: P.white, "letter-spacing": -4 });
+txt("2027", L.year.y, { "font-size": L.year.size, "font-weight": 800, fill: "url(#year)", "letter-spacing": -24 });
+txt("Que cette nouvelle année vous apporte santé, sérénité et réussite.", L.wish.y, { "font-size": L.wish.size, "font-weight": 700, fill: P.white });
+txt("Merci pour votre confiance.", L.thanks.y, { "font-size": L.thanks.size, "font-weight": 500, fill: "#FFB896" });
+
+// ---------- Battement de cœur en pied ----------
+const y = L.ecg.y, A = L.ecg.amp;
+const beat = (bx) => ` L ${bx - 150} ${y} Q ${bx - 120} ${y - 50 * A} ${bx - 90} ${y} L ${bx - 40} ${y} L ${bx - 15} ${y + 50 * A} L ${bx + 25} ${y - 380 * A} L ${bx + 70} ${y + 190 * A} L ${bx + 100} ${y} L ${bx + 170} ${y} Q ${bx + 225} ${y - 90 * A} ${bx + 280} ${y}`;
+const d = `M -20 ${y}` + beat(CX - 700) + beat(CX) + beat(CX + 700) + ` L ${S + 20} ${y}`;
+el("path", { d, fill: "none", stroke: P.cyan, "stroke-width": 30, opacity: 0.18, filter: "url(#blur60)" });
+el("path", { d, fill: "none", stroke: "url(#ecg)", "stroke-width": 10, "stroke-linejoin": "round", "stroke-linecap": "round", filter: "url(#glow)" });
+</script>
+</body>
+</html>
