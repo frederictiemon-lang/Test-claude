@@ -55,14 +55,24 @@ def grade(a,c=1.05,b=.0,t=.28):
     l=L(a); return np.clip(mix((a-.5)*c+.5+b,ramp(l,[(0,NAVY),(.5,hexc('5B86E8')),(1,np.ones(3,np.float32))]),t),0,1)
 def soft(x0,y0,x1,y1,f): return st(x0,x0+f,xx)*(1-st(x1-f,x1,xx))*st(y0,y0+f,yy)*(1-st(y1-f,y1,yy))
 body=st(1830,2050,yy)*al
-srv=grade(place(Image.open('dc_4.jpg').convert('RGB'),-620,380,2300),1.25,.16,.45)
-H=1-(1-H)*(1-srv*al*.95*(1-st(300,860,xx))*(1-st(1150,1480,yy)))      # serveurs dans la chevelure, visage intact
-tr=Image.open('trad_0.jpg').convert('RGB').crop((560,640,1920,1290))
-H=mix(H,grade(place(tr,-60,3080,1750),1.1,.04,.35),.93*body*soft(-400,3060,1500,4300,260))
-ds=Image.open('woc3_33.jpg').convert('RGB').crop((380,90,1900,1130))
-H=mix(H,grade(place(ds,-40,2440,1480),1.05,-.02,.25),.96*body*soft(-400,2400,1440,3330,210))
-wb=Image.open('woc4_39.jpg').convert('RGB').crop((300,270,1190,1130))
-H=mix(H,grade(place(wb,60,1850,960),1.05,-.03,.22),.96*body*st(.3,.8,blur(red,10))*soft(-300,1850,1040,2680,190))
+def racks():   # baies de serveurs dessinees
+    im=Image.new('RGB',(N,N),(6,12,30)); d=ImageDraw.Draw(im); r=random.Random(5)
+    for b in range(5):
+        x0=230+b*235; d.rectangle([P(x0),0,P(x0+205),P(2300)],fill=(14,26,60),outline=(70,105,190),width=max(1,P(4)))
+        for k in range(44):
+            y=480+k*38; d.rectangle([P(x0+12),P(y),P(x0+193),P(y+30)],fill=(22,40,88),outline=(48,78,150))
+            for q in range(9):
+                if r.random()<.62: d.rectangle([P(x0+24+q*18),P(y+10),P(x0+34+q*18),P(y+19)],fill=r.choice(((90,160,255),(120,200,255),(255,140,70),(200,225,255))))
+    g=im.filter(ImageFilter.GaussianBlur(9*u)); return 1-(1-A(im.filter(ImageFilter.GaussianBlur(1.2*u))))*(1-.6*A(g))
+H=1-(1-H)*(1-racks()*al*.85*(1-st(300,860,xx))*(1-st(1150,1480,yy)))      # serveurs dans la chevelure, visage intact
+def photo(f,box,x,y,w,t=.3,b=.0,flip=False):
+    im=Image.open(f).convert('RGB').crop(box)
+    if 'ar_16' in f:   # logo de la banniere efface
+        z=(20,0,420,420); q=im.crop(z); hs=np.asarray(q).astype(int); m=((hs[...,2]-hs[...,0]>25)|(hs.min(-1)>150)); m[175:,140:]=False; m[310:]=False; m=Image.fromarray((m*255).astype('uint8')).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(4)); im.paste(Image.new('RGB',q.size,(38,74,150)),z[:2],m)
+    if flip: im=im.transpose(Image.FLIP_LEFT_RIGHT)
+    return grade(place(im,x,y,w),1.05,b,t)
+H=mix(H,photo('ar_16.jpg',(560,0,1920,1440),10,2430,1330,.26,.0),.97*body*soft(-400,2440,1345,4300,190))
+H=mix(H,photo('ar_13.jpg',(170,40,1560,1180),20,1880,1060,.22,.02),.97*body*st(.3,.8,blur(red,10))*soft(-300,1800,840,2690,170))
 fx=st(1450,1800,xx); C=mix(C,H,al*(1-st(3380-130*fx,3790-220*fx,yy)))
 # ---- lumieres, reseau
 im=Image.fromarray((C.clip(0,1)*255).astype('uint8')); ov=Image.new('RGB',(N,N)); d=ImageDraw.Draw(ov)
@@ -73,13 +83,17 @@ for i,p in enumerate(pts):
     for q in sorted(pts,key=lambda q:math.dist(p,q))[1:3]: d.line([P(p[0]),P(p[1]),P(q[0]),P(q[1])],fill=(74,92,130),width=max(1,P(2.4)))
     r=P(random.choice((5,7,9))); d.ellipse([P(p[0])-r,P(p[1])-r,P(p[0])+r,P(p[1])+r],fill=(190,205,255))
 glow=Image.new('RGB',(N,N)); gd=ImageDraw.Draw(glow)
+v=3640; r=random.Random(11)
+for i in range(30):   # chandeliers, marches des capitaux
+    x=330+i*36; o=v; v+=r.uniform(-40,25); up=v<o; col=(120,170,255) if up else (255,130,70)
+    d.line([P(x),P(min(o,v)-22),P(x),P(max(o,v)+22)],fill=col,width=max(1,P(4))); d.rectangle([P(x-10),P(min(o,v)),P(x+10),P(max(o,v)+3)],fill=col)
 def flare(x,y,s,col):
     for a_,ln in((0,1),(90,1),(45,.35),(135,.35)):
         dx,dy=math.cos(math.radians(a_)),math.sin(math.radians(a_)); gd.line([P(x-dx*s*ln),P(y-dy*s*ln),P(x+dx*s*ln),P(y+dy*s*ln)],fill=col,width=max(1,P(6)))
     gd.ellipse([P(x-s*.16),P(y-s*.16),P(x+s*.16),P(y+s*.16)],fill=col)
-for x,y,s in((470,1700,150),(300,2560,110),(1240,3060,190),(640,3180,120),(240,3330,110),(960,1960,90),(2960,3262,260)): flare(x,y,s,(255,140,60))
+for x,y,s in((470,1700,150),(300,2560,110),(1390,3130,190),(640,3180,120),(240,3330,110),(960,1960,90),(2960,3262,260)): flare(x,y,s,(255,140,60))
 G=A(glow.filter(ImageFilter.GaussianBlur(3*u)))+1.3*A(glow.filter(ImageFilter.GaussianBlur(16*u)))+2.2*A(glow.filter(ImageFilter.GaussianBlur(60*u)))
-C=A(im); C=1-(1-C)*(1-A(ov.filter(ImageFilter.GaussianBlur(.8*u)))*.7)*(1-G.clip(0,1)*.95)
+C=A(im); C=1-(1-C)*(1-A(ov.filter(ImageFilter.GaussianBlur(.8*u)))*.45)*(1-G.clip(0,1)*.95)
 im=Image.fromarray((C.clip(0,1)*255+rng.uniform(-.5,.5,C.shape)).clip(0,255).round().astype('uint8'))
 # ---- textes
 d=ImageDraw.Draw(im)
@@ -97,5 +111,4 @@ lg=Image.open('../source/logo.png').convert('RGB'); w=P(1060); lg=lg.resize((w,l
 box=(x,y,x+w,y+lg.height); im.paste(Image.fromarray((A(im.crop(box))*A(lg)*255).round().astype('uint8')),box)
 d.text((P(196),P(3925)),'Conseil et stratégie IT',font=F('HostGrotesk.ttf',88,600),fill=INK,anchor='ls')
 d.text((P(3900),P(3925)),'www.kyria-cs.com',font=F('HostGrotesk.ttf',72,600),fill=(34,97,254),anchor='rs')
-d.text((P(3900),P(4020)),'Photos : Eligrek243 / Pixabay, WOCinTech Chat (CC BY 2.0), The National Archives UK (CC BY 3.0), ArnoBOUJIKA. Images modifiées.',font=F('HostGrotesk.ttf',27,400),fill=(140,148,170),anchor='rs')
 im.save(OUT,quality=95,subsampling=0,dpi=(300,300)); print(im.size)
