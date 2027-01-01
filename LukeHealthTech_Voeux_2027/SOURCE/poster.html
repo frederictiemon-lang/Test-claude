@@ -37,19 +37,20 @@ const el = (tag, attrs, parent = svg) => {
 // Géométrie propre à chaque format
 const G = portrait ? {
   bg: { cx: 1500, cy: 900 },
-  burst: [{ x: 1300, y: 1000, r: 620, n: 40, a: 1 }, { x: 420, y: 560, r: 250, n: 22, a: 0.7 }, { x: 1880, y: 330, r: 190, n: 18, a: 0.55 }],
-  ecgY: 3360, ecgAmp: 0.72, ecgBeats: [1250, 1640], launch: { x0: 1820, x1: 2050, c2: [2050, 1700] },
-  text: { x: 200, kicker: 1840, l1: 2040, l2: 2230, size: 172, year: 2820, ysize: 600, wish: [2990, 3075], wsize: 66 },
-  ecgUnderText: false,
-  card: { x: 200, y: 3490, w: 1060, h: 230 },
-  thanks: { x: 204, y: 3200, anchor: "start" },
+  burst: [{ x: 1300, y: 1150, r: 620, n: 40, a: 1 }, { x: 430, y: 780, r: 250, n: 22, a: 0.7 }, { x: 1880, y: 360, r: 190, n: 18, a: 0.55 }],
+  ecgY: 3600, ecgAmp: 0.72, ecgBeats: [1250, 1640], launch: { x0: 1820, x1: 2050, c2: [2050, 1900] },
+  text: { x: 200, kicker: 2080, l1: 2280, l2: 2470, size: 172, year: 3060, ysize: 600, wish: [3230, 3315], wsize: 66 },
+  logo: { x: 200, y: 170, w: 880 },
+  bottom: 3720,
+  thanks: { x: 204, y: 3440, anchor: "start" },
 } : {
   bg: { cx: 2900, cy: 800 },
   burst: [{ x: 3000, y: 800, r: 560, n: 40, a: 1 }, { x: 3580, y: 330, r: 220, n: 22, a: 0.7 }, { x: 2330, y: 360, r: 170, n: 18, a: 0.55 }],
-  ecgY: 1640, ecgAmp: 1, ecgBeats: [1880, 2360], launch: { x0: 2620, x1: 2860 },
-  text: { x: 260, kicker: 330, l1: 540, l2: 750, size: 180, year: 1280, ysize: 560, wish: [1420, 1500], wsize: 62 },
-  card: { x: 260, y: 1790, w: 1060, h: 240 },
-  thanks: { x: 3580, y: 1935, anchor: "end" },
+  ecgY: 1760, ecgAmp: 1, ecgBeats: [1980, 2420], launch: { x0: 2680, x1: 2900 },
+  text: { x: 260, kicker: 450, l1: 660, l2: 870, size: 180, year: 1390, ysize: 560, wish: [1530, 1610], wsize: 62 },
+  logo: { x: 260, y: 150, w: 880 },
+  bottom: 2060,
+  thanks: { x: 264, y: 1990, anchor: "start" },
 };
 
 // ---------- Définitions : dégradés, halos ----------
@@ -126,7 +127,8 @@ for (let i = 0; i < (portrait ? 46 : 60); i++) {
     x = rnd() * W; y = rnd() * H;
     // Pas d'étincelles sur les zones de texte ni sur le logo
     const t = G.text;
-    const inText = portrait ? (y > t.kicker - 140 && y < G.card.y + G.card.h + 60 && x < 1900) : (x < 2250 && y > 220 && y < G.card.y + G.card.h + 60);
+    const inLogo = x < G.logo.x + G.logo.w + 80 && y < G.logo.y + 240;
+    const inText = inLogo || (portrait ? (y > t.kicker - 140 && y < G.bottom && x < 1900) : (x < 2250 && y > 80 && y < G.bottom));
     const th = G.thanks, inThanks = Math.abs(y - th.y) < 110 && (th.anchor === "end" ? x > th.x - 900 && x < th.x + 60 : x < th.x + 900);
     ok = !inText && !inThanks;
   }
@@ -163,10 +165,9 @@ txt("Que cette nouvelle année vous apporte santé,", T.x + 4, T.wish[0], { "fon
 txt("sérénité et réussite.", T.x + 4, T.wish[1], { "font-size": T.wsize, "font-weight": 500, fill: "#D4ECEF" });
 
 // ---------- Signature ----------
-const c = G.card;
-el("rect", { x: c.x, y: c.y, width: c.w, height: c.h, rx: 44, fill: P.white, filter: "url(#shadow)" });
-const lw = c.w - 160, lh = lw * 100 / 538;
-el("image", { href: "logo_lukehealthtech_x2.png", x: c.x + 80, y: c.y + (c.h - lh) / 2, width: lw, height: lh, preserveAspectRatio: "xMidYMid meet" });
+// Logo en tête, directement sur le fond : version pour fond sombre (symbole d'origine, nom en blanc), sans cartouche
+const lg = G.logo, lh = lg.w * 200 / 1076;
+el("image", { href: "logo_lukehealthtech_fond_sombre.png", x: lg.x, y: lg.y, width: lg.w, height: lh, preserveAspectRatio: "xMidYMid meet" });
 txt("Merci pour votre confiance.", G.thanks.x, G.thanks.y, { "font-size": 58, "font-weight": 500, fill: "#A9D6DB", "text-anchor": G.thanks.anchor, "font-style": "normal" });
 </script>
 </body>
