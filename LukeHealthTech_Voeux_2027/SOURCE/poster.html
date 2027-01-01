@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>LukeHealthTech : meilleurs vœux 2027</title>
+<style>
+  @font-face { font-family: "Manrope"; font-weight: 800; src: url("Manrope-ExtraBold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 700; src: url("Manrope-Bold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 500; src: url("Manrope-Medium.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 400; src: url("Manrope-Regular.ttf"); }
+  html, body { margin: 0; padding: 0; background: #041B22; }
+  svg { display: block; }
+  text { font-family: "Manrope", sans-serif; }
+</style>
+</head>
+<body>
+<svg id="p" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+// Affiche de vœux LukeHealthTech. Deux formats : ?layout=landscape (3840 × 2160) ou ?layout=portrait (2160 × 3840).
+// Concept : le tracé d'un battement de cœur devient la traînée d'un feu d'artifice en forme de réseau (santé et numérique).
+const P = { teal: "#30A0A8", cyan: "#22BDC6", coral: "#F07848", deep: "#041B22", white: "#FFFFFF" };
+const portrait = new URLSearchParams(location.search).get("layout") === "portrait";
+const W = portrait ? 2160 : 3840, H = portrait ? 3840 : 2160;
+const svg = document.getElementById("p");
+svg.setAttribute("width", W); svg.setAttribute("height", H); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
+// Générateur pseudo-aléatoire déterministe : le rendu est identique à chaque export
+let seed = 20270101;
+const rnd = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
+const el = (tag, attrs, parent = svg) => {
+  const e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  parent.appendChild(e);
+  return e;
+};
+
+// Géométrie propre à chaque format
+const G = portrait ? {
+  bg: { cx: 1500, cy: 900 },
+  burst: [{ x: 1300, y: 1000, r: 620, n: 40, a: 1 }, { x: 420, y: 560, r: 250, n: 22, a: 0.7 }, { x: 1880, y: 330, r: 190, n: 18, a: 0.55 }],
+  ecgY: 3360, ecgAmp: 0.72, ecgBeats: [1250, 1640], launch: { x0: 1820, x1: 2050, c2: [2050, 1700] },
+  text: { x: 200, kicker: 1840, l1: 2040, l2: 2230, size: 172, year: 2820, ysize: 600, wish: [2990, 3075], wsize: 66 },
+  ecgUnderText: false,
+  card: { x: 200, y: 3490, w: 1060, h: 230 },
+  thanks: { x: 204, y: 3200, anchor: "start" },
+} : {
+  bg: { cx: 2900, cy: 800 },
+  burst: [{ x: 3000, y: 800, r: 560, n: 40, a: 1 }, { x: 3580, y: 330, r: 220, n: 22, a: 0.7 }, { x: 2330, y: 360, r: 170, n: 18, a: 0.55 }],
+  ecgY: 1640, ecgAmp: 1, ecgBeats: [1880, 2360], launch: { x0: 2620, x1: 2860 },
+  text: { x: 260, kicker: 330, l1: 540, l2: 750, size: 180, year: 1280, ysize: 560, wish: [1420, 1500], wsize: 62 },
+  card: { x: 260, y: 1790, w: 1060, h: 240 },
+  thanks: { x: 3580, y: 1935, anchor: "end" },
+};
+
+// ---------- Définitions : dégradés, halos ----------
+const defs = el("defs", {});
+defs.innerHTML = `
+  <radialGradient id="bg" cx="${G.bg.cx}" cy="${G.bg.cy}" r="${Math.max(W, H) * 0.95}" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#0F5A63"/><stop offset="0.38" stop-color="#0A3C46"/><stop offset="1" stop-color="${P.deep}"/>
+  </radialGradient>
+  <linearGradient id="year" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7FE3EA"/><stop offset="0.45" stop-color="${P.cyan}"/><stop offset="1" stop-color="${P.teal}"/>
+  </linearGradient>
+  <linearGradient id="ecg" x1="0" y1="0" x2="${W}" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="${P.cyan}" stop-opacity="0"/><stop offset="0.25" stop-color="${P.cyan}"/>
+    <stop offset="0.7" stop-color="${P.cyan}"/><stop offset="1" stop-color="${P.coral}"/>
+  </linearGradient>
+  <radialGradient id="core"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="0.25" stop-color="${P.cyan}" stop-opacity="0.55"/><stop offset="1" stop-color="${P.cyan}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="coreC"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="0.3" stop-color="${P.coral}" stop-opacity="0.5"/><stop offset="1" stop-color="${P.coral}" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="blur40"><feGaussianBlur stdDeviation="40"/></filter>
+  <filter id="shadow" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="28" flood-color="#000" flood-opacity="0.35"/></filter>
+  <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><circle cx="40" cy="40" r="2.2" fill="#FFFFFF" fill-opacity="0.07"/></pattern>`;
+
+// ---------- Fond ----------
+el("rect", { width: W, height: H, fill: "url(#bg)" });
+el("rect", { width: W, height: H, fill: "url(#grid)" });
+// Lueurs diffuses aux couleurs de la marque
+el("circle", { cx: G.burst[0].x, cy: G.burst[0].y, r: G.burst[0].r * 1.25, fill: P.cyan, opacity: 0.1, filter: "url(#blur40)" });
+el("circle", { cx: portrait ? 300 : 420, cy: portrait ? 3500 : 1950, r: 700, fill: P.coral, opacity: 0.08, filter: "url(#blur40)" });
+
+// ---------- Feux d'artifice en réseau ----------
+function burst({ x, y, r, n, a }) {
+  const g = el("g", { opacity: a });
+  el("circle", { cx: x, cy: y, r: r * 0.42, fill: "url(#core)" }, g);
+  const pts = [];
+  for (let i = 0; i < n; i++) {
+    const ang = (i / n) * Math.PI * 2 + rnd() * 0.08;
+    const len = r * (0.62 + rnd() * 0.38);
+    const x1 = x + Math.cos(ang) * r * 0.16, y1 = y + Math.sin(ang) * r * 0.16;
+    const x2 = x + Math.cos(ang) * len, y2 = y + Math.sin(ang) * len;
+    const col = i % 5 === 0 ? P.coral : i % 3 === 0 ? P.white : P.cyan;
+    el("line", { x1, y1, x2, y2, stroke: col, "stroke-width": Math.max(2, r / 120), "stroke-linecap": "round", opacity: 0.5 + rnd() * 0.35 }, g);
+    pts.push({ x: x2, y: y2, col });
+    // Éclats secondaires le long du rayon
+    const k = 0.45 + rnd() * 0.3;
+    el("circle", { cx: x + Math.cos(ang) * len * k, cy: y + Math.sin(ang) * len * k, r: Math.max(2, r / 160), fill: col, opacity: 0.6 }, g);
+  }
+  // Maillage : chaque extrémité est reliée à ses voisines, comme les nœuds d'un réseau
+  for (let i = 0; i < pts.length; i++) {
+    const p = pts[i], q = pts[(i + 1) % pts.length], s = pts[(i + 3) % pts.length];
+    el("line", { x1: p.x, y1: p.y, x2: q.x, y2: q.y, stroke: P.cyan, "stroke-width": Math.max(1.2, r / 300), opacity: 0.28 }, g);
+    if (i % 2 === 0) el("line", { x1: p.x, y1: p.y, x2: s.x, y2: s.y, stroke: P.white, "stroke-width": Math.max(1, r / 400), opacity: 0.12 }, g);
+  }
+  for (const p of pts) {
+    const rr = Math.max(4, r / 48) * (0.7 + rnd() * 0.6);
+    el("circle", { cx: p.x, cy: p.y, r: rr * 2.6, fill: p.col, opacity: 0.18 }, g);
+    el("circle", { cx: p.x, cy: p.y, r: rr, fill: p.col, filter: "url(#soft)" }, g);
+  }
+  // Anneau de nœuds intérieur
+  for (let i = 0; i < 12; i++) {
+    const ang = (i / 12) * Math.PI * 2 + 0.13;
+    el("circle", { cx: x + Math.cos(ang) * r * 0.3, cy: y + Math.sin(ang) * r * 0.3, r: Math.max(3, r / 90), fill: P.white, opacity: 0.75 }, g);
+  }
+}
+G.burst.slice().reverse().forEach(burst);
+
+// Étincelles : petites étoiles à quatre branches
+function sparkle(x, y, s, col, op) {
+  el("path", { d: `M ${x} ${y - s} Q ${x} ${y} ${x + s} ${y} Q ${x} ${y} ${x} ${y + s} Q ${x} ${y} ${x - s} ${y} Q ${x} ${y} ${x} ${y - s} Z`, fill: col, opacity: op });
+}
+for (let i = 0; i < (portrait ? 46 : 60); i++) {
+  let x, y, ok = false, tries = 0;
+  while (!ok && tries++ < 40) {
+    x = rnd() * W; y = rnd() * H;
+    // Pas d'étincelles sur les zones de texte ni sur le logo
+    const t = G.text;
+    const inText = portrait ? (y > t.kicker - 140 && y < G.card.y + G.card.h + 60 && x < 1900) : (x < 2250 && y > 220 && y < G.card.y + G.card.h + 60);
+    const th = G.thanks, inThanks = Math.abs(y - th.y) < 110 && (th.anchor === "end" ? x > th.x - 900 && x < th.x + 60 : x < th.x + 900);
+    ok = !inText && !inThanks;
+  }
+  sparkle(x, y, 8 + rnd() * 20, i % 4 === 0 ? P.coral : P.white, 0.25 + rnd() * 0.55);
+}
+
+// ---------- Battement de cœur devenu traînée de fusée ----------
+function ecgPath() {
+  const y = G.ecgY, b = G.ecgBeats, l = G.launch, top = G.burst[0], A = G.ecgAmp;
+  let d = `M -20 ${y}`;
+  for (const bx of b) {
+    d += ` L ${bx - 120} ${y} Q ${bx - 95} ${y - 40} ${bx - 70} ${y} L ${bx - 30} ${y} L ${bx - 10} ${y + 40 * A} L ${bx + 20} ${y - 300 * A} L ${bx + 55} ${y + 150 * A} L ${bx + 80} ${y} L ${bx + 140} ${y} Q ${bx + 185} ${y - 70} ${bx + 230} ${y}`;
+  }
+  const c2 = l.c2 || [top.x, y - 200];
+  d += ` L ${l.x0} ${y} C ${l.x1} ${y}, ${c2[0]} ${c2[1]}, ${top.x + (l.c2 ? top.r * 0.15 : 0)} ${top.y + top.r * 0.2}`;
+  return d;
+}
+const ecgD = ecgPath();
+el("path", { d: ecgD, fill: "none", stroke: P.cyan, "stroke-width": 26, opacity: 0.18, filter: "url(#blur40)" });
+el("path", { d: ecgD, fill: "none", stroke: "url(#ecg)", "stroke-width": 9, "stroke-linejoin": "round", "stroke-linecap": "round", filter: "url(#glow)" });
+// Point lumineux au départ de la traînée
+el("circle", { cx: G.launch.x0, cy: G.ecgY, r: 60, fill: "url(#coreC)" });
+el("circle", { cx: G.launch.x0, cy: G.ecgY, r: 12, fill: P.white });
+
+// ---------- Textes ----------
+const T = G.text;
+const txt = (s, x, y, o) => { const e = el("text", { x, y, ...o }); e.textContent = s; return e; };
+txt("MEILLEURS VŒUX", T.x + 6, T.kicker, { "font-size": 56, "font-weight": 700, fill: P.coral, "letter-spacing": 18 });
+txt("Bonne et heureuse", T.x, T.l1, { "font-size": T.size, "font-weight": 800, fill: P.white, "letter-spacing": -3 });
+txt("année", T.x, T.l2, { "font-size": T.size, "font-weight": 800, fill: P.white, "letter-spacing": -3 });
+// Millésime
+txt("2027", T.x - 18, T.year, { "font-size": T.ysize, "font-weight": 800, fill: "url(#year)", "letter-spacing": -18, filter: "url(#soft)" });
+txt("Que cette nouvelle année vous apporte santé,", T.x + 4, T.wish[0], { "font-size": T.wsize, "font-weight": 500, fill: "#D4ECEF" });
+txt("sérénité et réussite.", T.x + 4, T.wish[1], { "font-size": T.wsize, "font-weight": 500, fill: "#D4ECEF" });
+
+// ---------- Signature ----------
+const c = G.card;
+el("rect", { x: c.x, y: c.y, width: c.w, height: c.h, rx: 44, fill: P.white, filter: "url(#shadow)" });
+const lw = c.w - 160, lh = lw * 100 / 538;
+el("image", { href: "logo_lukehealthtech_x2.png", x: c.x + 80, y: c.y + (c.h - lh) / 2, width: lw, height: lh, preserveAspectRatio: "xMidYMid meet" });
+txt("Merci pour votre confiance.", G.thanks.x, G.thanks.y, { "font-size": 58, "font-weight": 500, fill: "#A9D6DB", "text-anchor": G.thanks.anchor, "font-style": "normal" });
+</script>
+</body>
+</html>
