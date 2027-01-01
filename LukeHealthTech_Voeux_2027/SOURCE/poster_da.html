@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>LukeHealthTech : vœux 2027, chiffres illustrés</title>
+<style>
+  @font-face { font-family: "Manrope"; font-weight: 800; src: url("Manrope-ExtraBold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 700; src: url("Manrope-Bold.ttf"); }
+  @font-face { font-family: "Manrope"; font-weight: 500; src: url("Manrope-Medium.ttf"); }
+  @font-face { font-family: "Poppins"; font-weight: 900; src: url("Poppins-Black.ttf"); }
+  @font-face { font-family: "Great Vibes"; font-weight: 400; src: url("GreatVibes-Regular.ttf"); }
+  html, body { margin: 0; padding: 0; background: #E9ECEE; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<svg id="p" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+// Affiche de vœux LukeHealthTech 2027, format 4:5 (3072 × 3840).
+// Direction artistique : fond gris clair, logo en haut à gauche, titre manuscrit en haut à droite,
+// chiffres géants découpés et remplis de scènes, rubans fluides, message en pied.
+// Chaque chiffre reçoit une scène dessinée ; une photo peut la remplacer (voir PHOTOS plus bas).
+window.__done = false;
+const P = { teal: "#30A0A8", tealD: "#1B6F78", tealDD: "#124B54", cyan: "#22BDC6", coral: "#F07848", ink: "#17313A", white: "#FFFFFF" };
+const W = 3072, H = 3840;
+// Pour utiliser des photos : indiquer ici un fichier par chiffre, dans l'ordre 2, 0, 2, 7 (null = scène dessinée)
+const PHOTOS = [null, null, null, null];
+const svg = document.getElementById("p");
+svg.setAttribute("width", W); svg.setAttribute("height", H); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+let seed = 7;
+const rnd = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
+const el = (tag, attrs, parent = svg) => {
+  const e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  parent.appendChild(e);
+  return e;
+};
+const defs = el("defs", {});
+let uid = 0;
+const grad = (stops, v = true) => {
+  const id = "g" + uid++;
+  const g = el("linearGradient", { id, x1: 0, y1: 0, x2: v ? 0 : 1, y2: v ? 1 : 0 }, defs);
+  stops.forEach(([o, c, a]) => el("stop", { offset: o, "stop-color": c, "stop-opacity": a ?? 1 }, g));
+  return `url(#${id})`;
+};
+
+// ================= Scènes =================
+// Chaque scène dessine dans le rectangle (x, y, w, h) qui couvre le chiffre.
+
+// 1. Ville au bord de la lagune, au coucher du soleil
+function sceneLagune(g, x, y, w, h) {
+  el("rect", { x, y, width: w, height: h, fill: grad([[0, "#4FA9BD"], [0.45, "#F4C38F"], [0.68, "#F39A6A"]]) }, g);
+  const hz = y + h * 0.66;
+  el("circle", { cx: x + w * 0.66, cy: hz - 40, r: 150, fill: "#FFE2B0", opacity: 0.9 }, g);
+  el("circle", { cx: x + w * 0.66, cy: hz - 40, r: 260, fill: "#FFE2B0", opacity: 0.25 }, g);
+  // Tours
+  let tx = x - 20;
+  while (tx < x + w) {
+    const tw = 70 + rnd() * 120, th = h * (0.12 + rnd() * 0.32);
+    const col = rnd() > 0.5 ? "#1F5763" : "#27697A";
+    el("rect", { x: tx, y: hz - th, width: tw, height: th, fill: col }, g);
+    if (rnd() > 0.7) el("polygon", { points: `${tx},${hz - th} ${tx + tw / 2},${hz - th - 90} ${tx + tw},${hz - th}`, fill: col }, g);
+    for (let wy = hz - th + 30; wy < hz - 20; wy += 38) for (let wx = tx + 14; wx < tx + tw - 14; wx += 30)
+      if (rnd() > 0.45) el("rect", { x: wx, y: wy, width: 12, height: 18, fill: "#FFD49A", opacity: 0.85 }, g);
+    tx += tw + 8 + rnd() * 30;
+  }
+  // Lagune et reflets
+  el("rect", { x, y: hz, width: w, height: h - (hz - y), fill: grad([[0, "#2F8C97"], [1, "#134A55"]]) }, g);
+  for (let i = 0; i < 26; i++) {
+    const ry = hz + 20 + rnd() * (y + h - hz - 30), rw = 60 + rnd() * 240;
+    el("rect", { x: x + rnd() * w, y: ry, width: rw, height: 6, rx: 3, fill: "#FFD9A6", opacity: 0.25 + rnd() * 0.4 }, g);
+  }
+  // Pont
+  el("path", { d: `M ${x - 20} ${hz + 60} Q ${x + w * 0.5} ${hz - 40} ${x + w + 20} ${hz + 60}`, fill: "none", stroke: "#0F3C45", "stroke-width": 22 }, g);
+  for (let i = 1; i < 8; i++) { const px = x + (w * i) / 8; el("rect", { x: px - 8, y: hz + 20, width: 16, height: 80, fill: "#0F3C45" }, g); }
+}
+
+// Palmier en silhouette ou en couleur
+function palm(g, bx, by, s, col, leaf) {
+  const top = [bx + 40 * s, by - 520 * s];
+  el("path", { d: `M ${bx} ${by} Q ${bx + 60 * s} ${by - 260 * s} ${top[0]} ${top[1]}`, fill: "none", stroke: col, "stroke-width": 26 * s, "stroke-linecap": "round" }, g);
+  for (let i = 0; i < 7; i++) {
+    const a = -Math.PI + (i / 6) * Math.PI + (rnd() - 0.5) * 0.2, L = (200 + rnd() * 60) * s;
+    const ex = top[0] + Math.cos(a) * L, ey = top[1] + Math.sin(a) * L * 0.6 + 60 * s;
+    el("path", { d: `M ${top[0]} ${top[1]} Q ${(top[0] + ex) / 2} ${top[1] - 90 * s} ${ex} ${ey} Q ${(top[0] + ex) / 2} ${top[1] - 20 * s} ${top[0]} ${top[1]}`, fill: leaf || col }, g);
+  }
+}
+
+// 2. Établissement de santé
+function sceneHopital(g, x, y, w, h) {
+  el("rect", { x, y, width: w, height: h, fill: grad([[0, "#BFE9EE"], [1, "#EFFAFB"]]) }, g);
+  for (const [cx, cy, s] of [[0.25, 0.14, 1], [0.78, 0.22, 0.8]]) {
+    const X = x + w * cx, Y = y + h * cy;
+    el("ellipse", { cx: X, cy: Y, rx: 160 * s, ry: 60 * s, fill: "#FFFFFF", opacity: 0.9 }, g);
+    el("ellipse", { cx: X + 90 * s, cy: Y - 40 * s, rx: 110 * s, ry: 70 * s, fill: "#FFFFFF", opacity: 0.9 }, g);
+  }
+  const gy = y + h * 0.8;
+  el("rect", { x, y: gy, width: w, height: h, fill: grad([[0, "#9FD3B0"], [1, "#6FB58A"]]) }, g);
+  // Bâtiment
+  const bx = x + w * 0.16, bw = w * 0.68, by = y + h * 0.36;
+  el("rect", { x: bx, y: by, width: bw, height: gy - by, fill: "#FFFFFF" }, g);
+  el("rect", { x: bx + bw * 0.3, y: by - 170, width: bw * 0.4, height: 190, fill: "#F3FAFB" }, g);
+  el("rect", { x: bx - 20, y: by - 20, width: bw + 40, height: 36, fill: P.tealD }, g);
+  // Croix
+  const cx = bx + bw / 2, cy = by - 85;
+  el("rect", { x: cx - 26, y: cy - 70, width: 52, height: 140, rx: 8, fill: P.coral }, g);
+  el("rect", { x: cx - 70, y: cy - 26, width: 140, height: 52, rx: 8, fill: P.coral }, g);
+  for (let r = 0; r < 5; r++) for (let c = 0; c < 6; c++)
+    el("rect", { x: bx + 40 + c * ((bw - 80) / 6), y: by + 60 + r * 90, width: (bw - 80) / 6 - 24, height: 56, rx: 6, fill: r % 2 ? "#7CCDD4" : "#A9E0E5" }, g);
+  el("rect", { x: cx - 90, y: gy - 170, width: 180, height: 170, fill: P.teal }, g);
+  el("rect", { x: cx - 4, y: gy - 170, width: 8, height: 170, fill: "#FFFFFF", opacity: 0.6 }, g);
+  // Ambulance
+  const ax = x + w * 0.56, ay = gy + 40;
+  el("rect", { x: ax, y: ay, width: 300, height: 150, rx: 22, fill: "#FFFFFF", stroke: "#D7E3E6", "stroke-width": 4 }, g);
+  el("rect", { x: ax + 220, y: ay + 20, width: 60, height: 60, rx: 10, fill: "#9ED9DF" }, g);
+  el("rect", { x: ax, y: ay + 90, width: 300, height: 20, fill: P.coral }, g);
+  el("rect", { x: ax + 52, y: ay + 40, width: 56, height: 20, fill: P.coral }, g);
+  el("rect", { x: ax + 70, y: ay + 22, width: 20, height: 56, fill: P.coral }, g);
+  for (const wx of [ax + 60, ax + 240]) { el("circle", { cx: wx, cy: ay + 152, r: 32, fill: "#1E3A40" }, g); el("circle", { cx: wx, cy: ay + 152, r: 12, fill: "#CFD8DB" }, g); }
+  palm(g, x + w * 0.1, gy + 30, 1.05, "#7A5A3A", "#3E9B4F");
+  palm(g, x + w * 0.9, gy + 30, 0.9, "#7A5A3A", "#4FAE5E");
+}
+
+// 3. Application mobile de santé
+function sceneMobile(g, x, y, w, h) {
+  el("rect", { x, y, width: w, height: h, fill: grad([[0, "#3DB3BB"], [1, "#166570"]]) }, g);
+  for (let i = 0; i < 6; i++) el("circle", { cx: x + rnd() * w, cy: y + rnd() * h, r: 120 + rnd() * 220, fill: "#FFFFFF", opacity: 0.06 }, g);
+  const pw = w * 0.42, ph = pw * 2.0, px = x + w * 0.5 - pw / 2, py = y + h * 0.5 - ph / 2 + 40;
+  el("rect", { x: px + 20, y: py + 30, width: pw, height: ph, rx: 70, fill: "#0A2E35", opacity: 0.35 }, g);
+  el("rect", { x: px, y: py, width: pw, height: ph, rx: 70, fill: "#14242B" }, g);
+  const sx = px + 22, sy = py + 22, sw = pw - 44, sh = ph - 44;
+  el("rect", { x: sx, y: sy, width: sw, height: sh, rx: 54, fill: "#F3F9FA" }, g);
+  el("rect", { x: px + pw / 2 - 80, y: py + 22, width: 160, height: 34, rx: 17, fill: "#14242B" }, g);
+  el("rect", { x: sx, y: sy + 80, width: sw, height: sh * 0.38, fill: "#DDF3F5" }, g);
+  // Médecin en téléconsultation
+  const mx = sx + sw / 2, my = sy + 80 + sh * 0.2;
+  el("circle", { cx: mx, cy: my - 40, r: 70, fill: "#8B5A3C" }, g);
+  el("path", { d: `M ${mx - 140} ${my + 160} Q ${mx - 130} ${my + 40} ${mx} ${my + 40} Q ${mx + 130} ${my + 40} ${mx + 140} ${my + 160} Z`, fill: "#FFFFFF" }, g);
+  el("path", { d: `M ${mx - 30} ${my + 45} L ${mx} ${my + 110} L ${mx + 30} ${my + 45}`, fill: P.teal }, g);
+  el("path", { d: `M ${mx - 60} ${my + 60} Q ${mx - 70} ${my + 130} ${mx - 20} ${my + 140}`, fill: "none", stroke: "#2B3B40", "stroke-width": 8 }, g);
+  el("circle", { cx: mx - 18, cy: my + 140, r: 12, fill: "#2B3B40" }, g);
+  // Tracé cardiaque et boutons
+  const ey = sy + sh * 0.62;
+  el("path", { d: `M ${sx + 30} ${ey} L ${sx + sw * 0.35} ${ey} L ${sx + sw * 0.42} ${ey - 70} L ${sx + sw * 0.5} ${ey + 50} L ${sx + sw * 0.56} ${ey} L ${sx + sw - 30} ${ey}`, fill: "none", stroke: P.coral, "stroke-width": 10, "stroke-linejoin": "round" }, g);
+  for (let i = 0; i < 3; i++) el("circle", { cx: sx + sw * (0.25 + i * 0.25), cy: sy + sh * 0.78, r: 38, fill: i === 1 ? "#E5484D" : "#CBEAEE" }, g);
+  el("rect", { x: sx + sw * 0.3, y: sy + sh * 0.9, width: sw * 0.4, height: 14, rx: 7, fill: "#9FB5BA" }, g);
+  // Bulles de services autour du téléphone
+  const bub = (bx, by, draw) => { el("circle", { cx: bx, cy: by, r: 92, fill: "#FFFFFF", opacity: 0.95 }, g); draw(bx, by); };
+  bub(px - 90, py + ph * 0.22, (a, b) => el("path", { d: `M ${a} ${b + 38} C ${a - 70} ${b - 10} ${a - 40} ${b - 60} ${a} ${b - 20} C ${a + 40} ${b - 60} ${a + 70} ${b - 10} ${a} ${b + 38} Z`, fill: P.coral }, g));
+  bub(px + pw + 90, py + ph * 0.36, (a, b) => { el("rect", { x: a - 45, y: b - 40, width: 90, height: 80, rx: 12, fill: "none", stroke: P.tealD, "stroke-width": 10 }, g); el("rect", { x: a - 45, y: b - 40, width: 90, height: 24, fill: P.tealD }, g); });
+  bub(px - 70, py + ph * 0.7, (a, b) => { el("rect", { x: a - 55, y: b - 22, width: 110, height: 44, rx: 22, fill: P.cyan, transform: `rotate(-35 ${a} ${b})` }, g); el("rect", { x: a - 55, y: b - 22, width: 55, height: 44, rx: 22, fill: P.coral, transform: `rotate(-35 ${a} ${b})` }, g); });
+  bub(px + pw + 80, py + ph * 0.78, (a, b) => { el("path", { d: `M ${a} ${b + 50} C ${a - 60} ${b - 10} ${a - 50} ${b - 60} ${a} ${b - 60} C ${a + 50} ${b - 60} ${a + 60} ${b - 10} ${a} ${b + 50} Z`, fill: P.teal }, g); el("circle", { cx: a, cy: b - 18, r: 18, fill: "#FFFFFF" }, g); });
+}
+
+// 4. Pilotage et données : tableau de bord
+function sceneDonnees(g, x, y, w, h) {
+  el("rect", { x, y, width: w, height: h, fill: grad([[0, "#1D7C86"], [1, "#0E4952"]]) }, g);
+  for (let i = 0; i < 5; i++) el("circle", { cx: x + rnd() * w, cy: y + rnd() * h, r: 150 + rnd() * 200, fill: "#FFFFFF", opacity: 0.05 }, g);
+  el("rect", { x, y, width: w * 0.2, height: h, fill: "#0A343B" }, g);
+  for (let i = 0; i < 8; i++) el("rect", { x: x + w * 0.05, y: y + 180 + i * 110, width: w * 0.1, height: 26, rx: 13, fill: i === 1 ? P.coral : "#4C8891" }, g);
+  const cx0 = x + w * 0.25, cw = w * 0.7;
+  // Cartes de chiffres
+  for (let i = 0; i < 3; i++) {
+    const kx = cx0 + i * (cw / 3), kw = cw / 3 - 30;
+    el("rect", { x: kx, y: y + 150, width: kw, height: 200, rx: 24, fill: "#FFFFFF" }, g);
+    el("circle", { cx: kx + 70, cy: y + 250, r: 38, fill: [P.coral, P.cyan, "#3E9B4F"][i], opacity: 0.85 }, g);
+    el("rect", { x: kx + 130, y: y + 215, width: kw - 170, height: 30, rx: 15, fill: "#1D3B44" }, g);
+    el("rect", { x: kx + 130, y: y + 265, width: (kw - 170) * 0.7, height: 18, rx: 9, fill: "#A7BCC2" }, g);
+  }
+  // Courbe d'activité
+  const gx = cx0, gyy = y + 420, gw = cw - 30, gh = 560;
+  el("rect", { x: gx, y: gyy, width: gw, height: gh, rx: 28, fill: "#FFFFFF" }, g);
+  for (let i = 1; i < 5; i++) el("line", { x1: gx + 40, y1: gyy + i * gh / 5, x2: gx + gw - 40, y2: gyy + i * gh / 5, stroke: "#E3ECEF", "stroke-width": 4 }, g);
+  const pts = [0.75, 0.6, 0.66, 0.42, 0.5, 0.3, 0.36, 0.18].map((v, i) => [gx + 60 + i * (gw - 120) / 7, gyy + gh * v]);
+  el("path", { d: "M " + pts.map((p) => p.join(" ")).join(" L ") + ` L ${pts[7][0]} ${gyy + gh - 40} L ${pts[0][0]} ${gyy + gh - 40} Z`, fill: P.cyan, opacity: 0.18 }, g);
+  el("path", { d: "M " + pts.map((p) => p.join(" ")).join(" L "), fill: "none", stroke: P.teal, "stroke-width": 12, "stroke-linejoin": "round" }, g);
+  pts.forEach((p) => el("circle", { cx: p[0], cy: p[1], r: 16, fill: "#FFFFFF", stroke: P.teal, "stroke-width": 8 }, g));
+  // Anneau et barres
+  const ry = gyy + gh + 50;
+  el("rect", { x: gx, y: ry, width: gw * 0.48, height: 560, rx: 28, fill: "#FFFFFF" }, g);
+  const dcx = gx + gw * 0.24, dcy = ry + 280, R = 170, C = 2 * Math.PI * R;
+  el("circle", { cx: dcx, cy: dcy, r: R, fill: "none", stroke: "#E3ECEF", "stroke-width": 60 }, g);
+  [[0.42, P.teal], [0.28, P.coral], [0.18, P.cyan]].reduce((off, [f, c]) => {
+    el("circle", { cx: dcx, cy: dcy, r: R, fill: "none", stroke: c, "stroke-width": 60, "stroke-dasharray": `${f * C} ${C}`, "stroke-dashoffset": -off * C, transform: `rotate(-90 ${dcx} ${dcy})` }, g);
+    return off + f;
+  }, 0);
+  el("rect", { x: gx + gw * 0.52, y: ry, width: gw * 0.48, height: 560, rx: 28, fill: "#FFFFFF" }, g);
+  [0.5, 0.75, 0.4, 0.9, 0.62].forEach((v, i) => {
+    const bw2 = (gw * 0.48 - 120) / 5;
+    el("rect", { x: gx + gw * 0.52 + 60 + i * bw2 + 12, y: ry + 500 - 400 * v, width: bw2 - 24, height: 400 * v, rx: 12, fill: i === 3 ? P.coral : P.teal }, g);
+  });
+}
+
+const SCENES = [sceneLagune, sceneHopital, sceneMobile, sceneDonnees];
+
+// ================= Construction =================
+document.fonts.load("900 100px Poppins").then(() => document.fonts.load("800 100px Manrope")).then(() => document.fonts.load("400 100px 'Great Vibes'")).then(() => document.fonts.load("500 100px Manrope")).then(build);
+
+function build() {
+  defs.innerHTML += `
+    <radialGradient id="bg" cx="${W * 0.5}" cy="${H * 0.42}" r="${H * 0.75}" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAFBFB"/><stop offset="0.6" stop-color="#ECEFF0"/><stop offset="1" stop-color="#D5DADD"/>
+    </radialGradient>
+    <filter id="dshadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="inner" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="tshadow" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0E3D45" flood-opacity="0.18"/></filter>`;
+  el("rect", { width: W, height: H, fill: "url(#bg)" });
+
+  // Rubans fluides : faisceau de courbes interpolées entre deux bords
+  function ribbon(a, b, n, c0, c1, op, width, parent = svg) {
+    const gid = grad([[0, c0], [1, c1]], false);
+    const lerp = (p, q, t) => p.map((v, i) => v + (q[i] - v) * t);
+    const cur = (p) => `M ${p[0]} ${p[1]} C ${p[2]} ${p[3]}, ${p[4]} ${p[5]}, ${p[6]} ${p[7]}`;
+    // Voile translucide entre les deux bords
+    const back = `C ${b[4]} ${b[5]}, ${b[2]} ${b[3]}, ${b[0]} ${b[1]}`;
+    el("path", { d: `${cur(a)} L ${b[6]} ${b[7]} ${back} Z`, fill: gid, opacity: op * 0.55 }, parent);
+    for (let i = 0; i <= n; i++) {
+      const t = i / n, p = lerp(a, b, t);
+      el("path", { d: cur(p), fill: "none", stroke: i % 7 === 0 ? "#FFFFFF" : gid, "stroke-width": width, opacity: op * (0.5 + 0.5 * Math.sin(Math.PI * t)) }, parent);
+    }
+  }
+  // Rubans derrière les chiffres
+  ribbon([-100, 2000, 800, 1450, 1700, 2900, 3200, 2050], [-100, 2480, 900, 2300, 1900, 3300, 3200, 2600], 70, "#8ADCE2", "#0F5D68", 0.45, 4);
+  ribbon([-100, 2750, 900, 2300, 2100, 3350, 3200, 2350], [-100, 3150, 1000, 2900, 2200, 3600, 3200, 2850], 60, "#0F5D68", P.cyan, 0.42, 4);
+
+  // Chiffres
+  const FS = 1440;
+  const ctx = document.createElement("canvas").getContext("2d");
+  ctx.font = `900 ${FS}px Poppins`;
+  const CAP = ctx.measureText("2").actualBoundingBoxAscent;
+  const measure = (d) => ctx.measureText(d).width;
+  const w2 = measure("2"), w0 = measure("0"), w7 = measure("7");
+  const overlap = 70, colW = w2 + Math.max(w0, w7) - overlap, left = (W - colW) / 2;
+  const top1 = 1010;
+  const D = [
+    { d: "2", x: left, top: top1 },
+    { d: "0", x: left + w2 - overlap, top: top1 + CAP * 0.28 },
+    { d: "2", x: left + 40, top: top1 + CAP - 40 },
+    { d: "7", x: left + w2 - overlap + (w0 - w7) / 2 + 30, top: top1 + CAP * 0.28 + CAP - 40 },
+  ];
+  D.forEach((o, i) => {
+    const base = o.top + CAP, dw = measure(o.d);
+    const tAttr = { x: o.x, y: base, "font-family": "Poppins", "font-weight": 900, "font-size": FS };
+    // Ombre portée
+    const sh = el("text", { ...tAttr, x: o.x + 36, y: base + 48, fill: "#0B2A30", opacity: 0.3, filter: "url(#dshadow)" }); sh.textContent = o.d;
+    // Bord en relief : liseré gris puis bord blanc
+    const rim = el("text", { ...tAttr, fill: "#DDE2E5", stroke: "#C3CBD0", "stroke-width": 80, "stroke-linejoin": "round" }); rim.textContent = o.d;
+    const rim2 = el("text", { ...tAttr, fill: "#F4F6F7", stroke: "#FDFEFE", "stroke-width": 56, "stroke-linejoin": "round" }); rim2.textContent = o.d;
+    // Découpe et scène
+    const cid = "clip" + i;
+    const cp = el("clipPath", { id: cid }, defs);
+    const ct = el("text", tAttr, cp); ct.textContent = o.d;
+    const g = el("g", { "clip-path": `url(#${cid})` });
+    const rx = o.x - 60, ry = o.top - 80, rw = dw + 120, rh = CAP + 160;
+    if (PHOTOS[i]) el("image", { href: PHOTOS[i], x: rx, y: ry, width: rw, height: rh, preserveAspectRatio: "xMidYMid slice" }, g);
+    else SCENES[i](g, rx, ry, rw, rh);
+    // Ombre intérieure le long des bords de la découpe
+    const inner = el("text", { ...tAttr, fill: "none", stroke: "#0B2A30", "stroke-width": 34, opacity: 0.45, filter: "url(#inner)" }, g); inner.textContent = o.d;
+  });
+
+  // Rubans devant les chiffres, plus légers
+  ribbon([-100, 2980, 700, 2600, 1900, 3480, 3200, 2700], [-100, 3260, 800, 2950, 2000, 3660, 3200, 3000], 55, "#A6E2E7", "#1B6F78", 0.36, 3.5);
+  ribbon([-100, 3080, 900, 2800, 2000, 3450, 3200, 2850], [-100, 3140, 950, 2880, 2050, 3500, 3200, 2920], 16, "#F7B08E", P.coral, 0.5, 3);
+
+  // Logo
+  el("image", { href: "logo_lukehealthtech_x2.png", x: 190, y: 190, width: 1150, height: 1150 * 200 / 1076 });
+
+  // Titre
+  const tx = 2150;
+  const t1 = el("text", { x: tx, y: 640, "text-anchor": "middle", "font-family": "Manrope", "font-weight": 500, "font-size": 92, fill: P.tealD, "letter-spacing": 16 }); t1.textContent = "BONNE ET HEUREUSE";
+  const tw = t1.getComputedTextLength();
+  for (const s of [-1, 1]) el("rect", { x: s < 0 ? tx - tw / 2 - 240 : tx + tw / 2 + 60, y: 604, width: 180, height: 12, rx: 6, fill: P.tealD });
+  const t2 = el("text", { x: tx + 20, y: 960, "text-anchor": "middle", "font-family": "Great Vibes", "font-size": 380, fill: P.teal, filter: "url(#tshadow)" }); t2.textContent = "Année";
+
+  // Message en pied
+  const m = el("text", { x: W / 2, y: 3640, "text-anchor": "middle", "font-family": "Manrope", "font-weight": 500, "font-size": 104, fill: P.ink }); m.textContent = "« Que 2027 vous apporte santé, sérénité et réussite »";
+  window.__done = true;
+}
+</script>
+</body>
+</html>
